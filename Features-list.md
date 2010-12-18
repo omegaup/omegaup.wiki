@@ -1,12 +1,13 @@
-# Version 1
+#Features list
+## Version 1
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
 
-## Pending issues
+### Pending issues
 * Qué lenguajes vamos a soportar al inicio?
 
-## Wish list
+### Wish list
 * **Concursante** puede:
   * Registrarse al sistema.
   * Editar datos personales de su perfil.
