@@ -5,5 +5,6 @@
 * Profit!
 
 # Mision
-Elevar la cota inferior del nivel nacional en algoritmos
+Elevar la cota inferior del nivel nacional en algoritmos.
+
 _hay que empezar a pensar cómo vamos a medir esto_
