@@ -27,8 +27,10 @@
        *  _seleccionar un idioma_
     * Enviar una solución al problema.
     * Recibir retroalimentación del problema.
-    * Ver historial de envios y su código. (*me gustó mucho el feature de teddy de poder ver códigos ajenos sólo que tengas mejor solución*).
+    * Ver historial de envios y sus código. (*me gustó mucho el feature de teddy de poder ver códigos ajenos sólo que tengas mejor solución*).
     * Ver scoreboard del concurso.    
+    * Ver texto-solución (explicación de la solución oficial) si ya resolvió el problema.
+
 
 * **Problemsetter** puede:
   * Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
@@ -38,7 +40,9 @@
        * ACM (1 casote).
        * OMI-ANPA (muchos casitos).
     * Subir casos de prueba.
-    * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve. (*esto conviene hacerlo desde el principio... supongo. Puede ser doloroso hacerlo después*).
+    * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve. (*esto conviene hacerlo desde el 
+principio... supongo. Puede ser doloroso hacerlo después*).
+    * Escribir el texto explicativo de la solución oficial.
   * Ver estaditicas por problema creado.
   * Ver código de soluciones enviadas por participante.
 
