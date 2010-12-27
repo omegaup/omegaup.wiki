@@ -11,6 +11,7 @@
     * C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
 * Manejaremos problemas de jueces externos?
     * _Joe: Qué les parece si lo dejamos para v2? Cómo veo las cosas, sería cuestión de hacer un bridge en el frontend._
+    * _lhchavez: intentemos que quede para la v1, pleeeeeaaaaase :D la parte del runner ya la tengo resuelta._
 * Limitamos el número de participantes por concurso?
     * _Joe: Podríamos empezar con 50/concurso y ver cómo se comporta :) de ahí vemos si le subimos o le bajamos para la posteridad. Y claro, ir creciendo la infraestructura._
 
