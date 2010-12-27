@@ -9,6 +9,7 @@
     * C, C++, Java - esos son los lenguajes "universales", porque también todas las páginas externas los aguantan
     * Python, Ruby, Perl, Pascal
     * C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
+* Manejaremos problemas de jueces externos?
 
 ### Wish list
 * **Concursante** puede:
