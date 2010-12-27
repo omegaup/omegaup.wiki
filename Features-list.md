@@ -54,7 +54,8 @@ principio... supongo. Puede ser doloroso hacerlo después*).
 * **Admin** puede:
   * Ver status del sitio.
   * Ver y Editar todas las submits del sitio.
-  * _Promover usuarios de Concursante=>Problemsetter_ Asignar roles (un usuario puede ser concursante, problemsetter y juez al mismo tiempo)
+  *  Asignar roles (un usuario puede ser concursante, problemsetter y juez al mismo tiempo)
+    * antes era _Promover usuarios de Concursante=>Problemsetter_
   * Crear concursos
     * Seleccionar si el concurso es *abierto* o *cerrado*.
       * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
