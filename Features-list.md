@@ -10,14 +10,18 @@
     * Python, Ruby, Perl, Pascal
     * C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
 * Manejaremos problemas de jueces externos?
+    * _Joe: Qué les parece si lo dejamos para v2? Cómo veo las cosas, sería cuestión de hacer un bridge en el frontend._
+* Limitamos el número de participantes por concurso?
+    * _Joe: Podríamos empezar con 50/concurso y ver cómo se comporta :) de ahí vemos si le subimos o le bajamos para la posteridad. Y claro, ir creciendo la infraestructura._
 
 ### Wish list
 * **Concursante** puede:
   * Registrarse al sistema.
   * Editar datos personales de su perfil.
-  * Ver listado de concursos.
-    *  Si es un concurso abierto, poder registrarse.
+  * Ver listado de concursos en los que puede participar.
+    *  Posibilidad de registrarse si el concurso es registrable (abierto=>registrable).
         * _lhchavez: por qué no simplemente en los concursos abiertos le caes y listo? así le hacen todos los demás, excepto TopCoder_
+        * _Joe: Yo lo usaba para no sobrecargar el servidor :) y cuando hacía stress test, tener un mejor control de cuántas personas estan participando. La idea sería poner un límite de participantes a los concursos e irlo creciendo conforme crezca la infraestructura._
   * **Modo concurso live**
     * Ver listado de problemas del concurso.
     * Abrir y leer un problema del concurso.
@@ -36,6 +40,7 @@
     * Ver scoreboard del concurso.    
     * Ver texto-solución (explicación de la solución oficial) si ya resolvió el problema.
         * _lhchavez: propongo también/en vez de que mejor se haga un thread estilo ProjectEuler, donde todos puedan discutir sus soluciones_
+        *_Joe: Sounds good.. blog style_
 
 * **Problemsetter** puede:
   * Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
@@ -45,6 +50,7 @@
        * ACM (1 casote).
        * OMI-ANPA (muchos casitos).
            * _lhchavez: yo creo que esto no tiene mucho sentido, pues ACM es un tipo-de OMI-ANPA._
+           *_Joe: Entonces esta parte sería escribir el script para el runner?_
     * Subir casos de prueba.
     * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve. (*esto conviene hacerlo desde el 
 principio... supongo. Puede ser doloroso hacerlo después*).
@@ -56,7 +62,7 @@ principio... supongo. Puede ser doloroso hacerlo después*).
   * Ver status del sitio.
   * Ver y Editar todas las submits del sitio.
   *  Asignar roles (un usuario puede ser concursante, problemsetter y juez al mismo tiempo)
-    * antes era _Promover usuarios de Concursante=>Problemsetter_
   * Crear concursos
     * Seleccionar si el concurso es *abierto* o *cerrado*.
       * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
+      * _Seleccionar el límite de participantes si el concurso es abierto_
