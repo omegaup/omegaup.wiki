@@ -11,21 +11,19 @@ Usuarios registrados. Toda la información debe ser opcional para el usuario que
         intentados INT NOT NULL DEFAULT 0,
         pais VARCHAR(64) NULL,
         estado VARCHAR(64) NULL,
-        municipio VARCHAR(64) NULL, -- necesitamos este campo?
         escuela VARCHAR(64) NULL,
-        gradoestudios VARCHAR(64) NULL,
+        gradoestudios VARCHAR(64) NULL, -- como vamos a medir esto ?
         graduacion DATE NULL,
         año_nacimiento INT NULL,
         ultimo_acceso TIMESTAMP NOT NULL
     );
 ```
 
-Tokens de autorización para los logins. **Falta ver bien eso del OAuth para saber exactamente qué información necesitamos persistir**
+Tokens de autorización para los logins. 
 ```sql
-    CREATE TABLE Auth_Tokens (
+    CREATE TABLE OpenID_Tokens (
         userID INT NOT NULL,
-        email VARCHAR(256) NOT NULL,
-        auth_token VARCHAR(256) NOT NULL
+        openID VARCHAR(256) NOT NULL
     );
 ```
 
