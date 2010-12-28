@@ -5,6 +5,9 @@
 * ?????
 * Profit!
 
+## Base de datos
+Véase [[Base de datos]]
+
 ## Decisiones de diseño
 Estas son propuestas a consideración de todos:
 
