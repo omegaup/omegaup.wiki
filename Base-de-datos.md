@@ -44,11 +44,10 @@ Catálogos para la normalización
     );
 ```
 
-Tokens de autorización para los logins. **Falta ver bien eso del OAuth para saber exactamente qué información necesitamos persistir**
+Tokens de autorización para los logins.
 ```sql
     CREATE TABLE Auth_Tokens (
         userID INT NOT NULL,
-        email VARCHAR(256) NOT NULL,
         auth_token VARCHAR(256) NOT NULL
     );
 ```
