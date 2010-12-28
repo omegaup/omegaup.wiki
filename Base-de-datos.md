@@ -12,18 +12,44 @@ Usuarios registrados. Toda la información debe ser opcional para el usuario que
         pais VARCHAR(64) NULL,
         estado VARCHAR(64) NULL,
         escuela VARCHAR(64) NULL,
-        gradoestudios VARCHAR(64) NULL, -- como vamos a medir esto ?
+        gradoestudios VARCHAR(64) NULL,
         graduacion DATE NULL,
-        año_nacimiento INT NULL,
+        fecha_nacimiento DATE NULL,
         ultimo_acceso TIMESTAMP NOT NULL
     );
 ```
 
-Tokens de autorización para los logins. 
+Catálogos para la normalización
+
 ```sql
-    CREATE TABLE OpenID_Tokens (
+    CREATE TABLE Paises (
+        paisID INT NOT NULL AUTO_INCREMENT,
+        nombre VARCHAR(50) NOT NULL
+    );
+```
+
+```sql
+    CREATE TABLE Estados (
+        estadoID INT NOT NULL AUTO_INCREMENT,
+        paisID INT NOT NULL,
+        nombre VARCHAR(50) NOT NULL
+    );
+```
+
+```sql
+    CREATE TABLE Escuelas (
+        escuelaID INT NOT NULL AUTO_INCREMENT,
+        estadoID INT NOT NULL,
+        nombre VARCHAR(50) NOT NULL
+    );
+```
+
+Tokens de autorización para los logins. **Falta ver bien eso del OAuth para saber exactamente qué información necesitamos persistir**
+```sql
+    CREATE TABLE Auth_Tokens (
         userID INT NOT NULL,
-        openID VARCHAR(256) NOT NULL
+        email VARCHAR(256) NOT NULL,
+        auth_token VARCHAR(256) NOT NULL
     );
 ```
 
@@ -71,6 +97,7 @@ Problemas del juez
     CREATE TABLE Problemas (
         problemaID INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
         publico TINYINT(1) NOT NULL DEFAULT 1,
+        autor INT NOT NULL,
         titulo VARCHAR(256) NOT NULL,
         alias VARCHAR(10) NULL, -- para ya no tener que referirnos a los problemas por un número. si spoj puede, por qué nosotros no? :P
         validador ENUM('remoto', 'literal', 'token', 'token-caseless', 'token-numeric') NOT NULL DEFAULT 'token-numeric',
