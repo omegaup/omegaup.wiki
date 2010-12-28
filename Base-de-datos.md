@@ -1,93 +1,132 @@
-Esta es la estructura actual de la base de datos. Antes de comenzar a trabajar en lo otro, hay que definir los cambios que se le haran.
+Usuarios registrados. Toda la información debe ser opcional para el usuario que nomás quiere 'llegar y enviar solución'.
 
-* _Comentario_
-* **Tabla**
-* Campos
+```sql
+    CREATE TABLE Usuarios (
+        userID INT NOT NULL AUTO_INCREMENT,
+        username VARCHAR(50) NOT NULL,
+        password CHAR(32) NULL, -- a partir de aquí, todo es opcional
+        email VARCHAR(256) NULL,
+        nombre VARCHAR(256) NULL,
+        resueltos INT NOT NULL DEFAULT 0,
+        intentados INT NOT NULL DEFAULT 0,
+        pais VARCHAR(64) NULL,
+        estado VARCHAR(64) NULL,
+        municipio VARCHAR(64) NULL, -- necesitamos este campo?
+        escuela VARCHAR(64) NULL,
+        gradoestudios VARCHAR(64) NULL,
+        graduacion DATE NULL,
+        año_nacimiento INT NULL,
+        ultimo_acceso TIMESTAMP NOT NULL
+    );
+```
 
--------
-_Avisos generales que aparecen en la pagina principal_
+Tokens de autorización para los logins. **Falta ver bien eso del OAuth para saber exactamente qué información necesitamos persistir**
+```sql
+    CREATE TABLE Auth_Tokens (
+        userID INT NOT NULL,
+        email VARCHAR(256) NOT NULL,
+        auth_token VARCHAR(256) NOT NULL
+    );
+```
 
-* **Aviso**
-* avisoID
-* fecha
-* aviso
+Avisos generales que aparecen en la pagina principal
 
-_Cuando alguien solicita un nuevo password, se genera un token, se guarda aqui, y se le envia por correo electronico. Si coinciden despues cuando el haga click en el link, si el token es igual a este, entonces si viene de su correo, y procederemos a cambiar al pass. **Agregue una fecha para invalidar reseteos despues de cierto tiempo.**_
+```sql
+    CREATE TABLE Avisos (
+        avisoID INT NOT NULL AUTO_INCREMENT,
+        fecha TIMESTAMP NOT NULL,
+        aviso TEXT NOT NULL
+    );
+```
 
-* **CambioPass**
-* userID
-* token
-* IP
-* fecha
+Cuando alguien solicita un nuevo password, se genera un token, se guarda aqui, y se le envia por correo electronico. Si coinciden despues cuando el haga click en el link, si el token es igual a este, entonces si viene de su correo, y procederemos a cambiar al pass. **Agregue una fecha para invalidar reseteos despues de cierto tiempo.**
 
-_Concursos que se llevan acabo en el juez. **Agregado Estado actual**_
+```sql
+    CREATE TABLE CambioPass (
+        userID INT NOT NULL,
+        token CHAR(64) NOT NULL,
+        ip CHAR(15) NOT NULL,
+        expiracion TIMESTAMP NOT NULL
+    );
+```
 
-* **Concurso**
-* contestID
-* Titulo
-* Descripcion
-* Estado
-* Inicio
-* Final
-* Owner
+Sistema de mensajería dentro del sitio.
 
-_Relacion entre Concursos y los problemas que tiene este_
+* _lhchavez: propongo cambiar esta tabla por una de clarificaciones que esté ligada a problemas y/o a concursos_
 
-* *ProblemasConcurso*
-* contestID
-* problemID
+```sql
+    CREATE TABLE Mensajes (
+        mensajeID INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+        leido TINYINT(1) NOT NULL DEFAULT 0,
+        de INT NOT NULL,
+        para INT NOT NULL,
+        mensaje TINYTEXT NOT NULL,
+        fecha TIMESTAMP NOT NULL
+    );
+```
 
+Problemas del juez
 
-_Estado de todas las ejecuciones. Hay un campo de Concurso, donde es el CID (contestID) si este run fue parte de un concurso, de no ser parte de un concurso tiene un -1._
+* _lhchavez: propongo que las redacciones estén en el sistema de archivos, por cuestiones de eficiencia_
 
-* **Ejecucion**
-* execID
-* LANG
-* userID
-* probID
-* status
-* tiempo
-* remoteIP
-* fecha
-* Concurso
+```sql
+    CREATE TABLE Problemas (
+        problemaID INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+        publico TINYINT(1) NOT NULL DEFAULT 1,
+        titulo VARCHAR(256) NOT NULL,
+        alias VARCHAR(10) NULL, -- para ya no tener que referirnos a los problemas por un número. si spoj puede, por qué nosotros no? :P
+        servidor ENUM('local', 'uva', 'livearchive', 'pku', 'tju', 'spoj') NOT NULL DEFAULT 'local',
+        id_remoto VARCHAR(10) NULL,
+        -- redaccion TEXT,
+        tiempo_limite INT NULL DEFAULT 3000, -- milisegundos
+        memoria_limite INT NULL DEFAULT 64, -- megabytes
+        vistas INT NOT NULL DEFAULT 0,
+        envios INT NOT NULL DEFAULT 0,
+        aceptados INT NOT NULL DEFAULT 0,
+        dificultad DOUBLE NOT NULL DEFAULT 0
+    );
+```
 
-_Sistema de mensajería dentro del sitio._
+Concursos que se llevan a cabo en el juez. **Agregado Estado actual**
 
-* *Mensaje*
-* id
-* unread
-* de
-* para
-* mensaje
-* fecha
+```sql
+    CREATE TABLE Concursos (
+        concursoID INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+        titulo VARCHAR(256) NOT NULL,
+        descripcion TINYTEXT NOT NULL,
+        estado ENUM('foo') NOT NULL DEFAULT 'foo', -- pongan las opciones apropiadas :P
+        inicio TIMESTAMP NOT NULL, -- ruego encarecidamente que esto esté en UTC y no en horario local
+        final TIMESTAMP NOT NULL,
+        estilo enum('icpc', 'anpa', 'topcoder', 'codejam') NOT NULL default 'icpc',
+        creador INT NOT NULL
+    );
+```
 
-_Problemas del juez._
+Relacion entre Concursos y los problemas que tiene este
 
-* **Problema**
-* probID
-* publico
-* titulo
-* redaccion
-* tiempoLimite
-* vistas
-* aceptados
-* intentos
+```sql
+    CREATE TABLE ProblemasConcurso (
+        concursoID INT NOT NULL,
+        problemaID INT NOT NULL,
+        puntos DOUBLE NOT NULL DEFAULT 1
+    );
+```
 
-_Usuarios registrados_
+Estado de todas las ejecuciones. Hay un campo de Concurso, donde es el CID (contestID) si este run fue parte de un concurso, de no ser parte de un concurso tiene un NULL.
 
-* **Usuario**
-* userID
-* nombre
-* pswd
-* solved
-* tried
-* estado
-* municipio
-* graduacion
-* gradoestudiso
-* edad
-* escuela
-* mail
-* cuenta
-* twitter
-* last_check
+```sql
+    CREATE TABLE Ejecuciones (
+        ejecucionID INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+        usuarioID INT NOT NULL,
+        problemaID INT NOT NULL,
+        concursoID INT NULL,
+        lenguaje ENUM('c', 'cpp', 'java', 'py', 'rb', 'pl', 'cs') NOT NULL,
+        estado ENUM('nuevo', 'espera', 'compilando', 'ejecutando', 'listo') NOT NULL DEFAULT 'nuevo',
+        veredicto ENUM('AC', 'WA', 'PE', 'RTE', 'MLE', 'TLE', 'RFE', 'JE') NOT NULL,
+        tiempo INT NOT NULL DEFAULT 0,
+        memoria INT NOT NULL DEFAULT 0,
+        puntuacion DOUBLE NOT NULL DEFAULT 0,
+        ip CHAR(15) NOT NULL,
+        fecha TIMESTAMP NOT NULL
+    );
+```
