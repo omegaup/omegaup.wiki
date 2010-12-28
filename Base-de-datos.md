@@ -120,6 +120,7 @@ Estado de todas las ejecuciones. Hay un campo de Concurso, donde es el CID (cont
         usuarioID INT NOT NULL,
         problemaID INT NOT NULL,
         concursoID INT NULL,
+        guid CHAR(32) NOT NULL, -- para no guardar los runs y su información como 15.cpp en el sistema de archivos :P
         lenguaje ENUM('c', 'cpp', 'java', 'py', 'rb', 'pl', 'cs') NOT NULL,
         estado ENUM('nuevo', 'espera', 'compilando', 'ejecutando', 'listo') NOT NULL DEFAULT 'nuevo',
         veredicto ENUM('AC', 'WA', 'PE', 'RTE', 'MLE', 'TLE', 'RFE', 'JE') NOT NULL,
