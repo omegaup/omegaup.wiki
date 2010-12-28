@@ -75,7 +75,8 @@ Problemas del juez
         publico TINYINT(1) NOT NULL DEFAULT 1,
         titulo VARCHAR(256) NOT NULL,
         alias VARCHAR(10) NULL, -- para ya no tener que referirnos a los problemas por un número. si spoj puede, por qué nosotros no? :P
-        servidor ENUM('local', 'uva', 'livearchive', 'pku', 'tju', 'spoj') NOT NULL DEFAULT 'local',
+        validador ENUM('remoto', 'literal', 'token', 'token-caseless', 'token-numeric') NOT NULL DEFAULT 'token-numeric',
+        servidor ENUM('uva', 'livearchive', 'pku', 'tju', 'spoj') NULL,
         id_remoto VARCHAR(10) NULL,
         -- redaccion TEXT,
         tiempo_limite INT NULL DEFAULT 3000, -- milisegundos
@@ -124,8 +125,8 @@ Estado de todas las ejecuciones. Hay un campo de Concurso, donde es el CID (cont
         lenguaje ENUM('c', 'cpp', 'java', 'py', 'rb', 'pl', 'cs') NOT NULL,
         estado ENUM('nuevo', 'espera', 'compilando', 'ejecutando', 'listo') NOT NULL DEFAULT 'nuevo',
         veredicto ENUM('AC', 'WA', 'PE', 'RTE', 'MLE', 'TLE', 'RFE', 'JE') NOT NULL,
-        tiempo INT NOT NULL DEFAULT 0,
-        memoria INT NOT NULL DEFAULT 0,
+        tiempo INT NOT NULL DEFAULT 0, -- milisegundos
+        memoria INT NOT NULL DEFAULT 0, -- memoria
         puntuacion DOUBLE NOT NULL DEFAULT 0,
         ip CHAR(15) NOT NULL,
         fecha TIMESTAMP NOT NULL
