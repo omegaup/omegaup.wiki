@@ -5,6 +5,9 @@
 * ?????
 * Profit!
 
+##Features 
+Véase [[Features list]]
+
 ## Base de datos
 Véase [[Base de datos]]
 
