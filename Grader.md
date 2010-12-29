@@ -5,3 +5,7 @@ _Grader_ es el encargado de manejar la cola de espera para el jueceo de los prog
 Los evaluadores remotos tienen una lista de espera pequeña (UVa tiene una lista de espera de ~10 slots concurrentes y todos los demás de uno. La razón de esto es porque ninguno de ellos tenían contemplado que existieran consumidores automáticos de su información). Una vez que el servidor ha respondido con un veredicto, el evaluador tiene la responsabilidad de actualizar el registro de la ejecución y cambiar los campos correspondientes.
 
 Para el caso de la evaluación local, _Grader_ debe tener una lista de _Runner_ registrados, para que _Grader_ pueda enviarles el código fuente y el input (cacheable) de los casos. _Runner_ regresará, por cada caso, una notificación de error si ocurrió algún problema, o la salida del programa, con metainformación sobre el tiempo de ejecución y la memoria. Una vez con esa información, _Grader_ ejecutará el validador para cada output, comparándolo con el output esperado, y emitirá una calificación final numérica para la ejecución (que generalmente es la suma de las calificaciones de cada caso). _Grader_ entonces debe actualizar el registro de la ejecución de la base de datos.
+
+## Modo de Uso
+
+Para invocar a Grader desde _Frontend_, lo único que tienes que hacer es abrir el archivo `/var/run/grader` para escritura, escribir el id de la ejecución que quieres calificar como un entero de 4 bytes y cerrar el archivo. Es todo.
