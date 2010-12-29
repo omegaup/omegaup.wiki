@@ -8,4 +8,4 @@ Para el caso de la evaluación local, _Grader_ debe tener una lista de _Runner_ 
 
 ## Modo de Uso
 
-Para invocar a Grader desde _Frontend_, lo único que tienes que hacer es abrir el archivo `/var/run/grader` para escritura, escribir el id de la ejecución que quieres calificar como un entero de 4 bytes y cerrar el archivo. Es todo.
+Para invocar a Grader desde _Frontend_, lo único que tienes que hacer es enviar un JSON similar a `{'id':1234}` a `https://localhost:21680/grader/`. Es todo.
