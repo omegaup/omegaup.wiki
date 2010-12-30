@@ -17,7 +17,7 @@ CREATE TABLE IF NOT EXISTS `Usuarios` (
   `fechaNacimiento` date default NULL,
   `ultimoAcceso` timestamp NOT NULL default CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP,
   PRIMARY KEY  (`userID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
 
 Catálogos para la normalización
@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS `Paises` (
   `paisID` int(11) NOT NULL,
   `nombre` varchar(50) NOT NULL,
   PRIMARY KEY  (`paisID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
 ```sql
@@ -36,7 +36,7 @@ CREATE TABLE IF NOT EXISTS `Estados` (
   `paisID` int(11) NOT NULL,
   `nombre` varchar(50) NOT NULL,
   PRIMARY KEY  (`estadoID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
 ```sql
@@ -45,7 +45,7 @@ CREATE TABLE IF NOT EXISTS `Escuelas` (
   `estadoID` int(11) NOT NULL,
   `nombre` varchar(50) NOT NULL,
   PRIMARY KEY  (`escuelaID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1
+) ENGINE=MyISAM DEFAULT CHARSET=utf8
 ```
 
 Tokens de autorización para los logins.
@@ -54,7 +54,7 @@ CREATE TABLE IF NOT EXISTS `AuthTokens` (
   `userID` int(11) NOT NULL,
   `authToken` varchar(256) NOT NULL,
   PRIMARY KEY  (`authToken`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
 Avisos generales que aparecen en la pagina principal
@@ -66,7 +66,7 @@ CREATE TABLE IF NOT EXISTS `Avisos` (
   `fecha` timestamp NOT NULL default CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP COMMENT 'Fecha de creacion de este aviso',
   `aviso` text NOT NULL COMMENT 'Mensaje de texto del aviso',
   PRIMARY KEY  (`avisoID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
 
 Cuando alguien solicita un nuevo password, se genera un token, se guarda aqui, y se le envia por correo electronico. Si coinciden despues cuando el haga click en el link, si el token es igual a este, entonces si viene de su correo, y procederemos a cambiar al pass. **Agregue una fecha para invalidar reseteos despues de cierto tiempo.**
@@ -78,7 +78,7 @@ CREATE TABLE IF NOT EXISTS `CambioPass` (
   `ip` char(15) NOT NULL COMMENT 'El ip desde donde se genero este reseteo de password',
   `expiracion` timestamp NOT NULL default CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP COMMENT 'La fecha en que vence este token',
   PRIMARY KEY  (`userID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
 Sistema de mensajería dentro del sitio.
@@ -94,7 +94,7 @@ CREATE TABLE IF NOT EXISTS `Mensajes` (
   `mensaje` tinytext NOT NULL,
   `fecha` timestamp NOT NULL default CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP,
   PRIMARY KEY  (`mensajeID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
 
 Problemas del juez
@@ -118,7 +118,7 @@ CREATE TABLE IF NOT EXISTS `Problemas` (
   `aceptados` int(11) NOT NULL default '0',
   `dificultad` double NOT NULL default '0',
   PRIMARY KEY  (`problemaID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
 
 Concursos que se llevan a cabo en el juez. **Agregado Estado actual**
@@ -135,7 +135,7 @@ CREATE TABLE IF NOT EXISTS `Concursos` (
   `estilo` enum('icpc','anpa','topcoder','codejam') NOT NULL default 'icpc' COMMENT 'Estilo de este concurso',
   `creador` int(11) NOT NULL COMMENT 'el userID del usuario que creo este concurso',
   PRIMARY KEY  (`concursoID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
 
 Relacion entre Concursos y los problemas que tiene este
@@ -146,7 +146,7 @@ CREATE TABLE IF NOT EXISTS `ProblemasConcurso` (
   `problemaID` int(11) NOT NULL,
   `puntos` double NOT NULL default '1',
   PRIMARY KEY  (`concursoID`,`problemaID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
 Estado de todas las ejecuciones. Hay un campo de Concurso, donde es el CID (contestID) si este run fue parte de un concurso, de no ser parte de un concurso tiene un NULL.
@@ -167,5 +167,5 @@ CREATE TABLE IF NOT EXISTS `Ejecuciones` (
   `ip` char(15) NOT NULL,
   `fecha` timestamp NOT NULL default CURRENT_TIMESTAMP,
   PRIMARY KEY  (`ejecucionID`)
-) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
