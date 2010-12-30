@@ -5,6 +5,9 @@
 * ?????
 * Profit!
 
+## Se te ocurrió algo nuevo?
+Véase [[Ideas]]
+
 ##Features 
 Véase [[Features list]]
 
