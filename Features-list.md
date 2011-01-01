@@ -1,60 +1,76 @@
 #Features list
 ## Version 1
+## Revisión 2
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
 
 ### Pending issues
-* Qué lenguajes vamos a soportar al inicio?
-    * C, C++, Java - esos son los lenguajes "universales", porque también todas las páginas externas los aguantan
-    * Python, Ruby, Perl, Pascal
-    * C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
-* Manejaremos problemas de jueces externos?
-    * _Joe: Qué les parece si lo dejamos para v2? Cómo veo las cosas, sería cuestión de hacer un bridge en el frontend._
-    * _lhchavez: intentemos que quede para la v1, pleeeeeaaaaase :D la parte del runner ya la tengo resuelta._
 * Limitamos el número de participantes por concurso?
     * _Joe: Podríamos empezar con 50/concurso y ver cómo se comporta :) de ahí vemos si le subimos o le bajamos para la posteridad. Y claro, ir creciendo la infraestructura._
 
-### Wish list
+### Checklist
+* **Anónimo** puede:
+  * Ver página principal informativa. (Ver [[Index Mock-up]]).
+  * Crear una nueva cuenta.
+    * Ligar su Gravatar a su perfil.
+  * Loggearse al sistema.
+
 * **Concursante** puede:
-  * Registrarse al sistema.
-  * Editar datos personales de su perfil.
-  * Ver listado de concursos en los que puede participar.
-    *  Posibilidad de registrarse si el concurso es registrable (abierto=>registrable).
-        * _lhchavez: por qué no simplemente en los concursos abiertos le caes y listo? así le hacen todos los demás, excepto TopCoder_
-        * _Joe: Yo lo usaba para no sobrecargar el servidor :) y cuando hacía stress test, tener un mejor control de cuántas personas estan participando. La idea sería poner un límite de participantes a los concursos e irlo creciendo conforme crezca la infraestructura._
-  * **Modo concurso live**
+  * Una vez loggeado, aterrizar en una página que muestre información útil (Ver [[Index Mock-up]]). 
+    * Ver mensajes y noticias (notificaciones) que no haya visto previamente en la página principal.
+  * Buscar por problema, usuario o escuela, sin que el usuario tenga que especificar qué es lo que está buscando.
+  * Ver un listado de concursos en los que puede participar.
+    *  Posibilidad de registrarse si el concurso es abierto (abierto=>registrable).
+  * Ver una lista de los últimos 5 problemas que se han resuelto.
+  * *Ver una lista de los últimos 5 concursos con enlace a los resultados finales*
+  * Editar datos personales de su perfil. 
+    * Ligar su Gravatar a su perfil.
+  * Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
+  * Ver el perfil de cualquier otro usuario.
+  * *Crear concursos con los problemas ya existentes* 
+  * **Modo entrenamiento perpetuo**
+    * Ver listado de problemas. (Ver [[Problemas mock-up]] ).
+      * El concursante podrá ver los problemas de los jueces externos:
+         * UVa
+         * TJU
+         * Teddy   
+      * Filtrar los problemas por
+         * No resueltos
+         * Agregados recientemente
+         * Por dificultad
+         * Interesantes para mí
+         * Favoritos
+      * *Ver gráfica de envíos*
+    * Abrir y leer un problema.
+       * Seleccionar un idioma
+       * Marcar problema como favorito
+    * Seleccionar el lenguaje de su solución
+       * Será la intersección entre lenguajes soportados por OpenJuan y el evaluador externo. Los lenguajes soportados son:
+         * C, C++, Java - esos son los lenguajes "universales", porque también todas las páginas externas los aguantan
+         * Python, Ruby, Perl, Pascal
+         * C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
+    * Enviar una solución al problema.
+    * Recibir los resultados de su envíos.
+    * Ver historial de envios **de todos los concursantes** para el problema. 
+      * Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
+    * Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.
+ * **Modo concurso live**
     * Ver listado de problemas del concurso.
     * Abrir y leer un problema del concurso.
-       *  _seleccionar un idioma_
+       *  Seleccionar un idioma.
     * Enviar una solución al problema del concurso.
-    * Recibir retroalimentación del problema.
-    * Ver historial de envios y su código 
+    * Recibir retroalimentación de la solución enviada.
+    * Ver historial de envios **sólo del concursante actual** y su código 
     * Ver scoreboard del concurso.
-  * **Modo entrenamiento perpetuo**
-    * Ver listado de problemas.
-    * Abrir y leer un problema.
-       *  _seleccionar un idioma_
-    * Enviar una solución al problema.
-    * Recibir retroalimentación del problema.
-    * Ver historial de envios y sus código. (*me gustó mucho el feature de teddy de poder ver códigos ajenos sólo que tengas mejor solución*).
-    * Ver scoreboard del concurso.    
-    * Ver texto-solución (explicación de la solución oficial) si ya resolvió el problema.
-        * _lhchavez: propongo también/en vez de que mejor se haga un thread estilo ProjectEuler, donde todos puedan discutir sus soluciones_
-        *_Joe: Sounds good.. blog style_
 
 * **Problemsetter** puede:
   * Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
   * Crear y redactar problema
-    * Taggear temas (*podemos dejarlo para versiones posteriores*).
-    * Seleccionar tipo de evaluación para el problema
-       * ACM (1 casote).
-       * OMI-ANPA (muchos casitos).
-           * _lhchavez: yo creo que esto no tiene mucho sentido, pues ACM es un tipo-de OMI-ANPA._
-           *_Joe: Entonces esta parte sería escribir el script para el runner?_
+    * Taggear el problema por temas 
+    * Crear nuevos tags para los problemas 
     * Subir casos de prueba.
-    * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve. (*esto conviene hacerlo desde el 
-principio... supongo. Puede ser doloroso hacerlo después*).
+    * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve.
     * Escribir el texto explicativo de la solución oficial.
   * Ver estadisticas por problema creado.
   * Ver código de soluciones enviadas por participante.
@@ -66,4 +82,4 @@ principio... supongo. Puede ser doloroso hacerlo después*).
   * Crear concursos
     * Seleccionar si el concurso es *abierto* o *cerrado*.
       * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
-      * _Seleccionar el límite de participantes si el concurso es abierto_
+      * *Seleccionar el límite de participantes si el concurso es abierto*
