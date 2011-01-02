@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 2
+## Revisión 2.01
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -13,7 +13,7 @@
 * **Anónimo** puede:
   * Ver página principal informativa. (Ver [[Index Mock-up]]).
   * Crear una nueva cuenta.
-    * Ligar su Gravatar a su perfil.
+    * <s>Ligar su Gravatar a su perfil.</s> (_lhchavez: en realidad no ligas el gravatar, solo haces una llamada a su api con el correo electrónico principal de un dude y te regresa su gravatar_)
   * Loggearse al sistema.
 
 * **Concursante** puede:
@@ -25,16 +25,20 @@
   * Ver una lista de los últimos 5 problemas que se han resuelto.
   * *Ver una lista de los últimos 5 concursos con enlace a los resultados finales*
   * Editar datos personales de su perfil. 
-    * Ligar su Gravatar a su perfil.
+    * <s>Ligar su Gravatar a su perfil.</s> (_lhchavez: en realidad no ligas el gravatar, solo haces una llamada a su api con el correo electrónico principal de un dude y te regresa su gravatar_)
   * Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
   * Ver el perfil de cualquier otro usuario.
   * *Crear concursos con los problemas ya existentes* 
+  * _Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición._
   * **Modo entrenamiento perpetuo**
     * Ver listado de problemas. (Ver [[Problemas mock-up]] ).
       * El concursante podrá ver los problemas de los jueces externos:
          * UVa
          * TJU
-         * Teddy   
+         * UVa Live Archive
+         * PKU (_en construcción_)
+         * spoj.pl (_en construcción_)
+         * Teddy   (_lhchavez: teddy seguirá existiendo como juez independiente? o haremos merge? yo planeo hacer merge de mi juez para jubilarlo :P_)
       * Filtrar los problemas por
          * No resueltos
          * Agregados recientemente
@@ -72,13 +76,16 @@
     * Subir casos de prueba.
     * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve.
     * Escribir el texto explicativo de la solución oficial.
+  * _Editar redacción del problema_
+  * _Agregar traducciones del problema (hay que ver si es posible que otra persona colabore una traducción)_
+  * _Editar casos de prueba (que ocasionará un rejueceo de todas las ejecuciones)_
   * Ver estadisticas por problema creado.
   * Ver código de soluciones enviadas por participante.
 
 * **Admin** puede:
   * Ver status del sitio.
   * Ver y Editar todas las submits del sitio.
-  *  Asignar roles (un usuario puede ser concursante, problemsetter y juez al mismo tiempo)
+  * Asignar roles (un usuario puede ser concursante, problemsetter y juez al mismo tiempo)
   * Crear concursos
     * Seleccionar si el concurso es *abierto* o *cerrado*.
       * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
