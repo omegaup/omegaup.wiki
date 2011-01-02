@@ -129,7 +129,6 @@ CREATE TABLE IF NOT EXISTS `Concursos` (
   `concursoID` int(11) NOT NULL auto_increment COMMENT 'El identificador unico para cada concurso',
   `titulo` varchar(256) NOT NULL COMMENT 'El titulo que aparecera en cada concurso',
   `descripcion` tinytext NOT NULL COMMENT 'Una breve descripcion de cada concurso',
-  `estado` enum('foo') NOT NULL default 'foo' COMMENT 'Estado actual del concurso, tengo mis dudas',
   `inicio` timestamp NOT NULL default '0000-00-00 00:00:00' COMMENT 'Hora de inicio de este concurso',
   `final` timestamp NOT NULL default '0000-00-00 00:00:00' COMMENT 'Hora de finalizacion de este concurso',
   `estilo` enum('icpc','anpa','topcoder','codejam') NOT NULL default 'icpc' COMMENT 'Estilo de este concurso',
