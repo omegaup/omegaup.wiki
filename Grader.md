@@ -8,4 +8,10 @@ Para el caso de la evaluación local, _Grader_ debe tener una lista de _Runner_ 
 
 ## Modo de Uso
 
-Para invocar a Grader desde _Frontend_, lo único que tienes que hacer es enviar un JSON similar a `{'id':1234}` a `https://localhost:21680/grader/`. Es todo.
+Para invocar a Grader desde _Frontend_, lo único que tienes que hacer es enviar un JSON similar a `{'id':1234}` a `https://localhost:21680/grade/`. Es todo.
+
+Como es necesario hacer la llamada usando certificados, es necesario usar la librería de cURL de PHP para hacer las llamadas. Pude hacer esto desde la consola usando:
+
+`curl --url https://localhost:21680/grade/ -d '{"id": 12345}' -E frontend/openjuan.pem --cacert ssl/openjuan-ca.crt --insecure`
+
+El --insecure es porque el certificado del grader no incluye su hostname. Si le pongo localhost de CN al certificado del grader, podemos eliminar esa bandera y ser felices todos :)
