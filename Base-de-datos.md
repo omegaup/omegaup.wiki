@@ -131,8 +131,9 @@ CREATE TABLE IF NOT EXISTS `Concursos` (
   `descripcion` tinytext NOT NULL COMMENT 'Una breve descripcion de cada concurso',
   `inicio` timestamp NOT NULL default '0000-00-00 00:00:00' COMMENT 'Hora de inicio de este concurso',
   `final` timestamp NOT NULL default '0000-00-00 00:00:00' COMMENT 'Hora de finalizacion de este concurso',
-  `estilo` enum('icpc','anpa','topcoder','codejam') NOT NULL default 'icpc' COMMENT 'Estilo de este concurso',
+  `estilo` enum('icpc','anpa','topcoder','codejam') NOT NULL default 'icpc' COMMENT 'Estilo de este concurso. Si es repetición, debe ser el mismo que el original',
   `creador` int(11) NOT NULL COMMENT 'el userID del usuario que creo este concurso',
+  `repeticionID` int(11) DEFAULT NULL COMMENT 'Este campo es para las repeticiones de algún concurso'
   PRIMARY KEY  (`concursoID`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
