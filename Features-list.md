@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 2.01
+## Revisión 3
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -12,8 +12,11 @@
 ### Checklist
 * **Anónimo** puede:
   * Ver página principal informativa. (Ver [[Index Mock-up]]).
+    * Ranking a-la-topcoder
+    * *El coder del mes*
+    * Últimos concursos
   * Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID
-    * <s>Ligar su Gravatar a su perfil.</s> (_lhchavez: en realidad no ligas el gravatar, solo haces una llamada a su api con el correo electrónico principal de un dude y te regresa su gravatar_)
+    * Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar 
   * Loggearse al sistema.
 
 * **Concursante** puede:
@@ -25,10 +28,10 @@
   * Ver una lista de los últimos 5 problemas que se han resuelto.
   * *Ver una lista de los últimos 5 concursos con enlace a los resultados finales*
   * Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de corre primaria (para que Gravatar la muestre).
-    * <s>Ligar su Gravatar a su perfil.</s> (_lhchavez: en realidad no ligas el gravatar, solo haces una llamada a su api con el correo electrónico principal de un dude y te regresa su gravatar_)
+    * Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar 
   * Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
   * Ver el perfil de cualquier otro usuario.
-  * *Crear concursos con los problemas ya existentes* 
+  * Crear concursos con los problemas ya existentes
   * _Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición._
   * **Modo entrenamiento perpetuo**
     * Ver listado de problemas. (Ver [[Problemas mock-up]] ).
@@ -89,4 +92,3 @@
   * Crear concursos
     * Seleccionar si el concurso es *abierto* o *cerrado*.
       * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
-      * *Seleccionar el límite de participantes si el concurso es abierto*
