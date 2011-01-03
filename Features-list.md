@@ -62,14 +62,14 @@
     * Ver historial de envios **de todos los concursantes** para el problema. 
       * Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
     * Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.
- * **Modo concurso live**
-    * Ver listado de problemas del concurso.
-    * Abrir y leer un problema del concurso.
-       *  Seleccionar un idioma.
-    * Enviar una solución al problema del concurso.
-    * Recibir retroalimentación de la solución enviada.
-    * Ver historial de envios **sólo del concursante actual** y su código 
-    * Ver scoreboard del concurso.
+   * **Modo concurso live**
+      * Ver listado de problemas del concurso.
+      * Abrir y leer un problema del concurso.
+         *  Seleccionar un idioma.
+      * Enviar una solución al problema del concurso.
+      * Recibir retroalimentación de la solución enviada.
+      * Ver historial de envios **sólo del concursante actual** y su código 
+      * Ver scoreboard del concurso.
 
 * **Problemsetter** puede:
   * Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
