@@ -121,8 +121,7 @@ CREATE TABLE IF NOT EXISTS `Problemas` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
 
-Concursos que se llevan a cabo en el juez. **Agregado Estado actual**
-*Como funcionaria eso de 'estado actual' ? Cada persona que revise el concurso se basaria en el calculo de hora-inicio, hora-final, no ? Si esa persona se basara en el campo 'estado actual' entonces alguien externo como un crontab, o un procedimiento almacenado seria el encargado de mantener ese campo actualizado con el estado actual. Si no hubiera un factor externo como ese cada usuario tendria que calcular con los timestamps si ese concurso esta activo, y ponerlo en ese campo, y luego revisar ese campo... como que un poco redundante no ? Si de todos modos va a hacer el calculo, porque agregar ese campo de estado actual? A menos que usemos el factor externo que menciono. Haber si me explique :P*
+Concursos que se llevan a cabo en el juez. **Estado actual borrado**
 
 ```sql
 CREATE TABLE IF NOT EXISTS `Concursos` (
