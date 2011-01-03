@@ -12,7 +12,7 @@
 ### Checklist
 * **Anónimo** puede:
   * Ver página principal informativa. (Ver [[Index Mock-up]]).
-  * Crear una nueva cuenta.
+  * Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID
     * <s>Ligar su Gravatar a su perfil.</s> (_lhchavez: en realidad no ligas el gravatar, solo haces una llamada a su api con el correo electrónico principal de un dude y te regresa su gravatar_)
   * Loggearse al sistema.
 
@@ -24,7 +24,7 @@
     *  Posibilidad de registrarse si el concurso es abierto (abierto=>registrable).
   * Ver una lista de los últimos 5 problemas que se han resuelto.
   * *Ver una lista de los últimos 5 concursos con enlace a los resultados finales*
-  * Editar datos personales de su perfil. 
+  * Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de corre primaria (para que Gravatar la muestre).
     * <s>Ligar su Gravatar a su perfil.</s> (_lhchavez: en realidad no ligas el gravatar, solo haces una llamada a su api con el correo electrónico principal de un dude y te regresa su gravatar_)
   * Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
   * Ver el perfil de cualquier otro usuario.
