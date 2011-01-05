@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 3
+## Revisión 4
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -9,25 +9,28 @@
 * **Anónimo** puede:
   * Ver página principal informativa. (Ver [[Index Mock-up]]).
     * Ranking a-la-topcoder
-    * *El coder del mes*
+    * El coder del mes
     * Últimos concursos
-  * Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID
-    * Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar 
+  * **Pendiente BDD: Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID**
+    * Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar*
   * Loggearse al sistema.
 
 * **Concursante** puede:
   * Una vez loggeado, aterrizar en una página que muestre información útil (Ver [[Index Mock-up]]). 
-    * Ver mensajes y noticias (notificaciones) que no haya visto previamente en la página principal.
+    * Ver mensajes y noticias (notificaciones)
+    * *Pendiente BDD: Ver sólo notificaciones que no haya visto previamente en la página principal.*
   * Buscar por problema, usuario o escuela, sin que el usuario tenga que especificar qué es lo que está buscando.
-  * Ver un listado de concursos en los que puede participar.
+  * Ver un listado de concursos en los que puede participar (abiertos + cerrados que lo incluyan).
     *  Posibilidad de registrarse si el concurso es abierto (abierto=>registrable).
   * Ver una lista de los últimos 5 problemas que se han resuelto.
-  * *Ver una lista de los últimos 5 concursos con enlace a los resultados finales*
-  * Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de corre primaria (para que Gravatar la muestre).
+  * Ver una lista de los últimos 5 concursos con enlace a los resultados finales
+  * Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de correo primaria (para que Gravatar la muestre).
     * Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar 
   * Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
   * Ver el perfil de cualquier otro usuario.
-  * Crear concursos con los problemas ya existentes
+  * Crear concursos con los problemas ya existentes.
+    * Seleccionar si el concurso es *abierto* o *cerrado*.
+      * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
   * _Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición._
   * **Modo entrenamiento perpetuo**
     * Ver listado de problemas. (Ver [[Problemas mock-up]] ).
@@ -57,11 +60,11 @@
     * Recibir los resultados de su envíos.
     * Ver historial de envios **de todos los concursantes** para el problema. 
       * Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
-    * Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.
+    * *Pendiente: Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.*
    * **Modo concurso live**
       * Ver listado de problemas del concurso.
       * Abrir y leer un problema del concurso.
-         *  Seleccionar un idioma.
+         *  Pendiente BDD: Seleccionar un idioma.
       * Enviar una solución al problema del concurso.
       * Recibir retroalimentación de la solución enviada.
       * Ver historial de envios **sólo del concursante actual** y su código 
