@@ -11,23 +11,23 @@
   * Columna 'abierto' agregada, default: true
 
 * **Nuevas tablas:**
-* Coder del mes
-* Nueva tabla para históricos del coder del mes :)
+  * Coder del mes
+    * Nueva tabla para históricos del coder del mes :)
 
-* ConcursantesConcurso
-  * Si un concurso es cerrado, esta será la tabla de donde se obtendrán los concursantes que pueden participar en tal concurso.
+  * ConcursantesConcurso
+    * Si un concurso es cerrado, esta será la tabla de donde se obtendrán los concursantes que pueden participar en tal concurso.
 
-* Favoritos
-  * Si un usuario marca como favorito un problema, se crea un registro en esta tabla
+  * Favoritos
+    * Si un usuario marca como favorito un problema, se crea un registro en esta tabla
 
-* Tags y ProblemasTags
-  * Tablas para taggear problemas
+  * Tags y ProblemasTags
+    * Tablas para taggear problemas
 
-* Idiomas e IdiomasProblema   
-  * Se guardará un registro en la tabla IdiomasProblema por cada traducción del problema (incluyendo la default).
+  * Idiomas e IdiomasProblema   
+    * Se guardará un registro en la tabla IdiomasProblema por cada traducción del problema (incluyendo la default).
 
-* Clarificaciones
-  * Se guardan las clarificaciones, con un campo (Publicacble) que indica si la clarificación se publica a la banda en general o sólo le aparece al concursante que la creó.
+  * Clarificaciones
+    * Se guardan las clarificaciones, con un campo (Publicacble) que indica si la clarificación se publica a la banda en general o sólo le aparece al concursante que la creó.
 
 
 ```sql
