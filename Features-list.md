@@ -5,10 +5,6 @@
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
 
-### Pending issues
-* Limitamos el número de participantes por concurso?
-    * _Joe: Podríamos empezar con 50/concurso y ver cómo se comporta :) de ahí vemos si le subimos o le bajamos para la posteridad. Y claro, ir creciendo la infraestructura._
-
 ### Checklist
 * **Anónimo** puede:
   * Ver página principal informativa. (Ver [[Index Mock-up]]).
