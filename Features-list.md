@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 5
+## Revisión 6
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -82,6 +82,7 @@
     * Subir casos de prueba.
     * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve.
     * Escribir el texto explicativo de la solución oficial.
+    * Escribir la fuente del problema si el problema no es suyo originalmente.
   * _Editar redacción del problema_
   * _Agregar traducciones del problema (hay que ver si es posible que otra persona colabore una traducción)_
   * _Editar casos de prueba (que ocasionará un rejueceo de todas las ejecuciones)_
