@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 4
+## Revisión 5
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -51,6 +51,8 @@
     * Abrir y leer un problema.
        * Seleccionar un idioma
        * Marcar problema como favorito
+       * Ver clarificaciones previamente publicadas
+       * Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
     * Seleccionar el lenguaje de su solución
        * Será la intersección entre lenguajes soportados por OpenJuan y el evaluador externo. Los lenguajes soportados son:
          * C, C++, Java - esos son los lenguajes "universales", porque también todas las páginas externas los aguantan
@@ -64,7 +66,9 @@
    * **Modo concurso live**
       * Ver listado de problemas del concurso.
       * Abrir y leer un problema del concurso.
-         *  Pendiente BDD: Seleccionar un idioma.
+        * Seleccionar un idioma.
+        * Ver clarificaciones previamente publicadas y las propias que no sean públicas.
+        * Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
       * Enviar una solución al problema del concurso.
       * Recibir retroalimentación de la solución enviada.
       * Ver historial de envios **sólo del concursante actual** y su código 
@@ -81,6 +85,9 @@
   * _Editar redacción del problema_
   * _Agregar traducciones del problema (hay que ver si es posible que otra persona colabore una traducción)_
   * _Editar casos de prueba (que ocasionará un rejueceo de todas las ejecuciones)_
+  * Ver clarificaciones pendientes a contestar.
+  * Contestar clarificaciones y seleccionar si se publican o no.
+  * Editar clarificaciones previamente escritas.
   * Ver estadisticas por problema creado.
   * Ver código de soluciones enviadas por participante.
 
