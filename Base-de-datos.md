@@ -1,4 +1,4 @@
-#Revisión 5
+#Revisión 6
 
 ##Changelist
 * Agregando foreing keys a todo el mundo ftw.
@@ -6,6 +6,7 @@
 * Problemas:
   * Autor ahora se relaciona a un userID.
   * Nueva columna: 'fechaDeCreacion' Guarda la fecha cuando se crea un problema para alimentar la consulta de 'agregados recientemente'
+  * Se agregó campo 'fuente' para que el usuario escriba de dónde sacó el problema si no es suyo.
 
 * Concursos:
   * Columna 'abierto' agregada, default: true
@@ -216,32 +217,61 @@ COMMENT = 'Sistema de mensajería dentro del sitio.';
 -- -----------------------------------------------------
 -- Table `openjuan`.`Problemas`
 -- -----------------------------------------------------
+
 CREATE  TABLE IF NOT EXISTS `openjuan`.`Problemas` (
+
   `problemaID` INT(11) NOT NULL AUTO_INCREMENT ,
+
   `publico` TINYINT(1) NOT NULL DEFAULT '1' ,
+
   `autorID` INT(11) NOT NULL ,
+
   `titulo` VARCHAR(256) NOT NULL ,
+
   `alias` VARCHAR(10) NULL DEFAULT NULL ,
+
   `validador` ENUM('remoto','literal','token','token-caseless','token-numeric') NOT NULL DEFAULT 'token-numeric' ,
+
   `servidor` ENUM('uva','livearchive','pku','tju','spoj') NULL DEFAULT NULL ,
+
   `id_remoto` VARCHAR(10) NULL DEFAULT NULL ,
+
   `tiempoLimite` INT(11) NULL DEFAULT '3000' ,
+
   `memoriaLimite` INT(11) NULL DEFAULT '64' ,
+
   `vistas` INT(11) NOT NULL DEFAULT '0' ,
+
   `envios` INT(11) NOT NULL DEFAULT '0' ,
+
   `aceptados` INT(11) NOT NULL DEFAULT '0' ,
+
   `dificultad` DOUBLE NOT NULL DEFAULT '0' ,
+
   `fechaDeCreacion` DATETIME NOT NULL DEFAULT 0000-00-00 00:00 COMMENT 'Guarda la fecha cuando se creó un problema para alimentar la consulta de \'agregados recientemente\'' ,
+
+  `fuente` VARCHAR(256) NULL COMMENT 'Campo para que el creador escriba de dónde sacó el problema (si no es suyo totalmente).' ,
+
   PRIMARY KEY (`problemaID`) ,
+
   INDEX `autorID` (`autorID` ASC) ,
+
   CONSTRAINT `autorID`
+
     FOREIGN KEY (`autorID` )
+
     REFERENCES `openjuan`.`Usuarios` (`userID` )
+
     ON DELETE NO ACTION
+
     ON UPDATE NO ACTION)
+
 ENGINE = MyISAM
+
 AUTO_INCREMENT = 1
+
 DEFAULT CHARACTER SET = utf8
+
 COMMENT = 'Se creará un registro por cada problema que se importe de un juez externo, para beneficiar la estabilidad de las foreign keys en ProblemasConcurso; en el campo \'servidor\' se guardará la referencia para obtener la redacción.';
 
 
