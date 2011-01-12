@@ -23,7 +23,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
 * **Anónimo** puede:
   * P0, Ver página principal informativa. (Ver [[Index Mock-up]]).
     * P2, Ranking a-la-topcoder
-    * P2, El coder del mes
+    * P5, El coder del mes
     * P2, Últimos concursos
   * P0, **Pendiente BDD: Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID**
     * P0, Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar*
