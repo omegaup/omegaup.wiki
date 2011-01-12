@@ -1,101 +1,117 @@
 #Features list
 ## Version 1
-## Revisión 6
+## Revisión 7
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
 
+### Prioridades
+Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor prioridad tiene el feature. Lo ideal es hacer mini-releases cubriendo todas las prioridades correspondientes al número del mini-release. Por ejemplo, la versión 0.0, cubre todas las P0, la versión 0.1 cubre todas las P.1 y así.
+
+* P0: Mínimo indispensable
+  * Enfocarnos en lo mínimo posible para que el usuario pueda enviar soluciones a un problema. Implica crear usuarios, loggearse y subir problemas.
+* P1: Concursos
+  * Enfocarnos a que todo lo relacionado a concursos funcione. Crear, registrar y correr concursos.
+* P2: Usabilidad básica.
+  * Upgrades de usabilidad. Listas, estadísticas, perfiles, etc. **si en abril estamos aquí, nos tenemos que ir de peda, aquí podriamos decir que tenemos el primer beta estable**.
+* P3: Profesores feature (tengo pendiente trabajar en un featurelist completo de esto).
+* P4 Ghost mode feature
+* P5: Otros embellishments de prioridad baja (traducciones y cosas fancys, los badges irían aquí en caso de aprobarse).
+
+
 ### Checklist
 * **Anónimo** puede:
-  * Ver página principal informativa. (Ver [[Index Mock-up]]).
-    * Ranking a-la-topcoder
-    * El coder del mes
-    * Últimos concursos
-  * **Pendiente BDD: Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID**
-    * Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar*
-  * Loggearse al sistema.
+  * P0, Ver página principal informativa. (Ver [[Index Mock-up]]).
+    * P2, Ranking a-la-topcoder
+    * P2, El coder del mes
+    * P2, Últimos concursos
+  * P0, **Pendiente BDD: Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID**
+    * P0, Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar*
+  * P0, Loggearse al sistema (convertirse de Anónimo a Concursante).
 
 * **Concursante** puede:
-  * Una vez loggeado, aterrizar en una página que muestre información útil (Ver [[Index Mock-up]]). 
-    * Ver mensajes y noticias (notificaciones)
-    * *Pendiente BDD: Ver sólo notificaciones que no haya visto previamente en la página principal.*
-  * Buscar por problema, usuario o escuela, sin que el usuario tenga que especificar qué es lo que está buscando.
-  * Ver un listado de concursos en los que puede participar (abiertos + cerrados que lo incluyan).
-    *  Posibilidad de registrarse si el concurso es abierto (abierto=>registrable).
-  * Ver una lista de los últimos 5 problemas que se han resuelto.
-  * Ver una lista de los últimos 5 concursos con enlace a los resultados finales
-  * Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de correo primaria (para que Gravatar la muestre).
-    * Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar 
-  * Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
-  * Ver el perfil de cualquier otro usuario.
-  * Crear concursos con los problemas ya existentes.
-    * Seleccionar si el concurso es *abierto* o *cerrado*.
-      * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
-  * _Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición._
-  * **Modo entrenamiento perpetuo**
-    * Ver listado de problemas. (Ver [[Problemas mock-up]] ).
-      * El concursante podrá ver los problemas de los jueces externos:
+  * P0, Una vez loggeado, aterrizar en una página que muestre información útil (Ver [[Index Mock-up]]). 
+    * P2, Ver mensajes y noticias (notificaciones)
+    * P3,  **Pendiente BDD: Ver sólo notificaciones que no haya visto previamente en la página principal.**
+  * P2, Buscar por problema, usuario o escuela, sin que el usuario tenga que especificar qué es lo que está buscando.
+  * P1, Ver un listado de concursos en los que puede participar (abiertos + cerrados que lo incluyan).
+    * P1, Posibilidad de registrarse si el concurso es abierto (abierto=>registrable).
+  * P2, Ver una lista de los últimos 5 problemas que se han resuelto.
+  * P2, Ver una lista de los últimos 5 concursos con enlace a los resultados finales
+  * P0, Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de correo primaria (para que Gravatar la muestre).
+    * P0, Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar 
+  * P2, Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
+  * P2, Ver el perfil de cualquier otro usuario.
+  * P1, Crear concursos con los problemas ya existentes.
+    * P1, Seleccionar si el concurso es *abierto* o *cerrado*.
+      * P1, Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
+  * P5, Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición.
+  * P0, **Modo entrenamiento perpetuo**
+    * P0, Ver listado de problemas. (Ver [[Problemas mock-up]] ).
+      * P0, El concursante podrá ver los problemas de los jueces externos:
          * UVa
          * TJU
          * UVa Live Archive
          * PKU (_en construcción_)
          * spoj.pl (_en construcción_)
          * Teddy   (_lhchavez: teddy seguirá existiendo como juez independiente? o haremos merge? yo planeo hacer merge de mi juez para jubilarlo :P_)
-      * Filtrar los problemas por
+      * P2, Filtrar los problemas por
          * No resueltos
          * Agregados recientemente
          * Por dificultad
          * Interesantes para mí
          * Favoritos
-      * *Ver gráfica de envíos*
-    * Abrir y leer un problema.
-       * Seleccionar un idioma
-       * Marcar problema como favorito
-       * Ver clarificaciones previamente publicadas
-       * Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
-    * Seleccionar el lenguaje de su solución
-       * Será la intersección entre lenguajes soportados por OpenJuan y el evaluador externo. Los lenguajes soportados son:
+      * P2, *Ver gráfica de envíos*
+    * P0, Abrir y leer un problema.
+       * P5, Seleccionar un idioma
+       * P0, Marcar problema como favorito
+       * P0, Ver clarificaciones previamente publicadas
+       * P0, Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
+    * P0, Seleccionar el lenguaje de su solución
+       * P0, Será la intersección entre lenguajes soportados por OpenJuan y el evaluador externo. Los lenguajes soportados son:
          * C, C++, Java - esos son los lenguajes "universales", porque también todas las páginas externas los aguantan
          * Python, Ruby, Perl, Pascal
          * C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
-    * Enviar una solución al problema.
-    * Recibir los resultados de su envíos.
-    * Ver historial de envios **de todos los concursantes** para el problema. 
-      * Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
-    * *Pendiente: Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.*
-   * **Modo concurso live**
-      * Ver listado de problemas del concurso.
-      * Abrir y leer un problema del concurso.
-        * Seleccionar un idioma.
-        * Ver clarificaciones previamente publicadas y las propias que no sean públicas.
-        * Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
-      * Enviar una solución al problema del concurso.
-      * Recibir retroalimentación de la solución enviada.
-      * Ver historial de envios **sólo del concursante actual** y su código 
-      * Ver scoreboard del concurso.
+    * P0, Enviar una solución al problema.
+    * P0, Recibir los resultados de su envíos.
+    * P0, Ver historial de envios **de todos los concursantes** para el problema. 
+      * P0, Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
+    * *P5 **Pendiente BDD: Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.**
+   *P1 **Modo concurso live**
+      * P1 Ver listado de problemas del concurso.
+      * P1 Abrir y leer un problema del concurso.
+        * P1 Seleccionar un idioma.
+        * P1 Ver clarificaciones previamente publicadas y las propias que no sean públicas.
+        * P1 Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
+      * P1 Enviar una solución al problema del concurso.
+      * P1 Recibir retroalimentación de la solución enviada.
+      * P1 Ver historial de envios **sólo del concursante actual** y su código 
+      * P1 Ver scoreboard del concurso.
+        * P5 Animar el concurso tipo ICPC con últimos n submits 
 
 * **Problemsetter** puede:
-  * Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
-  * Crear y redactar problema
-    * Taggear el problema por temas 
-    * Crear nuevos tags para los problemas 
-    * Subir casos de prueba.
-    * Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve.
-    * Escribir el texto explicativo de la solución oficial.
-    * Escribir la fuente del problema si el problema no es suyo originalmente.
-  * _Editar redacción del problema_
-  * _Agregar traducciones del problema (hay que ver si es posible que otra persona colabore una traducción)_
-  * _Editar casos de prueba (que ocasionará un rejueceo de todas las ejecuciones)_
-  * Ver clarificaciones pendientes a contestar.
-  * Contestar clarificaciones y seleccionar si se publican o no.
-  * Editar clarificaciones previamente escritas.
-  * Ver estadisticas por problema creado.
-  * Ver código de soluciones enviadas por participante.
+  * P0 Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
+  * P0 Crear y redactar problema
+    * P0 Taggear el problema por temas 
+    * P0 Crear nuevos tags para los problemas 
+    * P0 Subir casos de prueba.
+    * P0 Escribir la descripción de casos de prueba, a bajo nivel procurando que digan qué habilidad mide si se resuelve.
+    * P0 Escribir el texto explicativo de la solución oficial.
+    * P0 Escribir la fuente del problema si el problema no es suyo originalmente.
+  * P0 Editar redacción del problema
+  * P5 Agregar traducciones del problema (hay que ver si es posible que otra persona colabore una traducción)
+  * P5 Editar casos de prueba (que ocasionará un rejueceo de todas las ejecuciones)
+    * P5 En caso de que un problema sea rejueceado, avisar a toda la banda.
+  * P0 Ver clarificaciones pendientes a contestar.
+  * P0 Contestar clarificaciones y seleccionar si se publican o no.
+  * P0 Editar clarificaciones previamente escritas.
+  * P0 Ver estadisticas por problema creado.
+  * P0 Ver código de soluciones enviadas por participante.
 
 * **Admin** puede:
-  * Ver status del sitio.
-  * Ver y Editar todas las submits del sitio.
-  * Asignar roles (un usuario puede ser concursante, problemsetter y juez al mismo tiempo)
-  * Crear concursos
-    * Seleccionar si el concurso es *abierto* o *cerrado*.
-      * Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
+  * P0 Ver status del sitio.
+  * P0 Ver y Editar todas las submits del sitio.
+  * P0 Asignar roles (un usuario puede ser concursante, problemsetter y juez al mismo tiempo)
+  * P1 Crear concursos
+    * P1 Seleccionar si el concurso es *abierto* o *cerrado*.
+      * P1 Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
