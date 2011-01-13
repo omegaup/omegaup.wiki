@@ -26,7 +26,6 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
     * P5, El coder del mes
     * P2, Últimos concursos
   * P0, **Pendiente BDD: Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID**
-    * P0, Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar*
   * P0, Loggearse al sistema (convertirse de Anónimo a Concursante).
 
 * **Concursante** puede:
@@ -39,7 +38,6 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * P2, Ver una lista de los últimos 5 problemas que se han resuelto.
   * P2, Ver una lista de los últimos 5 concursos con enlace a los resultados finales
   * P0, Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de correo primaria (para que Gravatar la muestre).
-    * P0, Hacer una llamada a la api de Gravatar con el correo electrónico principal de un dude y te regresa su gravatar 
   * P2, Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
   * P2, Ver el perfil de cualquier otro usuario.
   * P1, Crear concursos con los problemas ya existentes.
@@ -48,12 +46,13 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * P5, Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición.
   * P0, **Modo entrenamiento perpetuo**
     * P0, Ver listado de problemas. (Ver [[Problemas mock-up]] ).
-      * P0, El concursante podrá ver los problemas de los jueces externos:
+      * P0, El concursante podrá ver los problemas de los jueces:
+         * Local (_lhchavez: qué codename les gusta? omega?_)
          * UVa
          * TJU
          * UVa Live Archive
-         * PKU (_en construcción_)
-         * spoj.pl (_en construcción_)
+         * P2, PKU (_en construcción_)
+         * P2, spoj.pl (_en construcción_)
          * Teddy   (_lhchavez: teddy seguirá existiendo como juez independiente? o haremos merge? yo planeo hacer merge de mi juez para jubilarlo :P_)
       * P2, Filtrar los problemas por
          * No resueltos
@@ -71,7 +70,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
        * P0, Será la intersección entre lenguajes soportados por OpenJuan y el evaluador externo. Los lenguajes soportados son:
          * C, C++, Java - esos son los lenguajes "universales", porque también todas las páginas externas los aguantan
          * Python, Ruby, Perl, Pascal
-         * C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
+         * P2, C# ya está soportado, pero me gustaría ver si se puede hacer un workaround a todos los malignísimos hacks que tuve que hacer para que corriera.
     * P0, Enviar una solución al problema.
     * P0, Recibir los resultados de su envíos.
     * P0, Ver historial de envios **de todos los concursantes** para el problema. 
@@ -87,7 +86,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
       * P1 Recibir retroalimentación de la solución enviada.
       * P1 Ver historial de envios **sólo del concursante actual** y su código 
       * P1 Ver scoreboard del concurso.
-        * P5 Animar el concurso tipo ICPC con últimos n submits 
+        * P5 Animar el concurso tipo ICPC World Finals con últimos n submits 
 
 * **Problemsetter** puede:
   * P0 Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
