@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 7
+## Revisión 8
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -80,7 +80,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
       * P1 Ver listado de problemas del concurso.
       * P1 Abrir y leer un problema del concurso.
         * P1 Seleccionar un idioma.
-        * P1 Ver clarificaciones previamente publicadas y las propias que no sean públicas.
+        * P1 Ver clarificaciones previamente publicadas y las propias que no sean públicas. Es crucial que pueda verlas sin presionar F5.
         * P1 Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
       * P1 Enviar una solución al problema del concurso.
       * P1 Recibir retroalimentación de la solución enviada.
