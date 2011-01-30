@@ -16,7 +16,10 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * Upgrades de usabilidad. Listas, estadísticas, perfiles, etc. **si en abril estamos aquí, nos tenemos que ir de peda, aquí podriamos decir que tenemos el primer beta estable**.
 * P3: Profesores feature (tengo pendiente trabajar en un featurelist completo de esto).
 * P4 Ghost mode feature
-* P5: Otros embellishments de prioridad baja (traducciones y cosas fancys, los badges irían aquí en caso de aprobarse).
+* P5: Badges (pendiente escribir features)
+* P6: Otros embellishments de prioridad baja
+  * Traducciones
+  * Noticifaciones chrome http://www.210computing.com/google/chrome_notifications.html
 
 
 ### Checklist
