@@ -34,7 +34,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
 * **Concursante** puede:
   * P0, Una vez loggeado, aterrizar en una página que muestre información útil (Ver [[Index Mock-up]]). 
     * P2, Ver mensajes y noticias (notificaciones)
-    * P3,  **Pendiente BDD: Ver sólo notificaciones que no haya visto previamente en la página principal.**
+    * P6,  **Pendiente BDD: Ver sólo notificaciones que no haya visto previamente en la página principal.**
   * P2, Buscar por problema, usuario o escuela, sin que el usuario tenga que especificar qué es lo que está buscando.
   * P1, Ver un listado de concursos en los que puede participar (abiertos + cerrados que lo incluyan).
     * P1, Posibilidad de registrarse si el concurso es abierto (abierto=>registrable).
