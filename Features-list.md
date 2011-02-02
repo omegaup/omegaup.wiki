@@ -13,7 +13,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
 * P1: Concursos
   * Enfocarnos a que todo lo relacionado a concursos funcione. Crear, registrar y correr concursos.
 * P2: Usabilidad básica.
-  * Upgrades de usabilidad. Listas, estadísticas, perfiles, etc. **si en abril estamos aquí, nos tenemos que ir de peda, aquí podriamos decir que tenemos el primer beta estable**.
+  * Upgrades de usabilidad. Listas, estadísticas, perfiles, etc. 
 * P3: Profesores (tengo pendiente trabajar en un featurelist completo de esto).
 * P4: Ghost mode 
 * P5: Badges 
