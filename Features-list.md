@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 8
+## Revisión 9
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -14,9 +14,9 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * Enfocarnos a que todo lo relacionado a concursos funcione. Crear, registrar y correr concursos.
 * P2: Usabilidad básica.
   * Upgrades de usabilidad. Listas, estadísticas, perfiles, etc. **si en abril estamos aquí, nos tenemos que ir de peda, aquí podriamos decir que tenemos el primer beta estable**.
-* P3: Profesores feature (tengo pendiente trabajar en un featurelist completo de esto).
-* P4 Ghost mode feature
-* P5: Badges (pendiente escribir features)
+* P3: Profesores (tengo pendiente trabajar en un featurelist completo de esto).
+* P4: Ghost mode 
+* P5: Badges 
 * P6: Otros embellishments de prioridad baja
   * Traducciones
   * Noticifaciones chrome http://www.210computing.com/google/chrome_notifications.html
@@ -26,7 +26,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
 * **Anónimo** puede:
   * P0, Ver página principal informativa. (Ver [[Index Mock-up]]).
     * P2, Ranking a-la-topcoder
-    * P5, El coder del mes
+    * P6, El coder del mes
     * P2, Últimos concursos
   * P0, **Pendiente BDD: Crear una nueva cuenta usando Facebook Connect, Google Signin u OpenID**
   * P0, Loggearse al sistema (convertirse de Anónimo a Concursante).
@@ -43,10 +43,13 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * P0, Editar datos personales de su perfil, incluyendo poder ligar otra dirección de correo y elegir su dirección de correo primaria (para que Gravatar la muestre).
   * P2, Enviar una solución a través de una página donde escriba el ID y adjunte su código, sin tener que ir a buscar el problema manualmente.
   * P2, Ver el perfil de cualquier otro usuario.
+    * P2 Ver los problemas que ha resuelto ese usuario.
+    * P2 Ver los concursos en donde el usuario en cuestión ha participado y sus resultados.
+    * P5 Ver los badges que ha resuelto ese usuario.
   * P1, Crear concursos con los problemas ya existentes.
     * P1, Seleccionar si el concurso es *abierto* o *cerrado*.
       * P1, Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
-  * P5, Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición.
+  * P4, Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición.
   * P0, **Modo entrenamiento perpetuo**
     * P0, Ver listado de problemas. (Ver [[Problemas mock-up]] ).
       * P0, El concursante podrá ver los problemas de los jueces:
@@ -65,7 +68,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
          * Favoritos
       * P2, *Ver gráfica de envíos*
     * P0, Abrir y leer un problema.
-       * P5, Seleccionar un idioma
+       * P6, Seleccionar un idioma
        * P0, Marcar problema como favorito
        * P0, Ver clarificaciones previamente publicadas
        * P0, Escribir una nueva clarificación que le llegará al problemsetter, de preferencia también por email
@@ -78,9 +81,9 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
     * P0, Recibir los resultados de su envíos.
     * P0, Ver historial de envios **de todos los concursantes** para el problema. 
       * P0, Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
-    * *P5 **Pendiente BDD: Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.**
-   *P1 **Modo concurso live**
-      * P1 Ver listado de problemas del concurso.
+      * P6 Pendiente BDD: Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.
+  * P1 **Modo concurso live**
+    * P1 Ver listado de problemas del concurso.
       * P1 Abrir y leer un problema del concurso.
         * P1 Seleccionar un idioma.
         * P1 Ver clarificaciones previamente publicadas y las propias que no sean públicas. Es crucial que pueda verlas sin presionar F5.
@@ -89,7 +92,10 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
       * P1 Recibir retroalimentación de la solución enviada.
       * P1 Ver historial de envios **sólo del concursante actual** y su código 
       * P1 Ver scoreboard del concurso.
-        * P5 Animar el concurso tipo ICPC World Finals con últimos n submits 
+        * P6 Animar el concurso tipo ICPC World Finals con últimos n submits 
+  * P5 Ver una lista de todos los badges que se pueden sacar.
+    * P5 Para cada badge no desbloqueado, mostrar un tip cuando se ponga el mouse encima, si se da click mostrar la descripción corta.
+    * P5 Para cada badge desbloqueado, mostrar la descripción y el último problema que se resolvió para desbloquearlo.
 
 * **Problemsetter** puede:
   * P0 Ser problemsetter por invitación de un admin (*con la intención de abrirlo más conforme vaya evolucionando esto*).
@@ -101,9 +107,9 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
     * P0 Escribir el texto explicativo de la solución oficial.
     * P0 Escribir la fuente del problema si el problema no es suyo originalmente.
   * P0 Editar redacción del problema
-  * P5 Agregar traducciones del problema (hay que ver si es posible que otra persona colabore una traducción)
-  * P5 Editar casos de prueba (que ocasionará un rejueceo de todas las ejecuciones)
-    * P5 En caso de que un problema sea rejueceado, avisar a toda la banda.
+  * P6 Agregar traducciones del problema (hay que ver si es posible que otra persona colabore una traducción)
+  * P6 Editar casos de prueba (que ocasionará un rejueceo de todas las ejecuciones)
+    * P6 En caso de que un problema sea rejueceado, avisar a toda la banda.
   * P0 Ver clarificaciones pendientes a contestar.
   * P0 Contestar clarificaciones y seleccionar si se publican o no.
   * P0 Editar clarificaciones previamente escritas.
@@ -117,3 +123,9 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * P1 Crear concursos
     * P1 Seleccionar si el concurso es *abierto* o *cerrado*.
       * P1 Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
+  * P5 Crear badges
+    * P5 Configurar datos del badge (nombre, subir img, descripción corta, tip).
+    * P5 Seleccionar los problemas necesarios para que se desbloquee el badge (AND entre todos ellos).
+  * P5 Ver estadísticas de los badges
+    * P5 Ver cuántos han desbloqueado cada badge
+    * P5 Ver quiénes han desbloqueado los badges
