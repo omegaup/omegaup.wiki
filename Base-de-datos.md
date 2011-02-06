@@ -1,7 +1,8 @@
 # Base de datos
-##Revisión 6
+##Revisión 7
 
 ##Changelist
+* Agregando un campo para almacenar la puntuación de una ejecución en un concurso (para poder distinguir entre problemas resueltos, sin importar el concurso).
 * Agregando foreing keys a todo el mundo ftw.
 
 * Problemas:
@@ -218,61 +219,33 @@ COMMENT = 'Sistema de mensajería dentro del sitio.';
 -- -----------------------------------------------------
 -- Table `openjuan`.`Problemas`
 -- -----------------------------------------------------
-
 CREATE  TABLE IF NOT EXISTS `openjuan`.`Problemas` (
-
   `problemaID` INT(11) NOT NULL AUTO_INCREMENT ,
-
   `publico` TINYINT(1) NOT NULL DEFAULT '1' ,
-
   `autorID` INT(11) NOT NULL ,
-
   `titulo` VARCHAR(256) NOT NULL ,
-
   `alias` VARCHAR(10) NULL DEFAULT NULL ,
-
   `validador` ENUM('remoto','literal','token','token-caseless','token-numeric') NOT NULL DEFAULT 'token-numeric' ,
-
   `servidor` ENUM('uva','livearchive','pku','tju','spoj') NULL DEFAULT NULL ,
-
   `id_remoto` VARCHAR(10) NULL DEFAULT NULL ,
-
   `tiempoLimite` INT(11) NULL DEFAULT '3000' ,
-
   `memoriaLimite` INT(11) NULL DEFAULT '64' ,
-
   `vistas` INT(11) NOT NULL DEFAULT '0' ,
-
   `envios` INT(11) NOT NULL DEFAULT '0' ,
-
   `aceptados` INT(11) NOT NULL DEFAULT '0' ,
-
   `dificultad` DOUBLE NOT NULL DEFAULT '0' ,
-
   `fechaDeCreacion` DATETIME NOT NULL DEFAULT 0000-00-00 00:00 COMMENT 'Guarda la fecha cuando se creó un problema para alimentar la consulta de \'agregados recientemente\'' ,
-
   `fuente` VARCHAR(256) NULL COMMENT 'Campo para que el creador escriba de dónde sacó el problema (si no es suyo totalmente).' ,
-
   PRIMARY KEY (`problemaID`) ,
-
   INDEX `autorID` (`autorID` ASC) ,
-
   CONSTRAINT `autorID`
-
     FOREIGN KEY (`autorID` )
-
     REFERENCES `openjuan`.`Usuarios` (`userID` )
-
     ON DELETE NO ACTION
-
     ON UPDATE NO ACTION)
-
 ENGINE = MyISAM
-
 AUTO_INCREMENT = 1
-
 DEFAULT CHARACTER SET = utf8
-
 COMMENT = 'Se creará un registro por cada problema que se importe de un juez externo, para beneficiar la estabilidad de las foreign keys en ProblemasConcurso; en el campo \'servidor\' se guardará la referencia para obtener la redacción.';
 
 
@@ -346,7 +319,8 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Ejecuciones` (
   `veredicto` ENUM('AC','WA','PE','RTE','MLE','TLE','RFE','JE') NOT NULL ,
   `tiempo` INT(11) NOT NULL DEFAULT '0' ,
   `memoria` INT(11) NOT NULL DEFAULT '0' ,
-  `puntuacion` DOUBLE NOT NULL DEFAULT '0' ,
+  `puntuacion` DOUBLE NOT NULL DEFAULT '0' , -- proporción (entre 0 y 1) de los casos resueltos correctamente
+  `puntuacion_concurso` DOUBLE NOT NULL DEFAULT '0' , -- puntuación ajustada según las reglas del concurso
   `ip` CHAR(15) NOT NULL ,
   `fecha` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ,
   PRIMARY KEY (`ejecucionID`) ,
