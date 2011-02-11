@@ -1,6 +1,6 @@
 #Features list
 ## Version 1
-## Revisión 9
+## Revisión 10
 **Deadline: Finales de Abril**
 
 **Objetivo: Tener corriendo mínimo básico para correr y evaluar concursos.**
@@ -49,6 +49,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * P1, Crear concursos con los problemas ya existentes.
     * P1, Seleccionar si el concurso es *abierto* o *cerrado*.
       * P1, Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
+      * P1, Generar un password y una URL específica para el concurso cerrado. Enviar datos por mail.
   * P4, Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición.
   * P0, **Modo entrenamiento perpetuo**
     * P0, Ver listado de problemas. (Ver [[Problemas mock-up]] ).
@@ -83,6 +84,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
       * P0, Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
       * P6 Pendiente BDD: Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.
   * P1 **Modo concurso live**
+    * P1 Si el concurso es privado y el usuario no está registrado en la lista, pedirle el password.
     * P1 Ver listado de problemas del concurso.
       * P1 Abrir y leer un problema del concurso.
         * P1 Seleccionar un idioma.
@@ -123,6 +125,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * P1 Crear concursos
     * P1 Seleccionar si el concurso es *abierto* o *cerrado*.
       * P1 Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
+      * P1       * P1, Generar un password y una URL específica para el concurso cerrado. Enviar datos por mail.
   * P5 Crear badges
     * P5 Configurar datos del badge (nombre, subir img, descripción corta, tip).
     * P5 Seleccionar los problemas necesarios para que se desbloquee el badge (AND entre todos ellos).
