@@ -2,6 +2,7 @@
 ##Revisión 7
 
 ##Changelist
+* Se agregó un status nuevo a los veredictos (Partial Accepted)
 * Agregando un campo para almacenar la puntuación de una ejecución en un concurso (para poder distinguir entre problemas resueltos, sin importar el concurso).
 * Agregando foreing keys a todo el mundo ftw.
 
@@ -316,7 +317,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Ejecuciones` (
   `guid` CHAR(32) NOT NULL ,
   `lenguaje` ENUM('c','cpp','java','py','rb','pl','cs','p') NOT NULL ,
   `estado` ENUM('nuevo','espera','compilando','ejecutando','listo') NOT NULL DEFAULT 'nuevo' ,
-  `veredicto` ENUM('AC','WA','PE','RTE','MLE','OLE','TLE','RFE','CE','JE') NOT NULL ,
+  `veredicto` ENUM('AC','PA','PE','WA','TLE','OLE','MLE','RTE','RFE','CE','JE') NOT NULL ,
   `tiempo` INT(11) NOT NULL DEFAULT '0' ,
   `memoria` INT(11) NOT NULL DEFAULT '0' ,
   `puntuacion` DOUBLE NOT NULL DEFAULT '0' , -- proporción (entre 0 y 1) de los casos resueltos correctamente
