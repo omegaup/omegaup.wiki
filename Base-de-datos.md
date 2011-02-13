@@ -1,7 +1,8 @@
 # Base de datos
-##Revisión 7
+##Revisión 8
 
 ##Changelist
+* Cambiado 'openjuan' por 'omegaup'
 * Se agregó un status nuevo a los veredictos (Partial Accepted)
 * Agregando un campo para almacenar la puntuación de una ejecución en un concurso (para poder distinguir entre problemas resueltos, sin importar el concurso).
 * Agregando foreing keys a todo el mundo ftw.
@@ -39,13 +40,13 @@ SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0;
 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0;
 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='TRADITIONAL';
 
-CREATE SCHEMA IF NOT EXISTS `openjuan` DEFAULT CHARACTER SET utf8 ;
-USE `openjuan` ;
+CREATE SCHEMA IF NOT EXISTS `omegaup` DEFAULT CHARACTER SET utf8 ;
+USE `omegaup` ;
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Paises`
+-- Table `omegaup`.`Paises`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Paises` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Paises` (
   `paisID` INT(11) NOT NULL ,
   `nombre` VARCHAR(50) NOT NULL ,
   PRIMARY KEY (`paisID`) )
@@ -55,9 +56,9 @@ COMMENT = 'Catálogos para la normalización';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Estados`
+-- Table `omegaup`.`Estados`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Estados` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Estados` (
   `estadoID` INT(11) NOT NULL ,
   `paisID` INT(11) NOT NULL ,
   `nombre` VARCHAR(50) NOT NULL ,
@@ -65,7 +66,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Estados` (
   INDEX `paisID` (`paisID` ASC) ,
   CONSTRAINT `paisID`
     FOREIGN KEY (`paisID` )
-    REFERENCES `openjuan`.`Paises` (`paisID` )
+    REFERENCES `omegaup`.`Paises` (`paisID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -74,9 +75,9 @@ COMMENT = 'Catálogos para la normalización';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Escuelas`
+-- Table `omegaup`.`Escuelas`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Escuelas` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Escuelas` (
   `escuelaID` INT(11) NOT NULL ,
   `estadoID` INT(11) NOT NULL ,
   `nombre` VARCHAR(50) NOT NULL ,
@@ -84,7 +85,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Escuelas` (
   INDEX `estadoID` (`estadoID` ASC) ,
   CONSTRAINT `estadoID`
     FOREIGN KEY (`estadoID` )
-    REFERENCES `openjuan`.`Estados` (`estadoID` )
+    REFERENCES `omegaup`.`Estados` (`estadoID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -93,9 +94,9 @@ COMMENT = 'Catálogos para la normalización';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Usuarios`
+-- Table `omegaup`.`Usuarios`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Usuarios` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Usuarios` (
   `userID` INT(11) NOT NULL AUTO_INCREMENT ,
   `username` VARCHAR(50) NOT NULL ,
   `password` CHAR(32) NULL DEFAULT NULL ,
@@ -116,17 +117,17 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Usuarios` (
   INDEX `escuelaID` (`escuelaID` ASC) ,
   CONSTRAINT `paisID`
     FOREIGN KEY (`paisID` )
-    REFERENCES `openjuan`.`Paises` (`paisID` )
+    REFERENCES `omegaup`.`Paises` (`paisID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `estadoID`
     FOREIGN KEY (`estadoID` )
-    REFERENCES `openjuan`.`Estados` (`estadoID` )
+    REFERENCES `omegaup`.`Estados` (`estadoID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `escuelaID`
     FOREIGN KEY (`escuelaID` )
-    REFERENCES `openjuan`.`Escuelas` (`escuelaID` )
+    REFERENCES `omegaup`.`Escuelas` (`escuelaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -136,16 +137,16 @@ COMMENT = 'Usuarios registrados. Toda la información debe ser opcional para el 
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`AuthTokens`
+-- Table `omegaup`.`AuthTokens`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`AuthTokens` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`AuthTokens` (
   `userID` INT(11) NOT NULL ,
   `authToken` VARCHAR(256) NOT NULL ,
   PRIMARY KEY (`authToken`) ,
   INDEX `userID` (`userID` ASC) ,
   CONSTRAINT `userID`
     FOREIGN KEY (`userID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -154,9 +155,9 @@ COMMENT = 'Tokens de autorización para los logins.';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Avisos`
+-- Table `omegaup`.`Avisos`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Avisos` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Avisos` (
   `avisoID` INT(11) NOT NULL AUTO_INCREMENT COMMENT 'Identificador del aviso' ,
   `userID` INT(11) NOT NULL COMMENT 'UserID del autor de este aviso' ,
   `fecha` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP COMMENT 'Fecha de creacion de este aviso' ,
@@ -165,7 +166,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Avisos` (
   INDEX `userID` (`userID` ASC) ,
   CONSTRAINT `userID`
     FOREIGN KEY (`userID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -175,9 +176,9 @@ COMMENT = 'Sistema de mensajería dentro del sitio. Queda pendiente clarificacio
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`CambioPass`
+-- Table `omegaup`.`CambioPass`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`CambioPass` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`CambioPass` (
   `userID` INT(11) NOT NULL COMMENT 'Identificador de a que usuario pertenece este token' ,
   `token` CHAR(64) NOT NULL COMMENT 'El token que se genera aleatoriamente para luego comparar cuando el usuario haga click en el link' ,
   `ip` CHAR(15) NOT NULL COMMENT 'El ip desde donde se genero este reseteo de password' ,
@@ -186,7 +187,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`CambioPass` (
   INDEX `userID` (`userID` ASC) ,
   CONSTRAINT `userID`
     FOREIGN KEY (`userID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -195,9 +196,9 @@ COMMENT = 'Cuando alguien solicita un nuevo password, se genera un token, se gua
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Mensajes`
+-- Table `omegaup`.`Mensajes`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Mensajes` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Mensajes` (
   `mensajeID` INT(11) NOT NULL AUTO_INCREMENT ,
   `leido` TINYINT(1) NOT NULL DEFAULT '0' ,
   `deID` INT(11) NOT NULL ,
@@ -208,7 +209,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Mensajes` (
   INDEX `deID` (`deID` ASC, `paraID` ASC) ,
   CONSTRAINT `deID`
     FOREIGN KEY (`deID` , `paraID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` , `userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` , `userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -218,9 +219,9 @@ COMMENT = 'Sistema de mensajería dentro del sitio.';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Problemas`
+-- Table `omegaup`.`Problemas`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Problemas` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Problemas` (
   `problemaID` INT(11) NOT NULL AUTO_INCREMENT ,
   `publico` TINYINT(1) NOT NULL DEFAULT '1' ,
   `autorID` INT(11) NOT NULL ,
@@ -241,7 +242,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Problemas` (
   INDEX `autorID` (`autorID` ASC) ,
   CONSTRAINT `autorID`
     FOREIGN KEY (`autorID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -251,9 +252,9 @@ COMMENT = 'Se creará un registro por cada problema que se importe de un juez ex
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Concursos`
+-- Table `omegaup`.`Concursos`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Concursos` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Concursos` (
   `concursoID` INT(11) NOT NULL AUTO_INCREMENT COMMENT 'El identificador unico para cada concurso' ,
   `titulo` VARCHAR(256) NOT NULL COMMENT 'El titulo que aparecera en cada concurso' ,
   `descripcion` TINYTEXT NOT NULL COMMENT 'Una breve descripcion de cada concurso.' ,
@@ -268,12 +269,12 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Concursos` (
   INDEX `repeticionID` (`concursoID` ASC) ,
   CONSTRAINT `creadorID`
     FOREIGN KEY (`creadorID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `repeticionID`
     FOREIGN KEY (`concursoID` )
-    REFERENCES `openjuan`.`Concursos` (`concursoID` )
+    REFERENCES `omegaup`.`Concursos` (`concursoID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -282,9 +283,9 @@ COMMENT = 'Concursos que se llevan a cabo en el juez.';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`ProblemasConcurso`
+-- Table `omegaup`.`ProblemasConcurso`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`ProblemasConcurso` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`ProblemasConcurso` (
   `concursoID` INT(11) NOT NULL ,
   `problemaID` INT(11) NOT NULL ,
   `puntos` DOUBLE NOT NULL DEFAULT '1' ,
@@ -293,12 +294,12 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`ProblemasConcurso` (
   INDEX `problemaID` (`problemaID` ASC) ,
   CONSTRAINT `concursoID`
     FOREIGN KEY (`concursoID` )
-    REFERENCES `openjuan`.`Concursos` (`concursoID` )
+    REFERENCES `omegaup`.`Concursos` (`concursoID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `problemaID`
     FOREIGN KEY (`problemaID` )
-    REFERENCES `openjuan`.`Problemas` (`problemaID` )
+    REFERENCES `omegaup`.`Problemas` (`problemaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -307,9 +308,9 @@ COMMENT = 'Relacion entre Concursos y los problemas que tiene este';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Ejecuciones`
+-- Table `omegaup`.`Ejecuciones`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Ejecuciones` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Ejecuciones` (
   `ejecucionID` INT(11) NOT NULL AUTO_INCREMENT ,
   `usuarioID` INT(11) NOT NULL ,
   `problemaID` INT(11) NOT NULL ,
@@ -330,12 +331,12 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Ejecuciones` (
   INDEX `concursoID` () ,
   CONSTRAINT `usuarioID`
     FOREIGN KEY (`usuarioID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `problemaID`
     FOREIGN KEY (`problemaID` )
-    REFERENCES `openjuan`.`Problemas` (`problemaID` )
+    REFERENCES `omegaup`.`Problemas` (`problemaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -345,9 +346,9 @@ COMMENT = 'Estado de todas las ejecuciones. Hay un campo de Concurso, donde es e
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`CoderDelMes`
+-- Table `omegaup`.`CoderDelMes`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`CoderDelMes` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`CoderDelMes` (
   `coderID` INT(11) NOT NULL AUTO_INCREMENT ,
   `descripcion` TINYTEXT NULL ,
   `fecha` DATE NOT NULL DEFAULT 1000-01-01 COMMENT 'Fecha no es UNIQUE por si hay más de 1 coder de mes.' ,
@@ -356,7 +357,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`CoderDelMes` (
   INDEX `coderDelMesID` (`coderID` ASC) ,
   CONSTRAINT `coderDelMesID`
     FOREIGN KEY (`coderID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -365,9 +366,9 @@ COMMENT = 'Guardar histórico de coders del mes de forma sencilla.';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`ConcursanteConcursos`
+-- Table `omegaup`.`ConcursanteConcursos`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`ConcursanteConcursos` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`ConcursanteConcursos` (
   `userID` INT(11) NOT NULL ,
   `concursoID` INT(11) NOT NULL ,
   PRIMARY KEY (`userID`, `concursoID`) ,
@@ -375,12 +376,12 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`ConcursanteConcursos` (
   INDEX `concursoID` (`concursoID` ASC) ,
   CONSTRAINT `userID`
     FOREIGN KEY (`userID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `concursoID`
     FOREIGN KEY (`concursoID` )
-    REFERENCES `openjuan`.`Concursos` (`concursoID` )
+    REFERENCES `omegaup`.`Concursos` (`concursoID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -389,9 +390,9 @@ COMMENT = 'Si un concurso es cerrado, esta será la tabla de donde se obtendrán
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Favoritos`
+-- Table `omegaup`.`Favoritos`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Favoritos` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Favoritos` (
   `userID` INT(11) NOT NULL ,
   `problemaID` INT(11) NOT NULL ,
   PRIMARY KEY (`userID`, `problemaID`) ,
@@ -399,12 +400,12 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Favoritos` (
   INDEX `problemaID` (`problemaID` ASC) ,
   CONSTRAINT `userID`
     FOREIGN KEY (`userID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `problemaID`
     FOREIGN KEY (`problemaID` )
-    REFERENCES `openjuan`.`Problemas` (`problemaID` )
+    REFERENCES `omegaup`.`Problemas` (`problemaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -413,9 +414,9 @@ COMMENT = 'Si un usuario marca como favorito un problema, se crea un registro en
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Tags`
+-- Table `omegaup`.`Tags`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Tags` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Tags` (
   `tagID` INT(11) NOT NULL AUTO_INCREMENT ,
   `nombre` VARCHAR(45) NOT NULL ,
   `descripcion` TINYTEXT NULL ,
@@ -426,9 +427,9 @@ COMMENT = 'Guarda los tags para los problemas';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`TagsProblemas`
+-- Table `omegaup`.`TagsProblemas`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`TagsProblemas` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`TagsProblemas` (
   `problemaID` INT(11) NOT NULL ,
   `tagID` INT(11) NOT NULL ,
   PRIMARY KEY (`problemaID`, `tagID`) ,
@@ -436,12 +437,12 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`TagsProblemas` (
   INDEX `problemaID` (`problemaID` ASC) ,
   CONSTRAINT `tagID`
     FOREIGN KEY (`tagID` )
-    REFERENCES `openjuan`.`Tags` (`tagID` )
+    REFERENCES `omegaup`.`Tags` (`tagID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `problemaID`
     FOREIGN KEY (`problemaID` )
-    REFERENCES `openjuan`.`Problemas` (`problemaID` )
+    REFERENCES `omegaup`.`Problemas` (`problemaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -450,9 +451,9 @@ COMMENT = 'Guarda la relacion entre Problemas y sus Tags';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Idiomas`
+-- Table `omegaup`.`Idiomas`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Idiomas` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Idiomas` (
   `idiomaID` INT(11) NOT NULL AUTO_INCREMENT ,
   `nombre` VARCHAR(45) NOT NULL ,
   `paisID` INT(11) NULL COMMENT 'Se guarda la relación con el país para defaultear más rápido.' ,
@@ -461,7 +462,7 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Idiomas` (
   INDEX `paisID` (`paisID` ASC) ,
   CONSTRAINT `paisID`
     FOREIGN KEY (`paisID` )
-    REFERENCES `openjuan`.`Paises` (`paisID` )
+    REFERENCES `omegaup`.`Paises` (`paisID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -470,9 +471,9 @@ COMMENT = 'Lista de idiomas que potencialmente se soportarían.';
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`ProblemasIdiomas`
+-- Table `omegaup`.`ProblemasIdiomas`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`ProblemasIdiomas` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`ProblemasIdiomas` (
   `problemaID` INT(11) NOT NULL ,
   `idiomaID` INT(11) NOT NULL ,
   `traductorID` INT(11) NOT NULL ,
@@ -482,17 +483,17 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`ProblemasIdiomas` (
   INDEX `traductorID` (`traductorID` ASC) ,
   CONSTRAINT `problemaID`
     FOREIGN KEY (`problemaID` )
-    REFERENCES `openjuan`.`Problemas` (`problemaID` )
+    REFERENCES `omegaup`.`Problemas` (`problemaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `idiomaID`
     FOREIGN KEY (`idiomaID` )
-    REFERENCES `openjuan`.`Idiomas` (`idiomaID` )
+    REFERENCES `omegaup`.`Idiomas` (`idiomaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `traductorID`
     FOREIGN KEY (`traductorID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
@@ -501,9 +502,9 @@ COMMENT = 'Se crea un registro aquí por cada idioma que tenga el problema. Las 
 
 
 -- -----------------------------------------------------
--- Table `openjuan`.`Clarificaciones`
+-- Table `omegaup`.`Clarificaciones`
 -- -----------------------------------------------------
-CREATE  TABLE IF NOT EXISTS `openjuan`.`Clarificaciones` (
+CREATE  TABLE IF NOT EXISTS `omegaup`.`Clarificaciones` (
   `clarificacionID` INT(11) NOT NULL AUTO_INCREMENT ,
   `autorID` INT(11) NOT NULL COMMENT 'Autor de la clarificación.' ,
   `mensaje` TEXT NOT NULL ,
@@ -518,22 +519,22 @@ CREATE  TABLE IF NOT EXISTS `openjuan`.`Clarificaciones` (
   INDEX `autorID` (`autorID` ASC) ,
   CONSTRAINT `problemaID`
     FOREIGN KEY (`problemaID` )
-    REFERENCES `openjuan`.`Problemas` (`problemaID` )
+    REFERENCES `omegaup`.`Problemas` (`problemaID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `concursoID`
     FOREIGN KEY (`concursoID` )
-    REFERENCES `openjuan`.`Concursos` (`concursoID` )
+    REFERENCES `omegaup`.`Concursos` (`concursoID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
   CONSTRAINT `autorID`
     FOREIGN KEY (`autorID` )
-    REFERENCES `openjuan`.`Usuarios` (`userID` )
+    REFERENCES `omegaup`.`Usuarios` (`userID` )
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = MyISAM
 DEFAULT CHARACTER SET = utf8
-COMMENT = 'Se guardan las clarificaciones, con un campo (Publicacble) que indica si la clarificación se publica a la banda en general o sólo le aparece al concursante que la creó.';
+COMMENT = 'Se guardan las clarificaciones, con un campo (Publicable) que indica si la clarificación se publica a la banda en general o sólo le aparece al concursante que la creó.';
 
 
 
