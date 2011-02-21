@@ -50,6 +50,7 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
     * P1, Seleccionar si el concurso es *abierto* o *cerrado*.
       * P1, Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
       * P1, Generar un password y una URL específica para el concurso cerrado. Enviar datos por mail.
+      * P2  Posibilidad de crear una ventana para el concurso tipo USACO. Es decir, concurso.inicio y concurso.final se vuelve un intervalo de fechas en las que puede entrar, pero una vez adentro, solo tendrá concurso.window_length tiempo para enviar soluciones el concurso.
   * P4, Dado un concurso pasado (sea abierto o cerrado), crear una repetición abierta estilo "ghost mode" donde los envíos oficiales del concurso se vayan produciendo "en tiempo real" junto con los envíos de la repetición.
   * P0, **Modo entrenamiento perpetuo**
     * P0, Ver listado de problemas. (Ver [[Problemas mock-up]] ).
@@ -84,7 +85,9 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
       * P0, Sólo puede ver códigos ajenos si el concursante tiene una mejor solución. 
       * P6 Pendiente BDD: Link la 'entrada' (tipo foro) sobre la discusión a el problema en cuestión.
   * P1 **Modo concurso live**
-    * P1 Si el concurso es privado y el usuario no está registrado en la lista, pedirle el password.
+    * P1 Si el concurso es privado y el usuario no está registrado en la lista del concurso, pedirle el password.
+    * P2 Guardar la hora a la que accesa el usuario por primera vez (horaPrimerLogin)
+    * P2 Validar que el usuario aun este en la ventana del concurso (horaPrimerLogin, horaPrimerLogin+window_length) para que pueda ver y enviar soluciones a los problemas. 
     * P1 Ver listado de problemas del concurso.
       * P1 Abrir y leer un problema del concurso.
         * P1 Seleccionar un idioma.
@@ -125,7 +128,8 @@ Cada feature tiene una prioridad indicada con *Px*, entre menor sea *x*, mayor p
   * P1 Crear concursos
     * P1 Seleccionar si el concurso es *abierto* o *cerrado*.
       * P1 Seleccionar a los usuarios que pueden entrar a los concursos cerrados.
-      * P1       * P1, Generar un password y una URL específica para el concurso cerrado. Enviar datos por mail.
+      * P1, Generar un password y una URL específica para el concurso cerrado. Enviar datos por mail.
+      * P2  Posibilidad de crear una ventana para el concurso tipo USACO. Es decir, concurso.inicio y concurso.final se vuelve un intervalo de fechas en las que puede entrar, pero una vez adentro, solo tendrá concurso.window_length tiempo para enviar soluciones el concurso.
   * P5 Crear badges
     * P5 Configurar datos del badge (nombre, subir img, descripción corta, tip).
     * P5 Seleccionar los problemas necesarios para que se desbloquee el badge (AND entre todos ellos).
