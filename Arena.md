@@ -151,7 +151,7 @@ Devuelve la lista de problemas de un concurso. Si el concurso aún no empieza y 
 
 # APIs por documentar
 
-Los que puede ver directamente el usuario:
+Los que te regresan algún tipo de HTML:
 
 * `/arena/` - Regresa el HTML de la arena. Muestra una ventanita de login o lista de concursos.
 * `/arena/res/` - Recursos que se servirán tal-cual para la arena. jQuery, imágenes, CSS, etc.
