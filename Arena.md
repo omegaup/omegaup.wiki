@@ -176,6 +176,7 @@ Los que no:
 * `/arena/problem/create/` - Crea un nuevo problema
 * `/arena/notification/send/` - Envía una notificación
 * `/arena/notification/receive/` - Recibe notificaciones
-* `/arena/clarification/send/` - Contesta una clarificación
+* `/arena/clarification/send/` - Envía una clarificación
+* `/arena/clarification/answer/` - Contesta una clarificación
 * `/arena/clarification/receive/` - Lee todas las clarificaciones
 * `/arena/events/` - Comet-related
