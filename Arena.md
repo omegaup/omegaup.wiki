@@ -3,7 +3,7 @@ _Arena_ es un servicio web al que _Frontend_ tiene que llamar para todo lo relac
 Toda la comunicación con _Arena_ se realizará a partir del API mostrado a continuación. Todas las llamadas serán a través de JSON.
 
 # Generalidades
-La mayoría de las llamadas al API necesitan un parámetro `auth_token`, que se puede obtener llamando a `/arena/login/` o a uno de los métodos de autenticación más fancies de _Frontend_ (como la autenticación a través de Facebook o Google). Para hacerle la vida más fácil a todos, este `auth_token` se puede enviar también por medio de las Cookies. Eso quiere decir que en la primera implementación de _Frontend_, si al PHPSESSID se le cambia el nombre por 'auth_token', será transparente al usuario.
+La mayoría de las llamadas al API necesitan un parámetro `auth_token`, que se puede obtener llamando a `/arena/login/` o a uno de los métodos de autenticación más fancies de _Frontend_ (como la autenticación a través de Facebook o Google). Para hacerle la vida más fácil a todos, este `auth_token` se puede enviar también por medio de las Cookies. Eso quiere decir que en la primera implementación de _Frontend_, si al `PHPSESSID` se le cambia el nombre por `auth_token`, será transparente al usuario.
 
 Todas las llamadas pueden fallar por múltiples razones. Por eso, todas las respuestas tienen un campo llamado 'status', que en llamadas exitosas tendrán el valor literal 'ok', pero cuando exista algún error leerán 'error', y habrá un campo llamado 'error' que contendrá una descripción legible (en inglés) del error, y un campo 'errorcode' que tendrá un identificador de error que después se puede buscar en una lista de traducciones para entender el problema.
 
@@ -19,7 +19,7 @@ Además de las descripciones de error, el servidor establecerá el status HTTP a
 # Autenticación
 
 ## Login
-`/arena/login/`
+`/arena/auth/login/`
 
 Obtiene un `auth_token`. Únicamente soporta autenticación de username/password. Si se desean otros tipos de autenticación, referirse a _Frontend_.
 
@@ -34,7 +34,7 @@ Obtiene un `auth_token`. Únicamente soporta autenticación de username/password
     }
 
 ## Logout
-`/arena/logout/`
+`/arena/auth/logout/`
 
 Destruye el `auth_token`, terminando la sesión.
 
@@ -155,9 +155,9 @@ Los que te regresan algún tipo de HTML:
 
 * `/arena/` - Regresa el HTML de la arena. Muestra una ventanita de login o lista de concursos.
 * `/arena/res/` - Recursos que se servirán tal-cual para la arena. jQuery, imágenes, CSS, etc.
-* `/arena/{token}/` - Regresa el HTML del concurso, aunque {token} sea inválido. JS tiene que verificarlo.
-* `/arena/scoreboard/{token}/` - Regresa el HTML del scoreboard, aunque {token} sea inválido. JS tiene que verificarlo. Puede que no necesite auth.
-* `/arena/admin/{token}/` - Regresa el HTML del panel de administración, aunque {token} sea inválido. JS tiene que verificarlo.
+* `/arena/{token}/` - Regresa el HTML del concurso, aunque {token} sea inválido. JS tiene que verificarlo. Token no puede ser `res`, `auth`, `contest`, `run`, `problem`, `clarification`, `notification` o `events`.
+* `/arena/{token}/scoreboard/` - Regresa el HTML del scoreboard, aunque {token} sea inválido. JS tiene que verificarlo. Puede que no necesite auth.
+* `/arena/{token}/admin/` - Regresa el HTML del panel de administración, aunque {token} sea inválido. JS tiene que verificarlo.
 
 Los que no: 
 
@@ -177,5 +177,5 @@ Los que no:
 * `/arena/notification/send/` - Envía una notificación
 * `/arena/notification/receive/` - Recibe notificaciones
 * `/arena/clarification/send/` - Contesta una clarificación
-* `/arena/clarifications/receive/` - Lee todas las clarificaciones
+* `/arena/clarification/receive/` - Lee todas las clarificaciones
 * `/arena/events/` - Comet-related
