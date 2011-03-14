@@ -67,8 +67,7 @@ Muestra los concursos ocultos únicamente si eres un invitado de dicho concurso.
             'start_time': date,
             'finish_time': date,
             'window_length': int, // minutos
-            'director_id': int,
-            'director_username': string,
+            'director': string, // username del director del concurso
             'token': string
         }, ...
     ]
@@ -90,8 +89,7 @@ Obtiene la información de un concurso mediante su token. El concurso puede que 
         'start_time': date,
         'finish_time': date,
         'window_length': int, // minutos
-        'director_id': int,
-        'director_username': string,
+        'director': string, // username del director del concurso
         'rerun_token': string, // puede ser null
         'scoreboard': int, // Entero del 0 al 100, indicando el porcentaje de tiempo que el scoreboard será visible
         'partial_score': boolean, // Verdadero si el usuario recibirá puntaje parcial para problemas no resueltos en todos los casos
