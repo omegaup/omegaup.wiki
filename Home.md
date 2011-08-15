@@ -28,6 +28,4 @@ Estos son los componentes de OpenJuan y cómo se conectan entre sí _(los nombre
 * [[HappyMeal]]: _HappyMeal_ (o _CajitaFeliz_) es un frontend minimalista para OpenJuan que únicamente sirve para concursos y administración de problemas. Esto va a ser útil cuando presentemos nuestro Judge-in-a-box. Este componente es _la_ razón por la cual _Arena_ y _Runner_ deben estar lo más des-centralizados posibles. Esto se hará en la versión 2 ó 3.
 
 ## Mision
-Elevar la cota inferior del nivel nacional en algoritmos. Hay que planear un área de entrenamiento y tutoriales (hay que pedirle ayuda a ex-acmeros para esto). También hay que ver si podemos usar las teorías locas de misof para poder obtener dificultades relativas para los problemas.
-
-_hay que empezar a pensar cómo vamos a medir esto_
+Elevar la cota inferior del nivel nacional en algoritmos. 
