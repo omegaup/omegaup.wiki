@@ -1,9 +1,4 @@
 # Home
-## Pasos para el éxito
-* Crear un entorno de concursos desacoplado del ANPA como para fines de abril
-* Módulo amigable para los profes/contest managers
-* ?????
-* Profit!
 
 ## Se te ocurrió algo nuevo?
 Véase [[Ideas]]
