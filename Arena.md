@@ -30,6 +30,8 @@ Se envía auth token para terminar la sesión.
 # Contest
 ## GET `/contests/`
 Lista (por default de los últimos 10 concursos) que el usuario "puede ver"
+## POST `/contests/new``
+Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin problemas asociados.
 
 ## GET `/contests/show/:id`
 Si el usuario puede verlos, muestra los detalles del concurso :id ( info mínima de los problemas, tiempo restante, mini-ranking… un query sencillito, carismático y cacheable).
@@ -40,6 +42,9 @@ Si el usuario puede verlo, Muestra el ranking completo del contest ID.
 # Problems
 ## GET `/contests/:id/problem/:id`
 Si el usuario puede verlo, muestra el contenido del problema y referencias a las soluciones que ha enviado ese problema. Por el momento, propongo diferenciar los problemas que se esten usando en un concurso en vivo de los que son "estáticos" por la URI. Es decir, un problema en vivo siempre estará dentro de un concurso, es por eso que requiere su concurso/:id/... En cambio, un problema estático podrá ser accesado en un futuro solamente por /problems/:id, 
+
+## POST `/contests/:id/problem/new`
+Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al concurso :id
 
 # Runs
 ## POST `/runs/new`
@@ -64,6 +69,9 @@ Si el usuario tiene permiso, la API regresa la pregunta y la respuesta asociada 
 # Notifications
 # GET `/noticitacions/contest/:id`
 Si el usuario tiene permiso, la API regresa la lista de notificaciones que los jueces han mandado sobre un concurso :id en particular.
+
+# POST `/notifications/new``
+Si el usuario tiene permisos de juez o admin, crea una nueva notificación.
 
 # Regresan HTML:
 ## GET `/arena/`
