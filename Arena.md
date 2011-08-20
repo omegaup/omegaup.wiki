@@ -2,6 +2,7 @@ Arena es un servicio web al que Frontend tiene que llamar para todo lo relaciona
 
 # Generalidades
 
+* Dado que sólo tenemos SSL en www.omegaup.com, la API estara bajo el path *www.omegaup.com/arena/*
 * La mayoría de las llamadas al API necesitan un parámetro `auth_token`, que se puede obtener llamando a `/arena/login/`
 * El manejo de sesiones será a través de cookies, permitiéndonos usar `GET` en llamadas que necesitan autenticación.
 * El envío de parámetros será a través de *JSON*.
