@@ -22,30 +22,53 @@ Arena es un servicio web al que Frontend tiene que llamar para todo lo relaciona
 # Authentication
 
 ## POST `/auth/login`
+Se envía user name y password, se recibe auth token
+
 ## POST `/auth/logout`
+Se envía auth token para terminar la sesión.
 
 # Contest
 ## GET `/contests/`
+Lista (por default de los últimos 10 concursos) que el usuario "puede ver"
+
 ## GET `/contests/show/:id`
+Si el usuario puede verlos, muestra los detalles del concurso :id ( info mínima de los problemas, tiempo restante, mini-ranking… un query sencillito, carismático y cacheable).
+
 ## GET `/contests/ranking/:id`
+Si el usuario puede verlo, Muestra el ranking completo del contest ID.
 
 # Problems
 ## GET `/contests/:id/problem/:id`
+Si el usuario puede verlo, muestra el contenido del problema y referencias a las soluciones que ha enviado ese problema. Por el momento, propongo diferenciar los problemas que se esten usando en un concurso en vivo de los que son "estáticos" por la URI. Es decir, un problema en vivo siempre estará dentro de un concurso, es por eso que requiere su concurso/:id/... En cambio, un problema estático podrá ser accesado en un futuro solamente por /problems/:id, 
 
 # Runs
 ## POST `/runs/new`
+Si el usuario tiene permiso, El usuario envía una solución.  En los parámetros se envía el ID del problema y del concurso.
+
 ## GET `/runs/show/:id`
+Si el usuario tiene permiso, puede ver su solución y el estado de la misma  (pending… grading… done… y la calificación). 
+
 ## GET `/runs/problem/:id`
+Si el usuario tiene permiso, regresa las referencias a las últimas 5 soluciones a un problema en particular que el mismo usuario ha enviado, y su estado y calificación.
 
 # Clarifications
 ## POST `/clarifications/new`
+Si el usuario tiene permiso, envía una clarificación sobre un problema en particular.  En los parámetros se envía el ID del problema. La API regresa un ID para trackearla de alguna forma.
+
 ## GET `/clarifications/problem/:id`
+Regresa TODAS las clarificaciones de un problema en particular, a las cuales el usuario puede ver (equivale a las que el personalmente mandó más todas las clarificaciones del problema marcadas como globales)
+
 ## GET `/clarifications/show/:id`
+Si el usuario tiene permiso, la API regresa la pregunta y la respuesta asociada con la clarifiación :id.
 
 # Notifications
 # GET `/noticitacions/contest/:id`
+Si el usuario tiene permiso, la API regresa la lista de notificaciones que los jueces han mandado sobre un concurso :id en particular.
 
 # Regresan HTML:
 ## GET `/arena/`
+Regresa el HTML de la arena. Si el usuario no esta loggeado, muestra el login. Si está loggeado, por el momento muestra la lista de concursos obtenida por /contests/
 ## GET `/arena/:contest_alias`
+Si el usuario puede verlo, regresa el HTML asociado a un concurso, /contests/:id
 ## GET `/arena/:contest_alias/scoreboard`
+Si el usuario puede verlo, regresa el HTML asociado a un concurso, arreglando de forma bonita los contenidos de /contests/ranking/:id
