@@ -23,7 +23,7 @@ Arena es un servicio web al que Frontend tiene que llamar para todo lo relaciona
 # Authentication
 
 ### POST `/auth/login`
-Se envía user name y password, se recibe auth token
+Se envía user name y password, se recibe auth token. Lost auth tokens seran validos por 24 horas y sera una cadena de no mas de 128 caracteres.
 
 * Params
   * `username` Plain text username or email.  
