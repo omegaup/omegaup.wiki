@@ -25,6 +25,12 @@ Arena es un servicio web al que Frontend tiene que llamar para todo lo relaciona
 ### POST `/auth/login`
 Se envía user name y password, se recibe auth token
 
+* Params
+  * `username` Plain text username or email.  
+  * `password` Plain text password . 
+* Returns
+  * `auth_token` Token for this session.
+
 ### POST `/auth/logout`
 Se envía auth token para terminar la sesión.
 
