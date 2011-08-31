@@ -5,6 +5,7 @@ Finalmente, debemos probar problemas de seguridad.
 
 # Herramientas
 Una búsqueda rápida en Google dice que podríamos usar
+
 * [Selenium](http://seleniumhq.org/)
 * [Jasmine](https://github.com/pivotal/jasmine/wiki)
 
@@ -14,6 +15,7 @@ Igual y podríamos probar desde PHP con algo como [PHPUnit](https://github.com/s
 
 ## Configuración
 Le damos al sistema de pruebas dos cosas:
+
 * Login de administrador
 * Dirección de una instancia de OmegaUp para probar
 
