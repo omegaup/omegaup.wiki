@@ -8,6 +8,7 @@ Una búsqueda rápida en Google dice que podríamos usar
 
 * [Selenium](http://seleniumhq.org/)
 * [Jasmine](https://github.com/pivotal/jasmine/wiki)
+* [Windmill](http://www.getwindmill.com/)
 
 Igual y podríamos probar desde PHP con algo como [PHPUnit](https://github.com/sebastianbergmann/phpunit/)
 
