@@ -46,22 +46,22 @@ Lista (por default de los últimos 10 concursos) que el usuario "puede ver".
     }
 
 #### Salida
-[
-    {
-        'id': int // ID del concurso
-        'title': string // Título de cada concurso
-        'description': string // Descripción de cada concurso
-        'start_time': datetime // Hora de inicio
-        'finish_time': datetime // Hora de terminación del concurso
-        'public': bool // Indica si el concurso es público o no.
-        'token': string // Almacenará el token necesario para acceder al concurso
-        'director': {
-            'id': int // ID del usuario creador del concurso
-            'username':string // Username del creador del concurson
-         }
-    },
-    ....
-]
+    [
+        {
+            'id': int // ID del concurso
+            'title': string // Título de cada concurso
+            'description': string // Descripción de cada concurso
+            'start_time': datetime // Hora de inicio
+            'finish_time': datetime // Hora de terminación del concurso
+            'public': bool // Indica si el concurso es público o no.
+            'token': string // Almacenará el token necesario para acceder al concurso
+            'director': {
+                'id': int // ID del usuario creador del concurso
+                'username':string // Username del creador del concurson
+             }
+        },
+        ....
+    ]
 ### POST `/contests/new`
 Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin problemas asociados.
 
