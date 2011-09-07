@@ -55,10 +55,7 @@ Lista (por default de los últimos 10 concursos) que el usuario "puede ver".
             'finish_time': datetime // Hora de terminación del concurso
             'public': bool // Indica si el concurso es público o no.
             'token': string // Almacenará el token necesario para acceder al concurso
-            'director': {
-                'id': int // ID del usuario creador del concurso
-                'username':string // Username del creador del concurson
-             }
+            'director_id':int // ID del director/creador del concurso             
         },
         ....
     ]
