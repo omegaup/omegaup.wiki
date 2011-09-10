@@ -61,6 +61,8 @@ Lista (por default de los últimos 10 concursos) que el usuario "puede ver".
     ]
 ### POST `/contests/new`
 Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin problemas asociados.
+
+#### Parámetros
     {
          'title' : string // Título del contest
          'description' : string
@@ -78,8 +80,6 @@ Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin proble
          'penalty' : int (0, INF) Entero indicando el nÃºmero de minutos con que se penaliza por recibir un no-accepted
          'time_start' : enum (contest, problem) Indica el momento cuando se inicia a contar el timpo: cuando inicia el concurso o cuando se abre el problema
     }
-
-#### Parámetros
 
 ### GET `/contests/show/:id`
 Si el usuario puede verlos, muestra los detalles del concurso :id ( info mínima de los problemas, tiempo restante, mini-ranking… un query sencillito, carismático y cacheable).
