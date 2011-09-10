@@ -84,6 +84,37 @@ Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin proble
 ### GET `/contests/show/:id`
 Si el usuario puede verlos, muestra los detalles del concurso :id ( info mínima de los problemas, tiempo restante, mini-ranking… un query sencillito, carismático y cacheable).
 
+#### Parámetros
+    {
+        'contest_id' : int ID del concurso
+    }
+
+#### Salida
+    {       
+        'title': string // Título de cada concurso
+        'description': string // Descripción de cada concurso
+        'start_time': datetime // Hora de inicio
+        'finish_time': datetime // Hora de terminación del concurso
+        'window_length' : int // Indica el tiempo que tiene el usuario para envÃ­ar soluciÃ³n, si es NULL entonces serÃ¡ durante todo el tiempo del concurso
+        'token': string // AlmacenarÃ¡ el token necesario para acceder al concurso
+        'scoreboard': int // Entero del 0 al 100, indicando el porcentaje de tiempo que el scoreboard serÃ¡ visible
+        'points_decay_factor': int // El factor de decaimiento de los puntos de este concurso. El default es 0 (no decae). TopCoder es 0.7
+        'partial_score' : bool // Verdadero si el usuario recibirÃ¡ puntaje parcial para problemas no resueltos en todos los casos
+        'sumbissions_gap : int // Tiempo mÃ­nimo en segundos que debe de esperar un usuario despues de realizar un envÃ­o para hacer otro
+        'feedback' : enum
+        'penalty' : int // Entero indicando el nÃºmero de minutos con que se penaliza por recibir un no-accepted
+        'time_start' : int // Indica el momento cuando se inicia a contar el timpo: cuando inicia el concurso o cuando se abre el problema
+        {
+             aquí van los problemas del contest
+        }
+        {
+             aquí va el mini rankig si es que se puede ver aun OMG
+        }
+
+
+    }
+
+
 ### GET `/contests/ranking/:id`
 Si el usuario puede verlo, Muestra el ranking completo del contest ID.
 
