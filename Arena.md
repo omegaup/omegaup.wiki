@@ -61,8 +61,27 @@ Lista (por default de los últimos 10 concursos) que el usuario "puede ver".
     ]
 ### POST `/contests/new`
 Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin problemas asociados.
+    {
+         'title' : string // Título del contest
+         'description' : string
+         'start_time' : datetime // Hora de inicio del concurso
+         'finish_time' : datetime // Hora de final del concurso
+         'window_length' : int // Opcional
+         'rerun_id' : int // Opcional (Not yet implemented)
+         'public' : bool // Concurso público o no
+         'token' : string // AlmacenarÃ¡ el token necesario para acceder al concurso
+         'scoreboard' : int (0,100) // Porcentaje de tiempo durante el cual el scoreboard es visible
+         'points_decay_factor : double (0,1)
+         'partial_score' : bool Verdadero si el usuario recibirÃ¡ puntaje parcial para problemas no resueltos en todos los casos
+         'submissions_gap' : int (0, finish_time - start_time) Tiempo mÃ­nimo en segundos que debe de esperar un usuario despues de realizar un envÃ­o para hacer otro
+         'feedback' : enum (no, yes, partial) 
+         'penalty' : int (0, INF) Entero indicando el nÃºmero de minutos con que se penaliza por recibir un no-accepted
+         'time_start' : enum (contest, problem) Indica el momento cuando se inicia a contar el timpo: cuando inicia el concurso o cuando se abre el problema
+    }
 
-## GET `/contests/show/:id`
+#### Parámetros
+
+### GET `/contests/show/:id`
 Si el usuario puede verlos, muestra los detalles del concurso :id ( info mínima de los problemas, tiempo restante, mini-ranking… un query sencillito, carismático y cacheable).
 
 ### GET `/contests/ranking/:id`
