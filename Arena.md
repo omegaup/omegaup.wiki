@@ -124,6 +124,19 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
 
 ### POST `/contests/:id/problem/new`
 Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al concurso :id
+    {
+        title : string
+        alias : string - opcional
+        validator : enum ( 'remote','literal','token','token-caseless','token-numeric' ),
+        time_limit : int  (ms) 
+        memory_limit : int (KB)
+        source : string HTML
+        order : string enum('normal','inverse')
+        
+    }
+
+
+
 
 # Runs
 ### POST `/runs/new`
