@@ -81,13 +81,11 @@ Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin proble
          'time_start' : enum (contest, problem) Indica el momento cuando se inicia a contar el timpo: cuando inicia el concurso o cuando se abre el problema
     }
 
-### GET `/contests/show/:id`
+### GET `/contests/:id/`
 Si el usuario puede verlos, muestra los detalles del concurso :id ( info mínima de los problemas, tiempo restante, mini-ranking… un query sencillito, carismático y cacheable).
 
 #### Parámetros
-    {
-        'contest_id' : int ID del concurso
-    }
+
 
 #### Salida
     {       
@@ -115,20 +113,14 @@ Si el usuario puede verlos, muestra los detalles del concurso :id ( info mínima
     }
 
 
-### GET `/contests/ranking/:id`
+### GET `/contests/:id/ranking/`
 Si el usuario puede verlo, Muestra el ranking completo del contest ID.
 
 # Problems
-### GET `/contests/:id/problem/:id`
+### GET `/contests/:id/problem/:id/`
 Si el usuario puede verlo, muestra el contenido del problema y referencias a las soluciones que ha enviado ese problema. Por el momento, propongo diferenciar los problemas que se esten usando en un concurso en vivo de los que son "estáticos" por la URI. Es decir, un problema en vivo siempre estará dentro de un concurso, es por eso que requiere su concurso/:id/... En cambio, un problema estático podrá ser accesado en un futuro solamente por /problems/:id, 
 
 #### Parámetros
-
-    {
-        'contest_id' : int
-        'problem_id' : int
-    }
-
 
 #### Salida
 
@@ -184,7 +176,7 @@ Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al
 ### POST `/runs/new`
 Si el usuario tiene permiso, El usuario envía una solución.  En los parámetros se envía el ID del problema y del concurso.
 
-### GET `/runs/show/:id`
+### GET `/runs/:id`
 Si el usuario tiene permiso, puede ver su solución y el estado de la misma  (pending… grading… done… y la calificación). 
 
 ### GET `/runs/problem/:id`
