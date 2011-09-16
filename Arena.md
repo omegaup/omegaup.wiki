@@ -122,18 +122,60 @@ Si el usuario puede verlo, Muestra el ranking completo del contest ID.
 ### GET `/contests/:id/problem/:id`
 Si el usuario puede verlo, muestra el contenido del problema y referencias a las soluciones que ha enviado ese problema. Por el momento, propongo diferenciar los problemas que se esten usando en un concurso en vivo de los que son "estáticos" por la URI. Es decir, un problema en vivo siempre estará dentro de un concurso, es por eso que requiere su concurso/:id/... En cambio, un problema estático podrá ser accesado en un futuro solamente por /problems/:id, 
 
+#### Parámetros
+
+    {
+        'contest_id' : int
+        'problem_id' : int
+    }
+
+
+#### Salida
+
+
+    {
+        'title' : string 
+        'author_id' : int
+        'alias' : string 
+        'validator' : enum('remote','literal','token','token-caseless','token-numeric')
+        'time_limit' : int
+        'memory_limit' : int
+        'visits' : int
+        'submissions' : int 
+        'accepted' : int
+        'difficulty' : double
+        'creation_date' : datetime
+        'source' : string
+        'order' : enum('normal','inverse')
+        'runs' : [
+                  'run_id' : int
+                  'language' : enum('c','cpp','java','py','rb','pl','cs','p')
+                  'status' : enum('new','waiting','compiling','running','ready')
+                  'veredict' : enum('AC','PA','PE','WA','TLE','OLE','MLE','RTE','RFE','CE','JE')
+                  'runtime' : int
+                  'memory' : int
+                  'score' : double
+                  'contest_score' : double
+                  'ip': string
+                  'time' : datetime
+                  'submit_delay' : int
+                 ]
+    }
+
+
 ### POST `/contests/:id/problem/new`
 Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al concurso :id
+
     {
-        title : string
-        alias : string - opcional
-        validator : enum ( 'remote','literal','token','token-caseless','token-numeric' ),
-        time_limit : int  (ms) 
-        memory_limit : int (KB)
-        source : string HTML
-        order : string enum('normal','inverse')
-        
+        'title' : string
+        'alias' : string - opcional
+        'validator' : enum ( 'remote','literal','token','token-caseless','token-numeric' ),
+        'time_limit' : int  (ms) 
+       ' memory_limit : int (KB)
+        'source' : string HTML
+        'order' : string enum('normal','inverse')       
     }
+
 
 
 
