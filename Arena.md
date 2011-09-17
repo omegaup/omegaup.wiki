@@ -150,7 +150,7 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
                   'contest_score' : double
                   'ip': string
                   'time' : datetime
-                  'submit_delay' : int
+                  'submit_delay' : int // es el numero de minutos desde que se abrio el probblema hasta que lo mando.
                  ]
     }
 
