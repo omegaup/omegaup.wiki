@@ -187,6 +187,18 @@ Si el usuario tiene permiso, regresa las referencias a las últimas 5 soluciones
 ### POST `/clarifications/new`
 Si el usuario tiene permiso, envía una clarificación sobre un problema en particular.  En los parámetros se envía el ID del problema. La API regresa un ID para trackearla de alguna forma.
 
+#### Parámetros entrada
+    {
+        'problem_id' : int
+        'contest_id' : int (opcional si el problema no está dentro de un concurso)
+        'message': string
+    }
+
+#### Parámetros salida
+    {
+        'clarification_id': id de la clarificación recién enviada
+    }
+
 ### GET `/clarifications/problem/:id`
 Regresa TODAS las clarificaciones de un problema en particular, a las cuales el usuario puede ver (equivale a las que el personalmente mandó más todas las clarificaciones del problema marcadas como globales)
 
@@ -199,6 +211,7 @@ Si el usuario tiene permiso, la API regresa la lista de notificaciones que los j
 
 ### POST `/notifications/new``
 Si el usuario tiene permisos de juez o admin, crea una nueva notificación.
+
 
 # Regresan HTML:
 ### GET `/arena/`
