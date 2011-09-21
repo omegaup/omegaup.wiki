@@ -79,6 +79,7 @@ Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin proble
          'feedback' : enum (no, yes, partial) 
          'penalty' : int (0, INF) Entero indicando el nÃºmero de minutos con que se penaliza por recibir un no-accepted
          'time_start' : enum (contest, problem) Indica el momento cuando se inicia a contar el timpo: cuando inicia el concurso o cuando se abre el problema
+         'private_users' : array Requerido si el concurso es privado. Incluye una lista de los usuarios que tienen acceso al concurso.
     }
 
 ### GET `/contests/:id/`
