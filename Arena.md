@@ -160,6 +160,7 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
 Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al concurso :id
 
     {
+        'author_id' : int 
         'title' : string
         'alias' : string - opcional
         'validator' : enum ( 'remote','literal','token','token-caseless','token-numeric' ),
