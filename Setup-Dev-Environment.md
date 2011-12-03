@@ -1,5 +1,6 @@
 # Frontend PHP
-PHP 5.3.1 al menos es requerido. Hemos usado XAMPP + Netbeans para el entorno de desarrollo. 
+PHP 5.3.1 al menos es requerido. Hemos usado XAMPP + Netbeans para el entorno de desarrollo. Alternativamente, `sudo apt-get install apache2-mpm-prefork mysql-server php5-mysql libapache2-mod-php5`.
+
 ## Configuración
 El archivo de configuración del entorno PHP se encuentra en: 
 https://github.com/omegaup/omegaup/blob/master/frontend/server/config.php
