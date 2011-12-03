@@ -20,6 +20,7 @@ Estas son propuestas a consideración de todos:
 ## Arquitectura
 Estos son los componentes de OmegaUp y cómo se conectan entre sí _(los nombres son codenames temporales)_:
 
+* [[UX]]: Hay dos componentes de la interfaz de usuario: la interfaz de _Arena_ / _HappyMeal_, y el resto de la página. El resto de la página, lo genera directamente _Frontend_.
 * [[Frontend]]: También conocido como _Alanboy's domain_. En la versión 1.0, el frontend hará toda la chamba de _Arena_, pero la idea es que eventualmente eso se convierta en un sistema separado. _Frontend_ manejará _todo_ lo que no se refiera a concursos: administración de problemas y concursos, usuarios, rankings, problemas resueltos y faltantes, los "achievements", el scoreboard, etc. _Frontend_ hará uso de _Runner_ para compilar y ejecutar programas en la primera versión, y servirá como frontend para _Arena_ en las versiones posteriores. Según recuerdo, alanboy dijo que esto estaría escrito en PHP con backend MySQL.
 * [[Arena]]: Es el sistema de concursos propiamente a partir de la versión 2. _Arena_ se encargará de toda la lógica de concursos y de comunicarse con _Grader_. _Arena_ debe poder tener un backend MySQL o H2, para el caso de la versión para llevar.
 * [[Grader]]: El encargado de mantener la cola de envíos y enviarlos a el/los _Runner_s, recibir la respuesta y establecer un veredicto. También se encarga de comunicarse con los servidores externos (UVa, PKU, TJU, spoj.pl, LiveArchive) en caso de que el problema no esté localmente. 
