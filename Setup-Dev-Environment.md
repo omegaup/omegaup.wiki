@@ -34,3 +34,21 @@ Puntos a tomar en cuenta:
 El script de la DB se encuentra en omegaup/frontend/private/bd.sql
 El nombre default de la DB es *omegaup*. Puede ser configurable en el config.php
 Cambiar la DB implica una cascada de cambios en otros lugares (DAO, API). Si vas a hacer algún cambio, asegurate de correr los tests de la API.
+
+# Backend
+Para empezar hay que ejecutar bin/build.sh y bin/gencerts.sh . Otra buena idea es instalar `sbt` ( https://github.com/harrah/xsbt/wiki/Getting-Started-Setup ). Para los paquetes en scala, para correr el suite de pruebas, simplemente ejecuta `sbt test`.
+
+## Sandbox
+Nada más necesitas hacer `make` cada vez que hagas un cambio.
+
+## Common
+`sbt update`
+`sbt package`
+
+## Runner
+`sbt update`
+`sbt package`
+
+## Grader
+`sbt update`
+`sbt package`
