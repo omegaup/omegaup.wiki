@@ -1,10 +1,10 @@
 _Runner_ es _otro_ servicio web que tiene la responsabilidad de compilar y ejecutar los códigos que lleguen a _Grader_. Toda la información se transmitirá mediante JSON gzippado (con content-type: application/json+gzip), a través de HTTPS, con autenticación mutua por medio de certificados y tiene los siguientes URLs:
 
-* /compile/
+# /compile/
 
 Compila una ejecución. Esta llamada es síncrona.
 
-** Entrada **
+## Entrada
 
 >     {
 >        'lang': 'lang-name', // uno de 'c', 'cpp', 'java', 'py', 'rb', 'pl', 'p'
@@ -13,7 +13,7 @@ Compila una ejecución. Esta llamada es síncrona.
 
 el JSON debe contener un campo `lang` y un `code`, que tiene una lista de cadenas, que son los archivos que se van a compilar. Se creará una carpeta temporal con nombre pseudoaleatorio (usando `mkdtemp`) y ahí se extraerán los archivos. El primer archivo de la lista se guardará en el archivo main.`lang` y los demás en f01.`lang`, f02.`lang`, f03.`lang`, etc.  Ningún archivo debe depender de su nombre para ejecutarse (i.e. en Java los archivos no pueden tener clases públicas) por cuestiones de facilitarnos la vida. Una vez extraídos todos los archivos al sistema de archivos, se ejecutará el sandbox para compilar el programa, usando el profile que corresponda al lenguaje.
 
-** Salida **
+## Salida
 
 >     {
 >         'error': 'El compilador ha regresado .....'
@@ -27,10 +27,11 @@ En caso de haber un error, el servicio regresará un JSON con un campo llamado `
 
 En caso de que la compilación sea exitosa, se regresará un JSON con un campo llamado 'token', con un token opaco que se deberá enviar en las llamadas subsecuentes para identificar el envío.
 
-* /run/
+# /run/
+
 Ejecuta un programa que previamente fue compilado con un _input-set_ de entrada. Esta llamada es síncrona, y puede tomar mucho tiempo (hasta el tiempo límite).
 
-** Entrada**
+## Entrada
 
 >     {
 >         'token': 'ABJdfoeKFPer9183409dsfDFPOfkaR834JFDJF=',
@@ -41,7 +42,7 @@ _Grader_ inicialmente asume que el _Runner_ siempre tiene el input set. Una vez 
 
 En caso de que _Runner_ no tenga el input-set, regresa un JSON con el error apropiado. 
 
-** Salida **
+## Salida
 
 >     {
 >         'results': [
@@ -63,10 +64,10 @@ Esta es la información que regresa en caso de éxito: una lista con los resulta
 
 Este es el mensaje (textual) que se regresa cuando _Runner_ no tiene el input set solicitado.
 
-* /input/
+# /input/
 Sube un input-set a _Runner_ para su uso posterior.
 
-**Entrada**
+## Entrada
 
 >     {
 >         'input': 'd41d8cd98f00b204e9800998ecf8427e',
@@ -82,7 +83,7 @@ Sube un input-set a _Runner_ para su uso posterior.
 
 Esto simplemente sube los archivos de entrada al sistema donde está el _Runner_.
 
-** Salida **
+## Salida
 
 >     {
 >         'status': 'ok'
