@@ -31,5 +31,7 @@ Estos son los componentes de OmegaUp y cómo se conectan entre sí _(los nombres
 * [[Sandbox]]: Es una versión adaptada y mejorada de MOE-eval, cortesía de la IOI. Puede (hasta ahorita) ejecutar código en C, C++, Mono (+hacks), Perl, Python, Ruby, Java, Scala. C.
 * [[HappyMeal]]: _HappyMeal_ (o _CajitaFeliz_) es una versión standalone minimalista de OmegaUp que únicamente sirve para montar concursos, monitorear el jueceo y administrar problemas. En otras palabras, si juntas _HappyMeal_ con _Arena_, _Grader_, _Runner_ y _UX_ en el mismo .jar, tendrás un Judge-in-a-box. Este componente es _la_ razón por la cual _Arena_, _Runner_ y _UX_ deben estar lo más des-centralizados posibles. Esto se hará en la versión 2 ó 3. Scala.
 
+[[ https://github.com/omegaup/omegaup/raw/master/stuff/docs/omegaup.png ]]
+
 ## Mision
 Elevar la cota inferior del nivel nacional en algoritmos. 
