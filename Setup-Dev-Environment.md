@@ -1,0 +1,34 @@
+# Frontend PHP
+PHP 5.3.1 al menos es requerido. Hemos usado XAMPP + Netbeans para el entorno de desarrollo. 
+## Configuración
+El archivo de configuración del entorno PHP se encuentra en: 
+https://github.com/omegaup/omegaup/blob/master/frontend/server/config.php
+
+Puntos a tomar en cuenta:
+* El config.php se encuentra dentro de los archivos los cuales git ignora los cambios. De todas formas, *evita hacer commit de este archivo* para no romper el entorno de los demás.
+* Asegúrate de que los datos de acceso a la DB correspondan a los de tu entorno.
+* Es importante que agregues a include_path a donde sea que tengas ...omegaup/frontend/server/ usando:
+ini_set('include_path', ini_get('include_path') . PATH_SEPARATOR . "(tu path a)../omegaup/frontend/server");	
+* Asegúrate que el archivo de log (OMEGAUP_LOG_ACCESS_FILE) exista.
+
+## API Testing (phpunit)
+Los tests de la API se encuentran en omegaup/frontend/server/api/tests . Corren en PHP Unit.
+Para correrlos todos:
+phpunit ./
+
+Para correr un test en particular:
+phpunit NombreDelTest.php
+
+### Configuración
+Por el momento, los tests no comparten el mismo bootstrap que el entorno de producción. El archivo de configuración de los tests se encuentra en ../api/tests/config.php
+
+Puntos a tomar en cuenta:
+* Los tests escriben mucha información a la DB, por lo tanto *evita correrlos contra la DB de producción*.
+* Actualmente los tests apuntan a la db "omegaup2" la cual debe tener un esquema idéntico a la BD de producción.
+* Toma en cuenta los puntos sobre los logs y el include_path del config.php de producción.
+
+
+# Database
+El script de la DB se encuentra en omegaup/frontend/private/bd.sql
+El nombre default de la DB es *omegaup*. Puede ser configurable en el config.php
+Cambiar la DB implica una cascada de cambios en otros lugares (DAO, API). Si vas a hacer algún cambio, asegurate de correr los tests de la API.
