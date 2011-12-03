@@ -17,8 +17,8 @@ Estas son propuestas a consideración de todos:
 
 * Encripción para todo: TODA la comunicación con OmegaUp y sus subsistemas debe ir encriptada: cliente a servidor y comunicación entre componentes. Nada de peros. La razón para esto es minimizar la probabilidad de trampas en concursos (en algún concurso de programación, alguien se puso a sniffear el tráfico). Además, con eso del firesheep y ataques similares, esto es trivial.
 * Facebook Connect / OAuth / OpenID: minimicemos la cantidad de passwords en el sistema! Usando _cualquier_ sistema de federación de identidad haremos del internet un lugar más feliz para todos. Pero también hay que tomar en cuenta que debemos de soportar varias identidades para la misma persona (caso de uso básico: dude25 se registra en OmegaUp con dude25@hotmail.com usando OpenID. Después, un profe lo agrega a OmegaUp por motivos de una clase como a00888888@itesm.mx. Debe haber un mecanismo mediante el cual confirme que es el dueño de esa otra cuenta y ambas direcciones y _dude25_ son aliases para la misma persona).
-* Desacoplamiento de componentes: La razón de eso es que hay un plan de migración de funcionalidad de _Frontend_ hacia _Arena_ en un futuro y necesitamos que sea lo más fácil posible. Además, para ofrecer la opción de _HappyMeal_ también es necesario.
-* Lenguajes de programación: Todos los backends correrán bajo el JVM (como que Scala me late) para los backends y _HappyMeal_, PHP y JavaScript+jQuery para _Frontend_. La complejidad de _Frontend_ es medio alta, así que entre más fácil sea de programar, mejor :)
+* Desacoplamiento de componentes: La razón de eso es que hay un plan de migración de parte de la funcionalidad de _Frontend_ hacia _Arena_ en un futuro y necesitamos que sea lo más fácil posible. Además, para ofrecer la opción de _HappyMeal_ también es necesario.
+* Lenguajes de programación: Todos los backends (_Grader_, _Runner_, _Arena_, _HappyMeal_) estarán escritos en Scala, _Frontend_ estará en PHP+MySQL, _UX_ estará en HTML+JavaScript/jQuery.
 
 ## Arquitectura
 Estos son los componentes de OmegaUp y cómo se conectan entre sí _(los nombres son codenames temporales)_:
