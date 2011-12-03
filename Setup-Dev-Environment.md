@@ -5,6 +5,7 @@ El archivo de configuración del entorno PHP se encuentra en:
 https://github.com/omegaup/omegaup/blob/master/frontend/server/config.php
 
 Puntos a tomar en cuenta:
+
 * El config.php se encuentra dentro de los archivos los cuales git ignora los cambios. De todas formas, *evita hacer commit de este archivo* para no romper el entorno de los demás.
 * Asegúrate de que los datos de acceso a la DB correspondan a los de tu entorno.
 * Es importante que agregues a include_path a donde sea que tengas ...omegaup/frontend/server/ usando:
@@ -23,6 +24,7 @@ phpunit NombreDelTest.php
 Por el momento, los tests no comparten el mismo bootstrap que el entorno de producción. El archivo de configuración de los tests se encuentra en ../api/tests/config.php
 
 Puntos a tomar en cuenta:
+
 * Los tests escriben mucha información a la DB, por lo tanto *evita correrlos contra la DB de producción*.
 * Actualmente los tests apuntan a la db "omegaup2" la cual debe tener un esquema idéntico a la BD de producción.
 * Toma en cuenta los puntos sobre los logs y el include_path del config.php de producción.
