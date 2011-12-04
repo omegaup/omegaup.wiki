@@ -6,10 +6,10 @@ PHP 5.3.1 al menos es requerido. Hemos usado XAMPP + Netbeans para el entorno de
 Para inicializar el ambiente del frontend, haz un enlace simbólico de `omegaup/frontend/www` a `/var/www` y visita `http://localhost/install/`. Eso debe configurar correctamente tu ambiente.
 
 ## Configuración
-El archivo de configuración del entorno PHP se encuentra en: 
+Si no quieres ejecutar el script de instalación, puedes editarlo a mano. El archivo de configuración del entorno PHP se encuentra en: 
 https://github.com/omegaup/omegaup/blob/master/frontend/server/config.php
 
-Puntos a tomar en cuenta:
+Puntos a tomar en cuenta si editas el archivo:
 
 * El config.php se encuentra dentro de los archivos los cuales git ignora los cambios. De todas formas, *evita hacer commit de este archivo* para no romper el entorno de los demás.
 * Asegúrate de que los datos de acceso a la DB correspondan a los de tu entorno.
