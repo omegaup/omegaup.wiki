@@ -13,6 +13,10 @@ Puntos a tomar en cuenta:
 ini_set('include_path', ini_get('include_path') . PATH_SEPARATOR . "(tu path a)../omegaup/frontend/server");	
 * Asegúrate que el archivo de log (OMEGAUP_LOG_ACCESS_FILE) exista.
 
+## Bootstrap
+
+Para inicializar el ambiente del frontend, haz un enlace simbólico de `omegaup/frontend/www` a `/var/www` y visita `http://localhost/install/`.
+
 ## API Testing (phpunit)
 Los tests de la API se encuentran en omegaup/frontend/server/api/tests . Corren en PHP Unit.
 Para correrlos todos:
