@@ -1,6 +1,10 @@
 # Frontend PHP
 PHP 5.3.1 al menos es requerido. Hemos usado XAMPP + Netbeans para el entorno de desarrollo. Alternativamente, `sudo apt-get install apache2-mpm-prefork mysql-server php5-mysql libapache2-mod-php5`.
 
+## Bootstrap
+
+Para inicializar el ambiente del frontend, haz un enlace simbólico de `omegaup/frontend/www` a `/var/www` y visita `http://localhost/install/`. Eso debe configurar correctamente tu ambiente.
+
 ## Configuración
 El archivo de configuración del entorno PHP se encuentra en: 
 https://github.com/omegaup/omegaup/blob/master/frontend/server/config.php
@@ -12,10 +16,6 @@ Puntos a tomar en cuenta:
 * Es importante que agregues a include_path a donde sea que tengas ...omegaup/frontend/server/ usando:
 ini_set('include_path', ini_get('include_path') . PATH_SEPARATOR . "(tu path a)../omegaup/frontend/server");	
 * Asegúrate que el archivo de log (OMEGAUP_LOG_ACCESS_FILE) exista.
-
-## Bootstrap
-
-Para inicializar el ambiente del frontend, haz un enlace simbólico de `omegaup/frontend/www` a `/var/www` y visita `http://localhost/install/`.
 
 ## API Testing (phpunit)
 Los tests de la API se encuentran en omegaup/frontend/server/api/tests . Corren en PHP Unit.
