@@ -138,7 +138,7 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
         'accepted' : int
         'difficulty' : double
         'creation_date' : datetime
-        'source' : string
+        'source' : string, el autor o concurso original del problema
         'order' : enum('normal','inverse')
         'runs' : [
                   'run_id' : int
@@ -166,13 +166,9 @@ Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al
         'validator' : enum ( 'remote','literal','token','token-caseless','token-numeric' ),
         'time_limit' : int  (ms) 
        ' memory_limit : int (KB)
-        'source' : string HTML
+        'source' : el autor o concurso original del problema
         'order' : string enum('normal','inverse')       
     }
-
-
-
-
 
 # Runs
 ### POST `/runs/new`
