@@ -131,7 +131,7 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
 #### Parámetros
 
     {
-        'lang' : string(2) Idioma del problema
+        'lang' : string(2) // Opcional. Idioma del problema. El default es ES.
     }
 
 
@@ -170,7 +170,7 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
 
 
 ### POST `/contests/:contest_alias/problem/new`
-Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al concurso :id
+Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al concurso :contest_alias
 
     {
         'author_id' : int 
