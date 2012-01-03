@@ -199,8 +199,8 @@ Si el usuario tiene permiso, envía una clarificación sobre un problema en part
 
 #### Parámetros entrada
     {
-        'problem_id' : int
-        'contest_id' : int (opcional si el problema no está dentro de un concurso)
+        'problem_alias' : int
+        'contest_alias' : int (opcional si el problema no está dentro de un concurso)
         'message': string
     }
 
