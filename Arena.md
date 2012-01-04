@@ -60,18 +60,20 @@ Lista (por default de los últimos 10 concursos) que el usuario "puede ver".
 #### Parámetros
 
 #### Salida
-    [
-        {
-            'alias': string // Alias del concurso, necesario para acceder
-            'title': string // Título de cada concurso
-            'description': string // Descripción de cada concurso
-            'start_time': datetime // Hora de inicio
-            'finish_time': datetime // Hora de terminación del concurso
-            'public': bool // Indica si el concurso es público o no.
-            'director_id':int // ID del director/creador del concurso             
-        },
-        ....
-    ]
+    {
+        'contests': [
+            {
+                'alias': string // Alias del concurso, necesario para acceder
+                'title': string // Título de cada concurso
+                'description': string // Descripción de cada concurso
+                'start_time': datetime // Hora de inicio
+                'finish_time': datetime // Hora de terminación del concurso
+                'public': bool // Indica si el concurso es público o no.
+                'director_id':int // ID del director/creador del concurso             
+            },
+            ...
+        ]
+    }
 
 ### POST `/contests/new`
 Si el usuario tiene permisos de juez o admin, crea un nuevo concurso, sin problemas asociados.
