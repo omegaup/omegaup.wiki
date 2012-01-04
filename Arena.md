@@ -218,8 +218,8 @@ Si el usuario tiene permiso, la API regresa la pregunta y la respuesta asociada 
 
 # Regresan HTML:
 ### GET `/arena/`
-Regresa el HTML de la arena. Si el usuario no esta loggeado, muestra el login. Si está loggeado, por el momento muestra la lista de concursos obtenida por /contests/
+Regresa el HTML de la arena. Si el usuario no esta loggeado, muestra el login. Si está loggeado, por el momento muestra la lista de concursos obtenida por /contests/. Esto cargará `arena.html`.
 ### GET `/arena/:contest_alias`
-Si el usuario puede verlo, regresa el HTML asociado a un concurso, /contests/:id
+Si el usuario puede verlo, regresa el HTML asociado a un concurso, /contests/:id. Esto cargará `contest.html`.
 ### GET `/arena/:contest_alias/scoreboard`
-Si el usuario puede verlo, regresa el HTML asociado a un concurso, arreglando de forma bonita los contenidos de /contests/ranking/:id
+Si el usuario puede verlo, regresa el HTML asociado a un concurso, arreglando de forma bonita los contenidos de /contests/ranking/:id.  Esto cargará `scoreboard.html`.
