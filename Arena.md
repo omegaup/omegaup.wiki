@@ -3,8 +3,8 @@ Arena es un servicio web al que Frontend tiene que llamar para todo lo relaciona
 # Generalidades
 
 * Dado que sólo tenemos SSL en omegaup.com, la API estara bajo el path *omegaup.com/arena/*
-* La mayoría de las llamadas al API necesitan un parámetro `auth_token`, que se puede obtener llamando a `/arena/login/`
-* El manejo de sesiones será a través de cookies, permitiéndonos usar `GET` en llamadas que necesitan autenticación.
+* La mayoría de las llamadas al API necesitan un parámetro `auth_token`, que se puede obtener llamando a `/arena/login/` o haciendo login en la página normal.
+* El manejo de sesiones será a través de `POST`, pero también se pueden usar cookies para que las llamadas que son `GET` puedan usar autenticación.
 * El envío de parámetros será a través de *JSON*.
 * Se necesita enviar el parámetro `auth_token` con un token válido para todas las llamadas que requieran autenticación.
 
@@ -20,6 +20,16 @@ Arena es un servicio web al que Frontend tiene que llamar para todo lo relaciona
   * `403 FORBIDDEN` - Se encontró el recurso buscado, pero no se tienen los privilegios necesarios para accederlos, o modificarlos (como un usuario queriendo leer los runs ajenos, o entrar al panel de administración del concurso)
   * `404 NOT FOUND` - No se encontró el recurso buscado (un usuario, un problema, un concurso, un run, etc.), o se encontró pero está deliberadamente escondido (como el caso de los concursos privados).
   * `500 INTERNAL SERVER ERROR` - La petición terminó de manera inesperada. Puede que la respuesta incluso esté vacía, o la descripción sea ambigua. Esperemos que en los logs haya más información al respecto de este error.
+
+# Varios
+
+### GET `/time`
+No necesita autenticación ni parámetros. Regresa el tiempo en el servidor, como un unix timestamp.
+
+#### Parámetros
+
+#### Regresa
+  * `time` Server's unix timestamp.
 
 # Authentication
 
