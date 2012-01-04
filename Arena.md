@@ -43,12 +43,14 @@ Se envía user name y password, se recibe auth token. Lost auth tokens seran val
 #### Regresa
   * `auth_token` Token for this session.
 
-### POST `/logout`
+### GET `/logout`
+Se envía `auth_token` para terminar la sesión.
+
+### GET `/authenticated`
+Usado para saber si se está autenticado.
 
 #### Regresa
-  * `auth_token` Token for this session.
-
-Se envía auth token para terminar la sesión.
+  * `login_url` Si no está autenticado, regresa un url al cual redirigir al usuario para que pueda hacer login.
 
 # Contest
 ### GET `/contests/`
