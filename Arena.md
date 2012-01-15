@@ -134,7 +134,6 @@ Si el usuario puede verlos, muestra los detalles del concurso :contest_alias ( i
                     ]
     }
 
-
 ### GET `/contests/:contest_alias/ranking/`
 
 Si el usuario puede verlo, Muestra el ranking completo del concurso con ese alias.
@@ -155,10 +154,36 @@ Si el usuario puede verlo, Muestra el ranking completo del concurso con ese alia
                          'points': double, // La cantidad total de puntos del usuario para ese problema
                          'penalty': double // El penalty que ese usuario acumuló para ese problema
                      },
-                     'problem_alias_2': { ... },
                      ...
                  }
-             }
+             },
+             ...
+         ]
+    }
+
+### GET `/contests/:contest_alias/ranking/events/`
+
+Si el usuario puede verlo, regresa una lista de todos los eventos que causaron el puntaje de alguien cambiara.
+
+#### Salida
+
+    {
+         'events' : [
+             {
+                 'username': string, // El nombre de usuario
+                 'name': string, // El nombre a desplegar en el ranking
+                 'delta': int, // El número de segundos a partir del inicio del concurso en el cual ocurrió este evento
+                 'total': {
+                     'points': double, // La cantidad total de puntos del usuario
+                     'penalty': double // El penalty total acumulado
+                 }
+                 'problem': {
+                     'alias': string, // El nombre del problema con el que ocurrió 
+                     'points': double, // La cantidad total de puntos del usuario para ese problema
+                     'penalty': double // El penalty que ese usuario acumuló para ese problema
+                  }
+             },
+             ...
          ]
     }   
 
