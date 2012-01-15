@@ -1,5 +1,14 @@
 # Frontend PHP
-PHP 5.3.1 al menos es requerido. Hemos usado XAMPP + Netbeans para el entorno de desarrollo. Alternativamente, `sudo apt-get install apache2-mpm-prefork mysql-server php5-mysql libapache2-mod-php5`. Recuerda hacer `/etc/init.d/apache restart` después de instalar todo.
+PHP 5.3.1 al menos es requerido. Hemos usado XAMPP + Netbeans para el entorno de desarrollo. Alternativamente, `sudo apt-get install apache2-mpm-prefork mysql-server php5-mysql libapache2-mod-php5`.
+
+Para el Facebook API hay que instalar cURL: `sudo apt-get install php5-curl`.
+
+Para Memcache hay que instalar:
+
+* memcached: `sudo apt-get install memcached libmemcached-dev`
+* PHP Memcache: `sudo pecl install memcache` (*Sin d al final*)
+
+Recuerda hacer `/etc/init.d/apache restart` después de instalar todo.
 
 ## Bootstrap
 
