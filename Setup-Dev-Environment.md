@@ -28,9 +28,16 @@ phpunit NombreDelTest.php
 ### Configuración
 Por el momento, los tests no comparten el mismo bootstrap que el entorno de producción. El archivo de configuración de los tests se encuentra en ../api/tests/config.php
 
+Hay dos bases de datos que se utilizan para correr las pruebas. Una base de datos fuente, que puede ser la base de datos de produccion, y una base de datos de pruebas. Todas las tablas de la base de datos fuente se copian hacia la base de datos de pruebas y las pruebas se realizan sobre ésta última.
+
+En `config.php` se configuran las opciones:
+
+    define('OMEGAUP_TEST_DB_NAME',    'omegaup_test');	
+    define('OMEGAUP_DB_SOURCE',       'omegaup');
+
 Puntos a tomar en cuenta:
 
-* Los tests escriben mucha información a la DB, por lo tanto *evita correrlos contra la DB de producción*.
+* Correr pruebas borra la información en la DB de pruebas, por lo tanto *no se deben correr contra la DB de producción*.
 * Actualmente los tests apuntan a la db "omegaup2" la cual debe tener un esquema idéntico a la BD de producción.
 * Toma en cuenta los puntos sobre los logs y el include_path del config.php de producción.
 
