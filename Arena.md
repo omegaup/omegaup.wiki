@@ -136,7 +136,31 @@ Si el usuario puede verlos, muestra los detalles del concurso :contest_alias ( i
 
 
 ### GET `/contests/:contest_alias/ranking/`
-Si el usuario puede verlo, Muestra el ranking completo del contest ID.
+
+Si el usuario puede verlo, Muestra el ranking completo del concurso con ese alias.
+
+#### Salida
+
+    {
+         'ranking' : [
+             {
+                 'username': string, // El nombre de usuario
+                 'name': string, // El nombre a desplegar en el ranking
+                 'total': {
+                     'points': double, // La cantidad total de puntos del usuario
+                     'penalty': double // El penalty total acumulado
+                 }
+                 'problems': {
+                     'problem_alias_1' : {
+                         'points': double, // La cantidad total de puntos del usuario para ese problema
+                         'penalty': double // El penalty que ese usuario acumuló para ese problema
+                     },
+                     'problem_alias_2': { ... },
+                     ...
+                 }
+             }
+         ]
+    }   
 
 # Problems
 ### GET `/contests/:contest_alias/problem/:problem_alias/`
@@ -148,9 +172,7 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
         'lang' : string(2) // Opcional. Idioma del problema. El default es ES.
     }
 
-
 #### Salida
-
 
     {
         'title' : string 
@@ -181,7 +203,6 @@ Si el usuario puede verlo, muestra el contenido del problema y referencias a las
                   'submit_delay' : int // es el numero de minutos desde que se abrio el probblema hasta que lo mando.
                  ]
     }
-
 
 ### POST `/contests/:contest_alias/problem/new`
 Si el usuario tiene permisos de juez o admin, crea un nuevo problema asociado al concurso :contest_alias
