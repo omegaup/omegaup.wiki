@@ -1,7 +1,8 @@
 # Home
 
 ## Nuevo en omeagup?
-[[Setup Dev Environment]]
+* [[Setup Dev Environment]]
+* [[Coding guidelines]]
 
 ## Se te ocurrió algo nuevo?
 Véase [[Ideas]]
