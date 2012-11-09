@@ -12,3 +12,23 @@
 * Todos los operadores binarios deben tener un espacio antes y uno después.
 * No debe haber más de una línea en blanco seguida.
 * No deben haber comentarios vacíos.
+
+# PHP
+* *Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción*.
+* Cambios en funcionalidad deben ser acompañados por sus respectivos tests nuevos/modificados.
+* Todas las funciones deben estar comentadas con el estilo:
+> /**
+>    * set
+>     *  
+>     * Si el cache está prendido, guarda value en key con el timeout dado
+>     *      
+>     * @param string $value
+>     * @param int $timeout   
+>     * @return boolean
+>     */
+>    public function set($value, $timeout){ ....
+
+
+* Se deben usar excepciones para reportar condiciones erróneas. El uso de funciones que regresen true/false es permitido cuando son valores esperados.
+* Todas las APIs deben reportar sus resultados en forma de arreglos asociativos.
+* Usar [RAII](http://en.wikipedia.org/wiki/Resource_Acquisition_Is_Initialization) cuando sea conveniente, principalmente en la administración de recursos (archivos, etc...)
