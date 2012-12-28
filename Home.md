@@ -25,5 +25,3 @@ Estos son los componentes de OmegaUp y cómo se conectan entre sí _(los nombres
 
 [[ https://github.com/omegaup/omegaup/raw/master/stuff/docs/omegaup.png ]]
 
-## Mision
-Elevar la cota inferior del nivel nacional en algoritmos. 
