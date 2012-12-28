@@ -1,7 +1,7 @@
 # Bienvenido a Omegaup!
 
 ## Nuevo en omeagup?
-* [[Setup Dev Environment]]
+* [[Como empezar a desarrollar]]
 * [[Coding guidelines]]
 
 ## Decisiones de diseño
