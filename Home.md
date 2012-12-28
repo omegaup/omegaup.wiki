@@ -1,17 +1,8 @@
-# Home
+# Bienvenido a Omegaup!
 
 ## Nuevo en omeagup?
 * [[Setup Dev Environment]]
 * [[Coding guidelines]]
-
-## Se te ocurrió algo nuevo?
-Véase [[Ideas]]
-
-##Features 
-Véase [[Features list]]
-
-## Base de datos
-Véase [[Base de datos]]
 
 ## Decisiones de diseño
 Estas son propuestas a consideración de todos:
