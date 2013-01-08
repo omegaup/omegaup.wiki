@@ -10,7 +10,7 @@ Para poder correr y desarrollar código para el frontend de omegaup (PHP) se req
 * Instalar XAMPP (incluye PHP, mySQL, Apache) http://www.apachefriends.org/en/xampp.html
 * phpunit: Usamos phpunit para correr nuestras pruebas automatizadas y asegurarnos de que nada se rompa. Aquí hay instrucciones para instalar phpunit: http://www.phpunit.de/manual/current/en/installation.html
 
-# Instalación de la base de datos
+### Instalación de la base de datos
 El script de la base de datos que crea las tablas necesarias para el funcionamiento de omegaup se encuentra en `omegaup/frontend/private/bd.sql`
 
 El nombre default que usamos para la base de datos es *omegaup*. Si deseas usar otro nombre, necesitas modificar la opción `OMEGAUP_DB_NAME` en el config.php (siguiente sección)
