@@ -14,7 +14,7 @@
 * No deben haber comentarios vacíos.
 
 # PHP
-* *Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción*.
+* **Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción**.
 * Cambios en funcionalidad deben ser acompañados por sus respectivos tests nuevos/modificados.
 * Todas las funciones deben estar comentadas con el estilo:
 > /**
