@@ -17,7 +17,7 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 ## statements/
 
-* Debe contener la redacción del problema en formato markdown (el mismo formato que usa Wikipedia). El archivo se debe llamar `es.markdown`. Para previsualizar el formato puedes usar [https://omegaup.com/redaccion.php] (https://omegaup.com/redaccion.php) para ayudarse a previsualizar. 
+* Debe contener la redacción del problema en formato markdown. El archivo se debe llamar `es.markdown`. Para previsualizar el formato puedes usar [https://omegaup.com/redaccion.php] (https://omegaup.com/redaccion.php) para ayudarse a previsualizar. 
 * Soportamos LaTeX completamente. Puedes encontrar ejemplos de cómo usar LaTeX aquí [ http://www.thestudentroom.co.uk/wiki/LaTex] ( http://www.thestudentroom.co.uk/wiki/LaTex)
 * Para dar una mejor experiencia a los concursantes, por favor asegúrate de que la previsualización se ve como deseas, incluyendo la tabla de casos de entrada y salida.
 * Igualmente, encierra los nombres de variables en tu redacción así: `$n$`, `$x$`, etc... para que resalten de la redacción y sea fácil de localizar para los concursantes al momento del concurso, además de que evita confusiones. Para usar subíndices:  `$x_i$`
@@ -26,11 +26,5 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 ## Errores y bugs conocidos de Omegaup
 
 * No tenemos soporte para imágenes aún. Por el momento, si deseas usar una imagen la puedes subir a otro servidor (o inclusive dropbox público) y llamarla con un tag `<img src="imagen.jpg" />` en la redacción. [Bug link](https://github.com/omegaup/omegaup/issues/198)
-
 * Ocupamos que las carpetas /cases y /statements estén directamente en la raíz del .zip, sin carpetas intermedias. [Bug link] (https://github.com/omegaup/omegaup/issues/310)  Una forma de hacerlo en la consola de Linux/Mac es con el comando `zip -r miproblema.zip *` desde el directorio del problema.
-
 * Asegúrate 2 veces de que los nombres de los casos .in y .out están correctamente pareados. Un síntoma de este error es que el evaluador calificará como `JE` todos los envíos para ese problema por que no encuentra una entrada o una salida. [Bug link] (https://github.com/omegaup/omegaup/issues/311)
-
-* Por el momento, no tenemos soporte automático público para subir problemas. Es importante tener 2 datos al  momento de subir un problema: el tiempo límite permitido y la memoria máxima permitida. En caso de que no se conozcan con certeza, si eres el admin de un concurso puedes subir una solución oficial de prueba antes del inicio para tener una referencia de estos valores.
-
-Cualquier duda, contacta a [joemmanuel](mailto:joemmanuel@gmail.com) y [lhchavez](mailto:lhchavez@lhchavez.com)
