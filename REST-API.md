@@ -34,9 +34,6 @@ Ninguno
 
 ### Regresa
 
-problems
-rray("title", "alias", "validator", "time_limit", "memory_limit", "visits", "submissions", "accepted", "dificulty", "order");
-
 | Parámetro | Tipo | Descripción  |
 | -------- |:-------------:| :-----|
 |`title`|string|Título del concurso|
@@ -52,8 +49,24 @@ rray("title", "alias", "validator", "time_limit", "memory_limit", "visits", "sub
 |`feedback`|string|Opciones: `yes`, `no`, `partial`|
 |`penalty_time_start`|string|Determina cómo se calcula el penalty. Opciones: `contest`, `problem`, `none`. En caso de `contest`, el penalty para un envío se empieza a contar desde el inicio del concurso. `problem` indica que el penalty se toma en cuenta a partir de que se abre un problema. `none` indica que no habrá penalties en el concurso.|
 |`penalty_calc_policy`|string|Opciones: `sum`, `max`.  Default:|
-|`submission_deadline|int|Tiempo restante en segundos para el final del concurso. Si `window_length` no es `NULL`, este valor puede ser diferente para cada concursante.|
+|`submission_deadline`|int|Tiempo restante en segundos para el final del concurso. Si `window_length` no es `NULL`, este valor puede ser diferente para cada concursante.|
+|`problems`|array|Arreglo que contiene información sobre los problemas del concurso. Ver siguiente tabla.|
 
+#### `problems`
+
+rray("title", "alias", "validator", "time_limit", "memory_limit", "visits", "submissions", "accepted", "dificulty", "order");
+
+| Parámetro | Tipo | Descripción  |
+| -------- |:-------------:| :-----|
+|`title`|string|Tìtulo del problema|
+|`alias`|string|Alias del problema|
+|`validator`|string|Tipo del validador del problema. Opciones: `remote`, `literal`, `token`, `token-caseless`, `token-numeric`|
+|`time_limit`|int|Tiempo límite en segundos para cada envío (TLE)|
+|`memory_limit`|int|Límite de memora en KB. (MLE)|
+|`submissions`|int|Número total de envíos a este problema en todo el sistema, no solamente en el concurso|
+|`accepted`|int|Número de soluciones que han resuelto el problema por completo en todo el sistema, no solamente en el concurso dado|
+|`difficulty`|string|Dificultad del problema calculada en base a las estadísticas del sistema|
+|`order`|int|Posición del problema en el listado de problemas relativa a los demás problemas del mismo concurso (index).|
 
 ##  POST `contests/create`
 
