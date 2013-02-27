@@ -2,11 +2,12 @@
 
 ## GET `contests/`
 
+### Descripción
+Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuarios no loggeados pueden consumir esta API
+
 ### Privilegios
 Ninguno requerido.
 
-### Descripción
-Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuarios no loggeados pueden consumir esta API
 
 ### Parámetros
 Ninguno
