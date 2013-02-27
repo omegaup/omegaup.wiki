@@ -13,18 +13,47 @@ Regresa un arreglo con la siguiente información para cada concurso:
 
 | Parámetro | Tipo | Descripción  |
 | -------- |:-------------:| :-----|
+|`alias`|string|Alias del concurso|
 |`contest_id`|int|Id del concurso|
 |`title`|string|Título del concurso|
 |`description`|string|Descripción del concurso|
 |`start_time`|int|Hora de inicio del concurso en formato UNIX timestamp|
 |`finish_time`|int|Hora del final del concurso en formato UNIX timestamp|
 |`public`|int|Si `0`, el concurso es privado. Si `1`, el concurso es público|
-|`alias`|string|Alias del concurso|
 |`director_id`|int|Id del usuario que es el director del concurso|
 |`window_length`|int| Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`.|
 |`duration`|int|La duración del concurso, tomando en cuenta el valor de `window_length`|
 
 ##  GET `contests/:contest_alias/`
+
+### Descripción
+Regresa los detalles del concurso `:contest_alias`.
+
+### Parámetros
+Ninguno
+
+### Regresa
+
+problems
+rray("title", "alias", "validator", "time_limit", "memory_limit", "visits", "submissions", "accepted", "dificulty", "order");
+
+| Parámetro | Tipo | Descripción  |
+| -------- |:-------------:| :-----|
+|`title`|string|Título del concurso|
+|`description`|string|Descripción del concurso|
+|`alias`|string|Alias del concurso|
+|`start_time`|int|Hora de inicio del concurso en formato UNIX timestamp|
+|`finish_time`|int|Hora del final del concurso en formato UNIX timestamp|
+|`window_length`|int| Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`.|
+|`scoreboard`|int|Entero entre `0` y `100` (inclusive) que determina el porcentaje del tiempo en que el scoreboard del concurso podrá ser visto por los concursantes. Cuando el porcentaje es excedido, el scoreboard que se regresa es la última versión que pudo ser pública. Los administradores siempre verán el scoreboard completo.|
+|`points_decay_factor`|double|Double entre `0` y `1` inclusive. Si este número es distinto de cero, el puntaje que se obtiene al resolver correctamente un problema decae conforme pasa el tiempo. El valor del puntaje estará dado por `(1 - points_decay_factor)` `+ points_decay_factor * TT^2` `/ (10 * PT^2 + TT^2)`, donde `PT` es el penalty en minutos del envío y `TT` el tiempo total del concurso, en minutos.|
+|`partial_score`|int|Entero entre `0` y `1` |
+|`submissions_gap`|int| Número de segundos que el concursante necesita esperar para reenviar una solución.|
+|`feedback`|string|Opciones: `yes`, `no`, `partial`|
+|`penalty_time_start`|string|Determina cómo se calcula el penalty. Opciones: `contest`, `problem`, `none`. En caso de `contest`, el penalty para un envío se empieza a contar desde el inicio del concurso. `problem` indica que el penalty se toma en cuenta a partir de que se abre un problema. `none` indica que no habrá penalties en el concurso.|
+|`penalty_calc_policy`|string|Opciones: `sum`, `max`.  Default:|
+|`submission_deadline|int|Tiempo restante en segundos para el final del concurso. Si `window_length` no es `NULL`, este valor puede ser diferente para cada concursante.|
+
 
 ##  POST `contests/create`
 
