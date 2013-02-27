@@ -8,29 +8,29 @@ Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuar
 ### Parámetros
 | Parámetro | Tipo | Descripción  | Opcional? |
 | -------- |:-------------:| :-----|:-----|
-| title |string | Título del concurso |  |
-| description | string | Descripción corta del concurso |  | 
-| alias | string | Alias del concurso. Su uso principal es para construir las URLs del concurso (ver demás APIs). |   |
-| start_time| int | Hora de inicio del concurso en formato UNIX timestamp si `window_length` es nulo. | |
-| finish_time | int | Hora de final del concurso en formato UNIX timestamp si `window_length` es nulo. | |
-| window_length | int | Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`. | Opcional |
-| public | int | Determina si el concurso es público o privado (`0` para privado, `1` para público) | |
-| scoreboard | int | Entero entre `0` y `100` (inclusive) que determina el porcentaje del tiempo en que el scoreboard del concurso podrá ser visto por los concursantes. Cuando el porcentaje es excedido, el scoreboard que se regresa es la última versión que pudo ser pública. Los administradores siempre verán el scoreboard completo. | |
-| points_decay_factor | double | Double entre `0` y `1` inclusive | |
-| partial_score | int | Entero entre `0` y `1` | |
-| submissions_gap | int | Número de segundos que el concursante necesita esperar para reenviar una solución. | |
-| feedback | string | Opciones: `yes`, `no`, `partial` | |
-| penalty_time_start | string | Determina cómo se calcula el penalty. Opciones: `contest`, `problem`, `none`. En caso de `contest`, el penalty para un envío se empieza a contar desde el inicio del concurso. `problem` indica que el penalty se toma en cuenta a partir de que se abre un problema. `none` indica que no habrá penalties en el concurso. | |
-| penalty_calc_policy | string | Opciones: `sum`, `max`.  Default: | Opcional |
-| private_users | json_array[int] | Arreglo de `user_id` de participantes que pueden entrar a un concurso privado. | Opcional |
-| problems | array[string] | Arreglo de `problem_alias` con los alias de los problemas existentes que se usarán en el concurso. | Opcional |
-| show_scoreboard_after | int | Si `1`, el scoreboard final será mostrado inmediatamente al final del concurso. Si `0`, el scoreboard se quedará congelado desde el momento en que el parámetro `scoreboard` lo haya indicado, aún después del final del concurso. | Opcional |
+| `title` |string | Título del concurso |  |
+|`description` | string | Descripción corta del concurso |  | 
+| `alias` | string | Alias del concurso. Su uso principal es para construir las URLs del concurso (ver demás APIs). |   |
+| `start_time`| int | Hora de inicio del concurso en formato UNIX timestamp si `window_length` es nulo. | |
+| `finish_time` | int | Hora de final del concurso en formato UNIX timestamp si `window_length` es nulo. | |
+| `window_length` | int | Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`. | Opcional |
+| `public` | int | Determina si el concurso es público o privado (`0` para privado, `1` para público) | |
+| `scoreboard` | int | Entero entre `0` y `100` (inclusive) que determina el porcentaje del tiempo en que el scoreboard del concurso podrá ser visto por los concursantes. Cuando el porcentaje es excedido, el scoreboard que se regresa es la última versión que pudo ser pública. Los administradores siempre verán el scoreboard completo. | |
+| `points_decay_factor` | double | Double entre `0` y `1` inclusive | |
+| `partial_score` | int | Entero entre `0` y `1` | |
+| `submissions_gap` | int | Número de segundos que el concursante necesita esperar para reenviar una solución. | |
+| `feedback` | string | Opciones: `yes`, `no`, `partial` | |
+| `penalty_time_start` | string | Determina cómo se calcula el penalty. Opciones: `contest`, `problem`, `none`. En caso de `contest`, el penalty para un envío se empieza a contar desde el inicio del concurso. `problem` indica que el penalty se toma en cuenta a partir de que se abre un problema. `none` indica que no habrá penalties en el concurso. | |
+| `penalty_calc_policy` | string | Opciones: `sum`, `max`.  Default: | Opcional |
+| `private_users` | json_array[int] | Arreglo de `user_id` de participantes que pueden entrar a un concurso privado. | Opcional |
+| `problems` | array[string] | Arreglo de `problem_alias` con los alias de los problemas existentes que se usarán en el concurso. | Opcional |
+| `show_scoreboard_after` | int | Si `1`, el scoreboard final será mostrado inmediatamente al final del concurso. Si `0`, el scoreboard se quedará congelado desde el momento en que el parámetro `scoreboard` lo haya indicado, aún después del final del concurso. | Opcional |
 
 ### Regresa
 
 | Parámetro | Tipo | Descripción |
 | -------- |:-------------:| :-----|
-| status | string | Si el request fue exitoso, regresa `ok`| 
+| `status` | string | Si el request fue exitoso, regresa `ok`| 
 
 
 ##  GET `contests/:contest_alias/`
