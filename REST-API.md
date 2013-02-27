@@ -1,21 +1,28 @@
 # Contests
 
-* GET `contests/`
+## GET `contests/`
+
+### Descripción
 Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuarios no loggeados pueden consumir esta API
 
-* GET `contests/:contest_alias/`
+### Parámetros
 
-* POST `contests/create`
+* **title : string**  - Título del concurso
 
-* POST `contests/:contest_alias/addProblem/`
 
-* POST `contests/:contest_alias/addUser/`
 
-* GET `contests/:contest_alias/clarifications/`
+##  GET `contests/:contest_alias/`
 
-* GET `contests/:contest_alias/scoreboard/`
+##  POST `contests/create`
 
-* GET `contests/:contest_alias/users/`
+##  POST `contests/:contest_alias/addProblem/`
 
-* POST `contests/:contest_alias/update`
+##  POST `contests/:contest_alias/addUser/`
 
+##  GET `contests/:contest_alias/clarifications/`
+
+##  GET `contests/:contest_alias/scoreboard/`
+
+##  GET `contests/:contest_alias/users/`
+
+##  POST `contests/:contest_alias/update`
