@@ -50,11 +50,9 @@ Ninguno
 |`penalty_time_start`|string|Determina cómo se calcula el penalty. Opciones: `contest`, `problem`, `none`. En caso de `contest`, el penalty para un envío se empieza a contar desde el inicio del concurso. `problem` indica que el penalty se toma en cuenta a partir de que se abre un problema. `none` indica que no habrá penalties en el concurso.|
 |`penalty_calc_policy`|string|Opciones: `sum`, `max`.  Default:|
 |`submission_deadline`|int|Tiempo restante en segundos para el final del concurso. Si `window_length` no es `NULL`, este valor puede ser diferente para cada concursante.|
-|`problems`|array|Arreglo que contiene información sobre los problemas del concurso. Ver siguiente tabla.|
+|`problems`|array|Arreglo que contiene información sobre los problemas del concurso. Ver la tabla `problems` para más detalles.|
 
 #### `problems`
-
-rray("title", "alias", "validator", "time_limit", "memory_limit", "visits", "submissions", "accepted", "dificulty", "order");
 
 | Parámetro | Tipo | Descripción  |
 | -------- |:-------------:| :-----|
