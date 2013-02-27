@@ -10,6 +10,7 @@ Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuar
 * **`title : string`**  - Título del concurso
 * **`description : string`** - Descripción corta del concurso
 * **`alias : string`** - Alias del concurso. Su uso principal es para construir las URLs del concurso (ver demás APIs).
+**dafuq**
 * **`start_time : int`** - Hora de inicio del concurso en formato UNIX timestamp si `window_length` es nulo.
 * **`finish_time : int`** - Hora de final del concurso en formato UNIX timestamp si `window_length` es nulo.
 * **`window_length : int`** - *Opcional* Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`.
@@ -18,7 +19,7 @@ Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuar
 * **`points_decay_factor : double`** - Double entre `0` y `1` inclusive
 * **`partial_score : int`** - Entero entre `0` y `1`
 * **`submissions_gap : int`** - Número de segundos que el concursante necesita esperar para reenviar una solución.
-* **`feedback : string`** - Opciones: `yes`, `no`, `partial``
+* **`feedback : string`** - Opciones: `yes`, `no`, `partial`
 * **`penalty_time_start : string`** - Determina cómo se calcula el penalty. Opciones: `contest`, `problem`, `none`. En caso de `contest`, el penalty para un envío se empieza a contar desde el inicio del concurso. `problem` indica que el penalty se toma en cuenta a partir de que se abre un problema. `none` indica que no habrá penalties en el concurso.
 * **`penalty_calc_policy : string`** - *Opcional* Opciones: `sum`, `max`.  Default: 
 * **`private_users : json_array[int]`** - *Opcional* Arreglo de `user_id` de participantes que pueden entrar a un concurso privado.
