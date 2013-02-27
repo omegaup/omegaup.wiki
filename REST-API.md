@@ -26,6 +26,12 @@ Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuar
 | `problems` | array[string] | Arreglo de `problem_alias` con los alias de los problemas existentes que se usarán en el concurso. | Opcional |
 | `show_scoreboard_after` | int | Si `1`, el scoreboard final será mostrado inmediatamente al final del concurso. Si `0`, el scoreboard se quedará congelado desde el momento en que el parámetro `scoreboard` lo haya indicado, aún después del final del concurso. | Opcional |
 
+### Regresa
+
+| Parámetro | Tipo | Descripción |
+| -------- |:-------------:| :-----|
+| status | string | Si el request fue exitoso, regresa `ok`| 
+
 
 ##  GET `contests/:contest_alias/`
 
