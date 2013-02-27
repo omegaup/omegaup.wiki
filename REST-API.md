@@ -197,7 +197,7 @@ Contest director o superior.
 Ninguno
 
 ### Regresa
-user_id username
+
 | Parámetro | Tipo | Descripción |
 | -------- |:-------------:| :-----|
 |`user_id`|int|Id del usuario|
