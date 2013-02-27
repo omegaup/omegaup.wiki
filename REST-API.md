@@ -177,13 +177,37 @@ Si el concurso es privado, el usuario debe estar en la lista de concursantes pri
 ##  GET `contests/:contest_alias/scoreboard/`
 
 ### Descripción
+Regresa el scoreboard del concurso. Si el usuario es concursante, el scoreboard se congelará tal como lo dicte el parametro `scoreboard` en la creación del concurso (se puede modificar via Update). Si el usuario es administrador, siempre verá el scoreboard actualizado.
 
 ### Privilegios
 Si el concurso es privado, el usuario debe estar en la lista de concursantes privados del concurso. Si el concurso es público, cualquier usuario puede acceder a esta API.
 
 ### Parámetros
+Ninguno
 
 ### Regresa
+| Parámetro | Tipo | Descripción |
+| -------- |:-------------:| :-----|
+|`ranking`|array|Array de detalles del scoreboard para cada usuario, ver tabla `ranking`|
+
+### `ranking`
+La tabla ranking es un arreglo ordenado, con índices enteros, donde el índice 0 es el mejor concursante.
+
+| Parámetro | Tipo | Descripción |
+| -------- |:-------------:| :-----|
+|`username`|string|Username del concursante|
+|`total[points]`|int|Puntos totales del concursante|
+|`total[penalty]`|int|Penalty total del concursante|
+|`problems`|array|Arreglo con detalle del scoreboard por problema. Ver tabla `problems`|
+
+### `problems`
+La tabla problems contiene información detallada de puntaje por problema por concursante. El índice del arreglo es un `string` que corresponde al `:problem_alias` del problema en cuestión. Para cada problema, la siguiente información es mostrada:
+
+| Parámetro | Tipo | Descripción |
+| -------- |:-------------:| :-----|
+|`points`|int|Puntos para el problema en particular|
+|`penalty`|int|Penalty total para el problema en particular|
+|`wrong_runs_count`|int|Total de envíos incorrectos para el problema en particular|
 
 ##  GET `contests/:contest_alias/users/`
 
