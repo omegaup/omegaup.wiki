@@ -6,6 +6,32 @@
 Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuarios no loggeados pueden consumir esta API
 
 ### Parámetros
+Ninguno
+
+### Regresa
+Regresa un arreglo con la siguiente información para cada concurso:
+array("contest_id", "title", "description", "start_time", "finish_time", "public", "alias", "director_id", "window_length");
+| Parámetro | Tipo | Descripción  |
+| -------- |:-------------:| :-----|
+|`contest_id`|int|Id del concurso|
+|`title`|string|Título del concurso|
+|`description`|string|Descripción del concurso|
+|`start_time`|int|Hora de inicio del concurso en formato UNIX timestamp|
+|`finish_time`|int|Hora del final del concurso en formato UNIX timestamp|
+|`public`|int|Si `0`, el concurso es privado. Si `1`, el concurso es público|
+|`alias`|string|Alias del concurso|
+|`director_id`|int|Id del usuario que es el director del concurso|
+|`window_length`|int| Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`.|
+|`duration`|int|La duración del concurso, tomando en cuenta el valor de `window_length`|
+
+##  GET `contests/:contest_alias/`
+
+##  POST `contests/create`
+
+### Descripción
+Crea un nuevo concurso. El director del concurso será el usuario que está actualmente loggeado.
+
+### Parámetros
 | Parámetro | Tipo | Descripción  | Opcional? |
 | -------- |:-------------:| :-----|:-----|
 | `title` |string | Título del concurso |  |
@@ -31,11 +57,6 @@ Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuar
 | Parámetro | Tipo | Descripción |
 | -------- |:-------------:| :-----|
 | `status` | string | Si el request fue exitoso, regresa `ok`| 
-
-
-##  GET `contests/:contest_alias/`
-
-##  POST `contests/create`
 
 ##  POST `contests/:contest_alias/addProblem/`
 
