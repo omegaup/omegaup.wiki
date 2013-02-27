@@ -10,7 +10,7 @@ Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuar
 * **`title : string`**  - Título del concurso
 * **`description : string`** - Descripción corta del concurso
 * **`alias : string`** - Alias del concurso. Su uso principal es para construir las URLs del concurso (ver demás APIs).
-* **`start_time` : int** - Hora de inicio del concurso en formato UNIX timestamp si `window_length` es nulo.
+* **start_time: int** - Hora de inicio del concurso en formato UNIX timestamp si `window_length` es nulo.
 * **`finish_time : int`** - Hora de final del concurso en formato UNIX timestamp si `window_length` es nulo.
 * **`window_length : int`** - *Opcional* Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`.
 * **`public : int`** - Determina si el concurso es público o privado (`0` para privado, `1` para público)
