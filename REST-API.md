@@ -10,7 +10,7 @@ Ninguno
 
 ### Regresa
 Regresa un arreglo con la siguiente información para cada concurso:
-array("contest_id", "title", "description", "start_time", "finish_time", "public", "alias", "director_id", "window_length");
+
 | Parámetro | Tipo | Descripción  |
 | -------- |:-------------:| :-----|
 |`contest_id`|int|Id del concurso|
