@@ -10,11 +10,10 @@ Regresa los 10 concursos más recientes que el usuario loggeado puede ver. Usuar
 | -------- |:-------------:| :-----|:-----|
 | `title` |string | Título del concurso |  |
 |`description` | string | Descripción corta del concurso |  | 
-| `alias` | string |  Alias del concurso. Su uso principal es para construir las URLs del concurso (ver demás APIs). |   |
+| `alias` | string | Alias del concurso. Su uso principal es para construir las URLs del concurso (ver demás APIs). |   |
 | `start_time`| int | Hora de inicio del concurso en formato UNIX timestamp si `window_length` es nulo. | |
 | `finish_time` | int | Hora de final del concurso en formato UNIX timestamp si `window_length` es nulo. | |
-| `window_length` | int | Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`.
- | Opcional |
+| `window_length` | int | Si no es nulo, la duración del concurso será `window_length` en minutos y el cronómetro del concurso será particular para cada usuario en vez de general para todos. El cronómetro iniciará cuando el concursante entra por primera vez al concurso. `start_time` determinará entonces la hora a partir de la cual los usuarios pueden empezar a abrir el concurso. (estilo USACO). El default es `null`. | Opcional |
 | `public` | int | Determina si el concurso es público o privado (`0` para privado, `1` para público) | |
 | `scoreboard` | int | Entero entre `0` y `100` (inclusive) que determina el porcentaje del tiempo en que el scoreboard del concurso podrá ser visto por los concursantes. Cuando el porcentaje es excedido, el scoreboard que se regresa es la última versión que pudo ser pública. Los administradores siempre verán el scoreboard completo.
  | |
