@@ -10,7 +10,7 @@ Usuario loggeado.
 
 | Parámetro | Tipo | Descripción  | Opcional? |
 | -------- |:-------------:| :-----|:-----|
-|`contest_alias`|string||Alias del concurso||
+|`contest_alias`|string|Alias del concurso||
 |`problem_alias`|string|Alias del problema||
 |`message`|string|Contenido de la clarificación||
 
@@ -54,7 +54,7 @@ Administrador de concurso o superior
 ### Parámetros
 | Parámetro | Tipo | Descripción  | Opcional? |
 | -------- |:-------------:| :-----|:-----|
-|`contest_alias`|string||Alias del concurso|Opcional|
+|`contest_alias`|string|Alias del concurso|Opcional|
 |`problem_alias`|string|Alias del problema|Opcional|
 |`message`|string|Contenido de la clarificación|Opcional|
 
