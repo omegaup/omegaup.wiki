@@ -1,4 +1,3 @@
-# Contests
 
 ## GET `contests/`
 
