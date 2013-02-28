@@ -1,4 +1,4 @@
-## GET user/login
+## POST `user/login`
 
 ### Descripción
 Loggea a un usuario al sistema.
@@ -20,7 +20,7 @@ Ningunos
 |`status`|string|Si el request fue exitoso, regresa `ok`| 
 |`auth_token`|string|Token que se debe usar en las demás llamadas a la API para identificarse|
 
-## GET user/create
+## POST `user/create`
 
 ### Descripción
 Crea un nuevo usuario en el sistema
