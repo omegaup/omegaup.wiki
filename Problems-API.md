@@ -11,6 +11,7 @@ Usuario loggeado
 | -------- |:-------------:| :-----|:-----|
 |`author_username`|string|Username del usuario que originalmente redactó el problema||
 |`title`|string|Título del problema||
+|`alias`|string|Alias corto del problema||
 |`source`|string|Fuente del problema (UVA, OMI, etc..)||
 |`public`|int|`0` si el problema es privado. `1` si el problema es público||
 |`validator`|string|Define cómo se van a comparar las salidas del los concursantes con las salidas oficiales. Ver la tabla de **validadores**||
@@ -79,4 +80,3 @@ Usuario loggeado. Si el concurso es privado, el usuario requiere estar invitado.
 |`contest_score`|int|Puntaje ponderado del run. Es el puntaje que se muestra en el scoreboard.|
 |`time`|datetime|Hora de envío del run|
 |`submit_delay`|int|Minutos que pasaron desde el inicio del concurso hasta que se envió el run.|
-
