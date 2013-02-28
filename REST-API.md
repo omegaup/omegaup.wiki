@@ -2,3 +2,4 @@
 * [Problems](Problems API)
 * [Runs](Runs API)
 * [Users](User API)
+* [Clarifications](Clarifications API)
