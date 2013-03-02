@@ -14,7 +14,13 @@ Para poder correr y desarrollar código para el frontend de omegaup (PHP) se req
 ### Instalación de la base de datos
 El script de la base de datos que crea las tablas necesarias para el funcionamiento de omegaup se encuentra en `omegaup/frontend/private/bd.sql`
 
-El nombre default que usamos para la base de datos es *omegaup*. Si deseas usar otro nombre, necesitas modificar la opción `OMEGAUP_DB_NAME` en el config.php (siguiente sección)
+El nombre default que usamos para la base de datos es *omegaup*. Si deseas usar otro nombre, necesitas modificar la opción `OMEGAUP_DB_NAME` en el config.php (siguiente sección).
+
+Omegaup requiere que la base de datos tenga UTC como zona horaria. Para hacerlo, hay que agregar en el my.conf 
+
+`[mysqld]`
+
+`default-time-zone='utc'`
 
 ### Configuración PHP (config.php)
 
