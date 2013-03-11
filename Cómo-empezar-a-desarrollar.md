@@ -10,6 +10,7 @@ Para poder correr y desarrollar código para el frontend de omegaup (PHP) se req
 * Instalar los paquetes necesarios (en Debian necesitas agregar dotdeb http://www.dotdeb.org/instructions/, y luego correr `sudo apt-get install php5-mysql php5-mcrypt php5-curl mysql-server-5.5 php5-fpm nginx phpunit`) y después [[Configurar NGINX]].
     * Alternativamente, pueden instalar XAMPP (incluye PHP, mySQL, Apache) http://www.apachefriends.org/en/xampp.html
     * phpunit: Usamos phpunit para correr nuestras pruebas automatizadas y asegurarnos de que nada se rompa. Aquí hay instrucciones para instalar phpunit: http://www.phpunit.de/manual/current/en/installation.html
+* Obtén el código de omegaup en algún lugar de tu filesystem (nosotros lo tenemos en /opt/omegaup) y luego enlaza el directorio omegaup/frontend/www a /var/www (usando `ln -s /opt/omegaup/frontend/www /var/www`).
 
 ### Instalación de la base de datos
 El script de la base de datos que crea las tablas necesarias para el funcionamiento de omegaup se encuentra en `omegaup/frontend/private/bd.sql`
