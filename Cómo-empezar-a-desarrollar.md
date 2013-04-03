@@ -1,5 +1,12 @@
 # Ambiente de desarrollo
 
+## Script mágico de instalación
+
+Puedes bajar [Debian](http://www.debian.org/distrib/netinst#verysmall) y luego ejecutar
+
+    wget https://raw.github.com/omegaup/omegaup/master/stuff/install.sh
+    bash install.sh
+
 ## Frontend
 
 ### Requisitos
