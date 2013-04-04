@@ -1,10 +1,15 @@
 # Script mágico de instalación
 
-Puedes bajar [Debian](http://www.debian.org/distrib/netinst#verysmall) y luego ejecutar
+Puedes bajar [Debian](http://www.debian.org/distrib/netinst#verysmall) y luego instalar `sudo` ejecutando
 
     su
     apt-get install sudo
+    visudo # Copien el renglón donde está root ALL=(ALL) ALL y pongan su nombre de usuario.
+           # Guardan con Ctrl+O y salen con Ctrl+X.
     exit
+
+y finalmente ejecutar el script de instalación:
+
     wget --no-check-certificate https://raw.github.com/omegaup/omegaup/master/stuff/install.sh
     bash install.sh -u usuario_git -m correo_git
 
