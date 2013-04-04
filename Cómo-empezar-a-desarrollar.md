@@ -5,7 +5,7 @@ Puedes bajar [Debian](http://www.debian.org/distrib/netinst#verysmall) y luego e
     su
     apt-get install sudo
     exit
-    wget https://raw.github.com/omegaup/omegaup/master/stuff/install.sh
+    wget --no-check-certificate https://raw.github.com/omegaup/omegaup/master/stuff/install.sh
     bash install.sh -u usuario_git -m correo_git
 
 # Instalación manual del ambiente de desarrollo
