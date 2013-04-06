@@ -8,7 +8,9 @@ Puedes bajar [Debian](http://www.debian.org/distrib/netinst#verysmall) y luego i
            # Guardan con Ctrl+O y salen con Ctrl+X.
     exit
 
-y finalmente ejecutar el script de instalación:
+o alternativamente puedes bajar [Ubuntu](http://www.ubuntu.com/download/desktop).
+
+Finalmente ejecuta el script de instalación:
 
     wget --no-check-certificate https://raw.github.com/omegaup/omegaup/master/stuff/install.sh
     bash install.sh -u usuario_git -m correo_git
