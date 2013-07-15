@@ -29,10 +29,15 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 * Igualmente, encierra los nombres de variables en tu redacción así: `$n$`, `$x$`, etc... para que resalten de la redacción y sea fácil de localizar para los concursantes al momento del concurso, además de que evita confusiones. Para usar subíndices:  `$x_i$`
 
+## Imágenes
+
+Omegaup ya tiene soporte nativo para imágenes :). Para insertar una imagen en tu redacción,  agrega el archivo de la imagen a tu zip dentro de la carpeta `statements/` y escribe en tu es.markdown:
+
+`![Texto alternativo](imagen.jpg)`
+
+Los formatos soportados son: jpg, gif, png. Cuida el tamaño de tu imagen, no se puede re-escalar en el markdown. Trata de que la imagen no pase de los 650 pixeles de ancho.
 
 ## Errores y bugs conocidos de Omegaup
-
-* No tenemos soporte para imágenes aún. Por el momento, si deseas usar una imagen la puedes subir a otro servidor (o inclusive dropbox público) y llamarla con un tag `<img src="imagen.jpg" />` en la redacción. [Bug link](https://github.com/omegaup/omegaup/issues/198)
 
 * Ocupamos que las carpetas /cases y /statements estén directamente en la raíz del .zip, sin carpetas intermedias. [Bug link] (https://github.com/omegaup/omegaup/issues/310)  Una forma de hacerlo en la consola de Linux/Mac es con el comando `zip -r miproblema.zip *` desde el directorio del problema.
 
