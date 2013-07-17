@@ -2,14 +2,13 @@
 
 Para subir un problema a Omegaup hay que guardar los contenidos en un archivo **.ZIP**. El nombre del zip no es importante.
 
-El zip debe contener 2 carpetas:
+El zip debe contener los siguientes elementos:
 
-## cases/
+### cases/
 
 * Esta carpeta debe contener todos los casos con extensiones .in y .out. El nombre de cada archivo no importa, pero los nombres deben estar correctamente pareados, por ejemplo: `1.in 1.out`, `hola.in hola.out`. 
 
-**El uso del `.` (punto) para un nombre de caso está prohibido, a menos que desees usar casos agrupados:** 
-
+* **El uso del `.` (punto) para un nombre de caso está prohibido, a menos que desees usar casos agrupados:** 
 
 * Omegaup soporta casos agrupados. Es decir, para obtener puntos hay que resolver todos los casos de un sólo grupo. Este tipo de evaluación es útil cuando el conjunto de respuestas posibles para un problema es muy pequeño. Para agrupar, simplemente hay que separar el nombre del grupo con un `.` del nombre del caso. No hay límite en el número de grupos. 
 Por ejemplo `grupo1.caso1.in grupo1.caso1.out grupo1.caso2.in grupo1.caso2.out` es un sólo grupo con 2 casos.
@@ -19,7 +18,7 @@ Los grupos pueden tener diferentes números de casos.
 
 Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el problema para cada envío y puede causar una mala experiencia en el concurso debido al tiempo de espera en la cola para evaluar, en particular si una solución en la cola da `TLE`.
 
-## statements/
+### statements/
 
 * Debe contener la redacción del problema en formato markdown (el mismo formato que usa Wikipedia). El archivo se debe llamar `es.markdown`. Para previsualizar el formato puedes usar [https://omegaup.com/redaccion.php] (https://omegaup.com/redaccion.php) para ayudarse a previsualizar. 
 
@@ -28,6 +27,28 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 * Para dar una mejor experiencia a los concursantes, por favor asegúrate de que la previsualización se ve como deseas, incluyendo la tabla de casos de entrada y salida.
 
 * Igualmente, encierra los nombres de variables en tu redacción así: `$n$`, `$x$`, etc... para que resalten de la redacción y sea fácil de localizar para los concursantes al momento del concurso, además de que evita confusiones. Para usar subíndices:  `$x_i$`
+
+### interactive/ (opcional)
+
+* Si quieres hacer un problema interactivo, crea esta carpeta, y dentro del archivo `unitname`, escribe el nombre que desees que tengan los archivos de los concursantes al momento de compilar, sin la extensión (aunque evita que este nombre sea Main: ese nombre es especial). Esto es necesario porque Pascal y Java necesitan que el nombre del archivo sea igual al nombre del módulo/clase.
+
+* Dentro de la carpeta interactive, debes crear una subcarpeta por cada lenguaje que desees soportar (de entre `c`, `cpp`, `java`, `p` (Pascal), `py`). Dentro de esa carpeta, agrega todos los archivos que necesites pasarle al compilador, sin incluir el archivo del concursante, para producir un ejecutable. El punto de entrada al ejecutable debe encontrarse en un archivo llamado `Main.$lang$`, donde `$lang$` es el nombre de la subcarpeta/lenguaje.
+
+### validator.$lang$ (opcional)
+
+* Si tu problema necesita un validador personalizado, incluye un archivo llamado `validator.$lang$` en la raíz del zip, donde `$lang$` es uno de `c`, `cpp`, `java`, `p` (Pascal), `py`. Solo necesitas un validador, y es independiente del lenguaje del concursante.
+
+* Dentro del validador, puedes abrir un archivo llamado `data.in`, que contiene el mismo stdin que se le dio al programa del concursante. En el stdin, se encuentra la salida del concursante. Es similar a como si se ejecutara `./concursante < data.in | ./validador` en una consola.
+
+* El código del validador debe escribir un número de punto flotante entre 0 y 1 a salida estándar, que indica el porcentaje del caso que el concursante tuvo bien.
+
+* Los validadores también corren en el sandbox, igual que los programas de los concursantes. Si llega a haber algún error con el código del validador (WA, RFE, RTE, etc.), el envío se juecea como JE.
+
+### testplan (opcional)
+
+* Por default, cada caso tiene un valor de 1/número-de-casos. Si deseas darle valores distintos a cada caso, crea un archivo llamado `testplan` en la raíz del .zip. En este archivo, escribe una línea por caso, de la forma
+
+    `nombre-del-caso,-sin-.in                    puntos`
 
 ## Imágenes
 
