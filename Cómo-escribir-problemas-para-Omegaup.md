@@ -34,6 +34,8 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 * Dentro de la carpeta interactive, debes crear una subcarpeta por cada lenguaje que desees soportar (de entre `c`, `cpp`, `java`, `p` (Pascal), `py`). Dentro de esa carpeta, agrega todos los archivos que necesites pasarle al compilador, sin incluir el archivo del concursante, para producir un ejecutable. El punto de entrada al ejecutable debe encontrarse en un archivo llamado `Main.$lang$`, donde `$lang$` es el nombre de la subcarpeta/lenguaje.
 
+* Para referencia de cómo debe estar estructurado un problema interactivo, pueden usar [Cave de la IOI 2013](https://omegaup.com/resources/cave.zip) como ejemplo.
+
 ### validator.$lang$ (opcional)
 
 * Si tu problema necesita un validador personalizado, incluye un archivo llamado `validator.$lang$` en la raíz del zip, donde `$lang$` es uno de `c`, `cpp`, `java`, `p` (Pascal), `py`. Solo necesitas un validador, y es independiente del lenguaje del concursante.
