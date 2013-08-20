@@ -34,6 +34,7 @@ Advertencia: el script de instalación falla al tratar de ejecutar las pruebas e
 Después hay que ejecutar nuevamente el script de instalación.
 
 Para más información, ver los siguientes reportes:
+
 [phpunit requires PHP_CodeCoverage](https://bugs.launchpad.net/ubuntu/+source/phpunit/+bug/701544)
 
 [How do I solve this error: “Class PHPUnit_Extensions_SeleniumTestCase could not be found”](http://stackoverflow.com/questions/77835/how-do-i-solve-this-error-class-phpunit-extensions-seleniumtestcase-could-not)
