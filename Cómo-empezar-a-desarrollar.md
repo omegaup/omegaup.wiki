@@ -18,7 +18,7 @@ Finalmente ejecuta el script de instalación:
 Advertencia: el script de instalación falla al tratar de ejecutar las pruebas en Ubuntu 12.04 LTS. 
     Para arreglarlo, es necesario instalar la version correcta de phpunit usando pear (ejecutar lo siguiente cuando falle el script de instalación):
 
-    >sudo apt-get remove phpunit
+    sudo apt-get remove phpunit
     sudo pear upgrade pear
     sudo pear channel-discover pear.phpunit.de
     sudo pear channel-discover pear.symfony-project.com
@@ -33,8 +33,9 @@ Advertencia: el script de instalación falla al tratar de ejecutar las pruebas e
 
 Después hay que ejecutar nuevamente el script de instalación.
 
-    Para más información, ver los siguientes reportes:
-[ phpunit requires PHP_CodeCoverage ](https://bugs.launchpad.net/ubuntu/+source/phpunit/+bug/701544)
+Para más información, ver los siguientes reportes:
+[phpunit requires PHP_CodeCoverage](https://bugs.launchpad.net/ubuntu/+source/phpunit/+bug/701544)
+
 [How do I solve this error: “Class PHPUnit_Extensions_SeleniumTestCase could not be found”](http://stackoverflow.com/questions/77835/how-do-i-solve-this-error-class-phpunit-extensions-seleniumtestcase-could-not)
 
 
