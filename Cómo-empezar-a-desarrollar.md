@@ -24,12 +24,11 @@ Advertencia: el script de instalación falla al tratar de ejecutar las pruebas e
     sudo pear channel-discover pear.symfony-project.com
     sudo pear channel-discover components.ez.no
     sudo pear channel-discover pear.symfony.com
-    sudo pear install pear.symfony.com/Yaml
     sudo pear update-channels
     sudo pear upgrade-all
+    sudo pear install pear.symfony.com/Yaml
     sudo pear install --alldeps phpunit/PHPUnit
     sudo pear install phpunit/PHPUnit_Selenium
-    sudo apt-get install phpunit
 
 Después hay que ejecutar nuevamente el script de instalación.
 
