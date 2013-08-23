@@ -13,7 +13,7 @@ o alternativamente puedes bajar [Ubuntu](http://www.ubuntu.com/download/desktop)
 Finalmente ejecuta el script de instalación:
 
     wget --no-check-certificate https://raw.github.com/omegaup/omegaup/master/stuff/install.sh
-    bash install.sh -u usuario_git -m correo_git
+    bash install.sh -u usuario_git -m correo_git -h hostname
 
 Advertencia: el script de instalación falla al tratar de ejecutar las pruebas en Ubuntu 12.04 LTS. 
     Para arreglarlo, es necesario instalar la version correcta de phpunit usando pear (ejecutar lo siguiente cuando falle el script de instalación):
