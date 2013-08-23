@@ -15,7 +15,9 @@ Finalmente ejecuta el script de instalación:
     wget --no-check-certificate https://raw.github.com/omegaup/omegaup/master/stuff/install.sh
     bash install.sh -u usuario_git -m correo_git -h hostname
 
-Advertencia: el script de instalación falla al tratar de ejecutar las pruebas en Ubuntu 12.04 LTS. 
+El script tardará media hora en ejecutarse. Ten paciencia.
+
+Advertencia: el script de instalación puede fallar al tratar de ejecutar las pruebas en Ubuntu 12.04 LTS. 
     Para arreglarlo, es necesario instalar la version correcta de phpunit usando pear (ejecutar lo siguiente cuando falle el script de instalación):
 
     sudo apt-get remove phpunit
