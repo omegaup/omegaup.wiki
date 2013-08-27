@@ -1,4 +1,4 @@
-# Problemas de Lenguaje (C/C++/Pascal)
+# Problemas de Lenguaje (C/C++/Java/Pascal)
 
 Para subir un problema a Omegaup hay que guardar los contenidos en un archivo **.ZIP** (no `.rar`, `.tar.bz2`, `.7z`, `.zx`). El nombre del zip no es importante.
 
