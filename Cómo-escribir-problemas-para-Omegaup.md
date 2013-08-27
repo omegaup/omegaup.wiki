@@ -1,6 +1,6 @@
 # Problemas de Lenguaje (C/C++/Pascal)
 
-Para subir un problema a Omegaup hay que guardar los contenidos en un archivo **.ZIP**. El nombre del zip no es importante.
+Para subir un problema a Omegaup hay que guardar los contenidos en un archivo **.ZIP** (no `.rar`, `.tar.bz2`, `.7z`, `.zx`). El nombre del zip no es importante.
 
 El zip debe contener los siguientes elementos:
 
@@ -54,7 +54,7 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 ## Imágenes
 
-Omegaup ya tiene soporte nativo para imágenes :). Para insertar una imagen en tu redacción,  agrega el archivo de la imagen a tu zip dentro de la carpeta `statements/` y escribe en tu es.markdown:
+Omegaup ya tiene soporte nativo para imágenes :). Para insertar una imagen en tu redacción,  agrega el archivo de la imagen a tu zip dentro de la carpeta `statements/` y escribe en tu `es.markdown`:
 
 `![Texto alternativo](imagen.jpg)`
 
