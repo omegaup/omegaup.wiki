@@ -31,8 +31,12 @@ Advertencia: el script de instalación puede fallar al tratar de ejecutar las pr
     sudo pear install pear.symfony.com/Yaml
     sudo pear install --alldeps phpunit/PHPUnit
     sudo pear install phpunit/PHPUnit_Selenium
+    sudo pear uninstall phpunit/PHPUnit
+    sudo pear uninstall phpunit/PHPUnit_Selenium
+    sudo pear install phpunit/PHPUnit
+    sudo pear install phpunit/PHPUnit_Selenium
 
-Después hay que ejecutar nuevamente el script de instalación.
+(si, por alguna razón hay que desinstalar y re-instalar PHPUnit y Selenium con pear... ten en cuenta que esta es una solución temporal al problema, en cuanto encontremos una mejor solución actualizaremos la página). Después hay que ejecutar nuevamente el script de instalación.
 
 Para más información, ver los siguientes reportes:
 
