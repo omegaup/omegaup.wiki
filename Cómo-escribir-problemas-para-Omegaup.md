@@ -76,4 +76,17 @@ Aquí hay algunos zips de ejemplo que usamos en los tests de omegaup:
 Cualquier duda, contacta a [joemmanuel](mailto:joemmanuel@gmail.com) y [lhchavez](mailto:lhchavez@lhchavez.com)
 
 # Problemas de Karel
-Kukomagia
+Estos puntos son para Windows. Antes que nada hay que tener instalado python 2.7 (http://www.python.org/download/releases/2.7.5/) y agregar al PATH (variable de entorno) la ruta de Python (que si le das next, next en la instalacion, la ruta por default es C:\Pyhton27) ...bueno teniendo python y que verifiques que desde la consola DOS, puedes hacer ejecutar pyhton con el comando "python" (sin comillas), pues ya puedes seguir con los puntos de abajo.
+
+1. Tener estos archivos a la mano: https://docs.google.com/file/d/0B6Rb3__ksbxDRC1VSDV0amRYNmc/edit?usp=sharing . Son los exes de karel.exe (ejecutar una solucion con un mundo) y kcl.exe (compilador de soluciones), el script de python (karel_mdo_convert.py), y mi script (karel-to-omegaup.bat) que usa todo lo anterior.
+2. Tener en una carpeta los casos MDO y los KEC; para generarlos puedes usar el karel que hace casos, no se si lo tengas, pero lo puedes bajar de aqui: http://www.cimat.mx/~amor/Omi/Utilerias/KarelOMI.zip
+3. Teniendo eso, es necesario también tener la solución, yo programo en java, así que a mis soluciones les pongo extension .JS (esta extension es porque kcl.exe interpreta JS como un codigo hecho en karel-java), o si eres de pascal, agrega .PAS (para que kcl.exe interprete que es solucion en karel-pascal)
+4. Ahora sí, hay que tener en la misma carpeta los exes, el script de python y mi script.
+5. Mi script lo puedes ejecutar sin parametros, cuando entres te pedirá la ruta de la solucion (.JS o .PAS) y tambien te pedira la ruta de los casos (MDO y KEC) (esta esta ruta no es necesario agregar la ultima diagonal). También puedes correrlo de la consola con el comando: karel-to-omegaup.bat path-solucion path-casos . Si la ruta tiene espacios, utiliza comillas dobles para encerrar el path, por ejemplo:  
+
+        karel-to-omegaup.bat "karel vs chuzpa\solucion.js" "karel vs chuzpa\casos"
+
+6. Si todos los archivos están en su lugar, primero tratará de compilar la solucion.js (usando kcl.exe que genera un archivo .KX con el mismo nombre y en la misma ruta de la solucion), luego creará los mundos .IN usando los MDO (busca todos los archivos con extension MDO que se encuentren en la carpeta "path-casos" ). Un punto importante es que el script de python (karel_mdo_convert.py) necesita que el KEC exista, es decir si el MDO se llama caso1.MDO es necesario que exista caso1.KEC. Si eso esta bien, el script de python extrae la información de beepers, orientacion, y posicion, si esta informacion existe, se la agrega al archivo IN que genera.
+8. Una vez que se genera el archivo IN, mi script ejecuta karel.exe usando el archivo IN que acaba de generar y la solución compilada (con extension KX) como parametro y con ello te genera el archivo OUT para ese IN. Es necesario que la solucion este bien, ya que de esta depende que se genere bien el OUT.
+9. Mi script BAT, crea una carpeta "cases" dentro de la carpeta de que contenia los casos, y ahi se van guardando los IN y OUT para Karel.
+10. Listo ya tienes la carpeta cases con los IN y OUT, ya solo crea la carpeta statements con el es.markdown y que comprimas como cuando haces problemas de Lenguaje.
