@@ -74,3 +74,6 @@ Aquí hay algunos zips de ejemplo que usamos en los tests de omegaup:
 
 
 Cualquier duda, contacta a [joemmanuel](mailto:joemmanuel@gmail.com) y [lhchavez](mailto:lhchavez@lhchavez.com)
+
+# Problemas de Karel
+Kukomagia
