@@ -76,7 +76,9 @@ Aquí hay algunos zips de ejemplo que usamos en los tests de omegaup:
 Cualquier duda, contacta a [joemmanuel](mailto:joemmanuel@gmail.com) y [lhchavez](mailto:lhchavez@lhchavez.com)
 
 # Problemas de Karel
-Estos puntos son para Windows. Antes que nada hay que tener instalado python 2.7 (http://www.python.org/download/releases/2.7.5/) y agregar al PATH (variable de entorno) la ruta de Python (que si le das next, next en la instalacion, la ruta por default es C:\Pyhton27) ...bueno teniendo python y que verifiques que desde la consola DOS, puedes hacer ejecutar pyhton con el comando "python" (sin comillas), pues ya puedes seguir con los puntos de abajo.
+Primero intenta usar https://omegaup.com/karel.js/
+
+Si ya tienes hechos los casos y te da flojera convertirlos con karel.js, estos puntos son para Windows. Antes que nada hay que tener instalado python 2.7 (http://www.python.org/download/releases/2.7.5/) y agregar al PATH (variable de entorno) la ruta de Python (que si le das next, next en la instalacion, la ruta por default es C:\Pyhton27) ...bueno teniendo python y que verifiques que desde la consola DOS, puedes hacer ejecutar pyhton con el comando "python" (sin comillas), pues ya puedes seguir con los puntos de abajo.
 
 1. Tener estos archivos a la mano: https://docs.google.com/file/d/0B6Rb3__ksbxDRC1VSDV0amRYNmc/edit?usp=sharing . Son los exes de karel.exe (ejecutar una solucion con un mundo) y kcl.exe (compilador de soluciones), el script de python (karel_mdo_convert.py), y mi script (karel-to-omegaup.bat) que usa todo lo anterior.
 2. Tener en una carpeta los casos MDO y los KEC; para generarlos puedes usar el karel que hace casos, no se si lo tengas, pero lo puedes bajar de aqui: http://www.cimat.mx/~amor/Omi/Utilerias/KarelOMI.zip
