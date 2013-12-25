@@ -1,3 +1,9 @@
+# Vagrant
+
+* Instala [Vagrant](http://www.vagrantup.com/downloads.html) y VirtualBox en tu máquina local.
+* Descarga el [Vargantfile](https://raw.github.com/omegaup/omegaup/master/stuff/Vagrantfile) para omegaUp y ponlo en un directorio vacío.
+* Corre `vagrant up` y espera media hora en lo que instala todo. Puedes acceder a omegaUp a través de http://localhost:8080/.
+
 # Script mágico de instalación
 
 Puedes bajar [Debian](http://www.debian.org/distrib/netinst#verysmall) y luego instalar `sudo` ejecutando
