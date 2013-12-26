@@ -4,9 +4,9 @@
 * Descarga el [Vagrantfile](https://raw.github.com/omegaup/omegaup/master/stuff/Vagrantfile) para omegaUp y ponlo en un directorio vacío.
 * Corre `vagrant up` y espera media hora en lo que instala todo. Puedes acceder a omegaUp a través de [http://localhost:8080/](http://localhost:8080/) (puedes cambiar eso si editas el Vagrantfile) y al ssh de la máquina virtual usando `vagrant ssh`.
 
-# Script mágico de instalación (si ya tienes Linux o una VM)
+# Script mágico de instalación (solo si ya tienes Linux)
 
-En [Debian](http://www.debian.org/distrib/netinst#verysmall) instala `sudo` ejecutando
+Si te sientes osado y te niegas a usa Vagrant, en [Debian](http://www.debian.org/distrib/netinst#verysmall) instala `sudo` ejecutando
 
     su
     apt-get install sudo
@@ -51,7 +51,7 @@ Para más información, ver los siguientes reportes:
 [How do I solve this error: “Class PHPUnit_Extensions_SeleniumTestCase could not be found”](http://stackoverflow.com/questions/77835/how-do-i-solve-this-error-class-phpunit-extensions-seleniumtestcase-could-not)
 
 
-# Instalación manual del ambiente de desarrollo
+# Instalación manual del ambiente de desarrollo (si necesitas más control)
 
 ## Frontend
 
