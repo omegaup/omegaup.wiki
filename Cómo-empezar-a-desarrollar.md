@@ -110,19 +110,10 @@ Tips para investigar alguna falla:
 
 
 # Backend
-Para empezar hay que ejecutar bin/build.sh y bin/gencerts.sh . Otra buena idea es instalar `sbt` ( https://github.com/harrah/xsbt/wiki/Getting-Started-Setup ). Para los paquetes en scala, para correr el suite de pruebas, simplemente ejecuta `sbt test`.
+Para empezar hay que ejecutar bin/build.sh y bin/gencerts.sh . Otra buena idea es instalar `sbt` ( https://github.com/harrah/xsbt/wiki/Getting-Started-Setup ). Para el backend, para correr el suite de pruebas, simplemente ejecuta `sudo ls` seguido de `sbt test` (minijail requiere que sudo esté recientemente autenticado).
 
-## Sandbox
+## Minijail
 Nada más necesitas hacer `make` cada vez que hagas un cambio.
 
-## Common
-`sbt update`
-`sbt package`
-
-## Runner
-`sbt update`
-`sbt package`
-
-## Grader
-`sbt update`
-`sbt package`
+## Backend
+`sbt proguard`
