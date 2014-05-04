@@ -1,7 +1,8 @@
-# Bienvenido a Omegaup!
+# Bienvenido a omegaUp!
 
 ## Quieres hacer un concurso?
-* [[Cómo escribir problemas para Omegaup]]
+* [[Cómo escribir problemas para omegaUp]]
+* [[Corre un concurso en tu escuela]]
 
 ## Quieres ayudar a desarrollar?
 * [[Cómo empezar a desarrollar]]
