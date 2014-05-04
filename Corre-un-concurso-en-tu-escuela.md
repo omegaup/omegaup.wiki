@@ -1,0 +1,1 @@
+Tenemos un nuevo modo de lockdown para evitar que se haga trampa. Si en tu escuela bloquean todo el internet excepto https://arena.omegaup.com/, puedes garantizar que no se van a poder ver los envíos de nadie (ni si quiera siendo administrador, así que cuidado).
