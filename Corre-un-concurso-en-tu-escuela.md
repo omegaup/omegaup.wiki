@@ -1,1 +1,24 @@
-Tenemos un nuevo modo de lockdown para evitar que se haga trampa. Si en tu escuela bloquean todo el internet excepto https://arena.omegaup.com/, puedes garantizar que no se van a poder ver los envíos de nadie (ni si quiera siendo administrador, así que cuidado).
+Si quieres correr un concurso en tu escuela, asegúrate que los siguientes dominios sean accesibles desde las máquinas que usarán los concursantes:
+
+* Una de las direcciones de omegaUp:
+  * https://arena.omegaup.com si quieres usar el modo lockdown (asegúrate de no permitir la otra o el modo lockdown no va a servir).
+  * https://omegaup.com si quieres el modo normal
+* https://ssl.google-analytics.com
+* https://secure.gravatar.com (Opcional, muestra el avatar en la esquina superior derecha)
+* https://accounts.google.com (Opcional, para hacer login via Google)
+* https://connect.facebook.net y https://s-static.*.facebook.com (Opcional, para hacer login via Facebook)
+
+Todas son conexiones por https, así que únicamente es necesario el puerto 443. Las conexiones por el puerto 80 no funcionarán ya que se realiza una redirección automática a https.
+
+## Modo lockdown
+
+Si en vez de usar el dominio normal, te conectas por https://arena.omegaup.com/, entrarás a modo lockdown. Este modo se hizo por si quieres garantías más fuertes que los alumnos no puedan intercambiar información a través de la plataforma. Mucha de la funcionalidad de la página está restringida, y para mantener la integridad del bloqueo no se pueden hacer excepciones del bloqueo por ningún motivo. Las cosas más comunes que estarían restringidas en modo lockdown:
+
+* Modo admin
+* Ver código de envíos pasados (se muestra en vez un mensaje de error).
+
+Nuevamente, si tu situación requiere que alguna de las cosas que están bloqueadas en modo lockdown funcionen, no uses el modo lockdown y conéctate por https://omegaup.com.
+
+## Grupos grandes y otras consideraciones
+
+Si planeas hacer un concurso grande con mucha gente (100 o más concursantes) conectándose, por favor avísanos de antemano para garantizar que vamos a tener la capacidad de servir tu concurso ese día.
