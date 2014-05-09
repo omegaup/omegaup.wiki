@@ -15,6 +15,7 @@ Todas son conexiones por https, así que únicamente es necesario el puerto 443.
 Si en vez de usar el dominio normal, te conectas por https://arena.omegaup.com/, entrarás a modo lockdown. Este modo se hizo por si quieres garantías más fuertes que los alumnos no puedan intercambiar información a través de la plataforma. Mucha de la funcionalidad de la página está restringida, y para mantener la integridad del bloqueo no se pueden hacer excepciones del bloqueo por ningún motivo. Las cosas más comunes que estarían restringidas en modo lockdown:
 
 * Modo admin
+* Modo de práctica
 * Ver código de envíos pasados (se muestra en vez un mensaje de error).
 
 Nuevamente, si tu situación requiere que alguna de las cosas que están bloqueadas en modo lockdown funcionen, no uses el modo lockdown y conéctate por https://omegaup.com.
