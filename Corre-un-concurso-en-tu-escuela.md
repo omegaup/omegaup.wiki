@@ -4,11 +4,14 @@ Si quieres correr un concurso en tu escuela, asegúrate que los siguientes domin
   * https://arena.omegaup.com si quieres usar el modo lockdown (asegúrate de no permitir la otra o el modo lockdown no va a servir).
   * https://omegaup.com si quieres el modo normal
 * https://ssl.google-analytics.com
+
+Los siguientes son opcionales:
+
 * https://secure.gravatar.com (Opcional, muestra el avatar en la esquina superior derecha)
 * https://accounts.google.com (Opcional, para hacer login via Google)
 * https://connect.facebook.net y https://s-static.*.facebook.com (Opcional, para hacer login via Facebook)
 
-Todas son conexiones por https, así que únicamente es necesario el puerto 443. Las conexiones por el puerto 80 no funcionarán ya que se realiza una redirección automática a https.
+Todas son conexiones por https, así que únicamente es necesario el puerto 443. Las conexiones por el puerto 80 no funcionarán ya que se realiza una redirección automática a https. También hay que configurar el firewall para hacer DENY en vez de DROP. De otra manera, el browser va a intentar conectarse con los dominios mencionados arriba y al no recibir respuesta, esperará por 20-30s antes de rendirse, haciendo que la página cargue lentísimo.
 
 ## Modo lockdown
 
