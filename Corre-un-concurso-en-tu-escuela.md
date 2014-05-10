@@ -25,7 +25,7 @@ Nuevamente, si tu situación requiere que alguna de las cosas que están bloquea
 
 ## Sistema operativo
 
-Usamos Ubuntu 14.04 para calificar los envíos, así que cualquier distribución relativamente reciente de Linux debe ser 100% compatible con nuestro ambiente de evaluación. Windows tiene algunos problemas, como que utilizan %I64d para imprimir long longs en vez de %lld, y que muchos editores de Windows incluyen el archivo conio.h (que no existe en Linux).
+Usamos Ubuntu 14.04 para calificar los envíos, así que cualquier distribución relativamente reciente de Linux debe ser 100% compatible con nuestro ambiente de evaluación. Windows tiene algunos problemas, como que utilizan `%I64d` para imprimir long longs en vez de `%lld`, y que muchos editores de Windows incluyen el archivo `conio.h` (que no existe en Linux).
 
 ## Grupos grandes y otras consideraciones
 
