@@ -1,6 +1,4 @@
-# omegaUp 101
-#### Todo lo que quisiste saber de omegaUp y te dio miedo preguntar
-##### lhchavez@omegaup.com
+Todo lo que quisiste saber de omegaUp y te dio miedo preguntar
 
 ## Frontend
 Cuando haces un envío, lo primero que ocurre es que el código, junto con el alias del concurso, el problema, y el lenguaje del código, se envían usando HTTP POST al endpoint del API `/api/run/create/`, mediante el método `OmegaUp.submit`, en `frontend/www/js/omegaup.js`. Una vez que llega al servidor, nginx lo redirige a HHVM que invoca `ApiCaller::httpEntryPoint()`. Justo antes de eso, se carga el archivo `frontend/server/bootstrap.php`, que contiene toda la configuración, carga los módulos necesarios, inicializa la conexión a la base de datos, etc. Después, se crea un objeto llamado `Request`, que contiene la representación de todos los parámetros de la petición (como la cookie de autenticación). Además, se tokeniza el path del url, se le quita el `/api`, y se obtiene el arreglo `['run', 'create']`. El primer elemento del arreglo es el nombre del controlador que se va a invocar (en este caso sería `RunController`), y el segundo parámetros sería el nombre del método (`apiCreate`). Todos los elementos posteriores se tratan como una serie de nombres de variable-valores, y se agregan al `Request`.
