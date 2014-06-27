@@ -42,9 +42,11 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 * Dentro del validador, puedes abrir un archivo llamado `data.in`, que contiene el mismo stdin que se le dio al programa del concursante. En el stdin, se encuentra la salida del concursante. Es similar a como si se ejecutara `./concursante < data.in | ./validador` en una consola.
 
-* El código del validador debe escribir un número de punto flotante entre 0 y 1 a salida estándar, que indica el porcentaje del caso que el concursante tuvo bien.
+* El código del validador **debe** escribir un número de punto flotante entre 0 y 1 a salida estándar, que indica el porcentaje del caso que el concursante tuvo bien. Si no escribes nada, resultará en un JE.
 
 * Los validadores también corren en el sandbox, igual que los programas de los concursantes. Si llega a haber algún error con el código del validador (WA, RFE, RTE, etc.), el envío se juecea como JE.
+
+* Aunque uses validador, debes proporcionar archivos .out (no se van a utilizar, puedes mandar archivos vacíos).
 
 ### testplan (opcional)
 
