@@ -110,4 +110,4 @@ Para empezar hay que ejecutar bin/build.sh y bin/gencerts.sh . Otra buena idea e
 Nada más necesitas hacer `make` cada vez que hagas un cambio.
 
 ## Backend
-`sbt proguard`
+Haz `make` y espera un buen rato.
