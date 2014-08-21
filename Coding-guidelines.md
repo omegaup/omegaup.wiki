@@ -12,6 +12,7 @@
 * Todos los operadores binarios deben tener un espacio antes y uno después.
 * No debe haber más de una línea en blanco seguida.
 * No deben haber comentarios vacíos.
+* No se deben usar comentarios de bloque `/* ... */`, solo de línea `// ...`.
 
 # PHP
 * **Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción**.
