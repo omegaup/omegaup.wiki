@@ -30,9 +30,7 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 ### interactive/ (opcional)
 
-* Si quieres hacer un problema interactivo, crea esta carpeta, y dentro del archivo `unitname`, escribe el nombre que desees que tengan los archivos de los concursantes al momento de compilar, sin la extensión (aunque evita que este nombre sea Main: ese nombre es especial). Esto es necesario porque Pascal y Java necesitan que el nombre del archivo sea igual al nombre del módulo/clase.
-
-* Dentro de la carpeta interactive, debes crear una subcarpeta por cada lenguaje que desees soportar (de entre `c`, `cpp`, `java`, `p` (Pascal), `py`). Dentro de esa carpeta, agrega todos los archivos que necesites pasarle al compilador, sin incluir el archivo del concursante, para producir un ejecutable. El punto de entrada al ejecutable debe encontrarse en un archivo llamado `Main.$lang$`, donde `$lang$` es el nombre de la subcarpeta/lenguaje.
+* Los problemas interactivos deben hacerse utilizando [libinteractive](https://omegaup.com/libinteractive/). Pueden encontrar más información en esa página.
 
 * Para referencia de cómo debe estar estructurado un problema interactivo, pueden usar [Cave de la IOI 2013](https://omegaup.com/resources/cave.zip) como ejemplo.
 
