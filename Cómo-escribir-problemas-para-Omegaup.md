@@ -69,8 +69,8 @@ Aquí hay algunos zips de ejemplo que usamos en los tests de omegaup:
 ## Errores y bugs conocidos de Omegaup
 
 * Es de suprema importancia que las carpetas `/cases` y `/statements` estén directamente en la raíz del .zip, sin carpetas intermedias. [Bug link] (https://github.com/omegaup/omegaup/issues/310)  Una forma de hacerlo en la consola de Linux/Mac es con el comando `zip -r miproblema.zip *` desde el directorio del problema.
-
 * **Asegúrate 2 veces de que los nombres de los casos .in y .out están correctamente pareados**. Un síntoma de este error es que el evaluador calificará como `JE` todos los envíos para ese problema por que no encuentra una entrada o una salida. [Bug link] (https://github.com/omegaup/omegaup/issues/311)
+* omegaUp corre en Linux, así que sí hay diferencia entre mayúsculas y minúsculas. Si tu carpeta se llama `Cases`, no la va a encontrar, al igual que si tus archivos de entrada terminan en `.In`.
 
 
 Cualquier duda, contacta a [joemmanuel](mailto:joemmanuel@gmail.com) y [lhchavez](mailto:lhchavez@lhchavez.com)
