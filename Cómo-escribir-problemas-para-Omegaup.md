@@ -52,6 +52,8 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
     `nombre-del-caso,-sin-.in                    puntos`
 
+Asegúrate que ningún archivo tenga espacios en el nombre.
+
 ## Imágenes
 
 Omegaup ya tiene soporte nativo para imágenes :). Para insertar una imagen en tu redacción,  agrega el archivo de la imagen a tu zip dentro de la carpeta `statements/` y escribe en tu `es.markdown`:
