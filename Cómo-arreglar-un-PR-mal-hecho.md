@@ -1,7 +1,9 @@
 Para arreglar un PR al que hayas hecho algún commit erróneo, ya que hayas hecho push de los commits no-erróneos, en consola haz:
 ```
-git rebase HEAD~2 -i
+git rebase HEAD~n -i
 ```
+Donde `n` es la cantidad de commits que quieres agrupar.
+
 Esto te muestra los commits como:
 ```
 pick commit-1
@@ -9,5 +11,6 @@ pick commit-2
 .
 .
 .
+pick commit-n
 ```
-Para quitar el commit chafa, solamente cambia `pick` por `fixup`, guarda el archivo. Haz `git push -f` y en el PR ya no se van a mostrar los commits que marcaste como `fixup`.
+Para quitar los commits chafas, el commit de hasta arriba lo dejas con `pick` en los siguientes, solamente cambia `pick` por `fixup` o `f` y guarda el archivo. Haz `git push -f` y en el PR ya no se van a mostrar los commits que marcaste como `fixup`.
