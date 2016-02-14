@@ -13,4 +13,16 @@ pick commit-2
 .
 pick commit-n
 ```
-Para quitar los commits chafas, el commit de hasta arriba lo dejas con `pick`. En los siguientes, solamente cambia `pick` por `fixup` o `f` y guarda el archivo. Haz `git push -f` y en el PR ya no se van a mostrar los commits que marcaste como `fixup`.
+Para quitar los commits chafas, el commit de hasta arriba lo dejas con `pick`. En los siguientes, solamente cambia `pick` por `fixup` o `f` y guarda el archivo. 
+
+Debe verse así:
+```
+pick commit-1
+f commit-2
+f commit-3
+.
+.
+f commit-n
+```
+Haz `git push -f` y en el PR ya no se van a mostrar los commits que marcaste como `fixup`.
+
