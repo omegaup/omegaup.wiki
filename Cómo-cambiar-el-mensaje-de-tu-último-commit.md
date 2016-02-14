@@ -7,7 +7,7 @@ Mensaje del commit
 # with '#' will be ignored, and an empty message aborts the commit.
 ```
 
-Cambia el mensaje y guarda el archivo. Para asegurarte que el cambio se realizó correctamente, puedes hacer `git log` y revisar que el mensaje del commit sea el que quieres.
+Cambia el mensaje y guarda el archivo. Para asegurarte que el cambio se realizó correctamente, puedes hacer `git log` y revisar que el mensaje del commit se haya actualizado.
 
 ```
 commit id
