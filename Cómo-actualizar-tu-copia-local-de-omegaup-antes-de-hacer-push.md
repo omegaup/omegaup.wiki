@@ -6,3 +6,5 @@ Luego, cada vez que quieras ponerte a trabajar en un Pull Request, ejecuta estos
 
 `git fetch upstream`  
 `git pull --rebase upstream master`
+
+Si tienes algún cambio sin commitear, el `pull` va a fallar, es necesario que hagas `git commit -a` o `git stash` antes de `git pull --rebase upstream master`.
