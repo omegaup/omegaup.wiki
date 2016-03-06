@@ -2,7 +2,7 @@ Esto solo lo tienes que hacer una vez para configurar `upstream` y que puedas de
 
 `git remote add upstream https://github.com/omegaup/omegaup.git`  
 
-Luego, cada vez que quieras ponerte a trabajar en un Pull Request, ejecuta estos comandos antes para sincronizar tu copia con la de omegaUp.
+Luego, cada vez que quieras ponerte a trabajar en un Pull Request, ejecuta estos comandos antes para sincronizar tu copia con la de omegaUp **antes de empezar a hacer modificaciones**.
 
 `git fetch upstream`  
 `git pull --rebase upstream master`
