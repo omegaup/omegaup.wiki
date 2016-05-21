@@ -15,11 +15,12 @@ Si `git push` falla, es porque violaste la regla de no hacer cambios en `master`
 
 # Empezar un nuevo Pull Request
 
-**antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con omegaUp:
+**Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con omegaUp:
 
-* `git checkout master # te regresa a master, en caso de haber estado en otra rama`
 * `git fetch upstream # descarga el repositorio de omegaup/master`
 * `git checkout -b nombredelfeaturequequiereshacer upstream/master # crea una rama nueva y la sincroniza con omegaup`
 * `git push origin nombredelfeaturequequiereshacer # avienta tu cambio a GitHub`
 
-Una vez que hayas hecho esto, en Github vas a tener que seleccionar la nueva rama (`nombredelfeaturequequiereshacer`) antes de hacer el Pull Request.
+Una vez que hayas hecho esto, en Github vas a tener que seleccionar la nueva rama (`nombredelfeaturequequiereshacer`) antes de hacer el Pull Request. Tienes que hacer esto por cada Pull Request que quieras hacer.
+
+Puedes ver qué ramas tienes en tu copia ejecutando `git branch`. Puedes cambiar entre ramas haciendo `git checkout nombredelarama`. Si ya hicimos merge de un Pull Request, puedes limpiar tu rama local con `git branch -D nombredelarama`, pero también tienes que ir a GitHub y eliminar la rama ahí (haciendo click en "Branches").
