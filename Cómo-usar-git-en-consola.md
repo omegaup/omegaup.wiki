@@ -26,5 +26,6 @@ Es muy probable que ya lo tengas instalado, para revisar abre la consola (Termin
 - Tienes que hacer fork del proyecto, ve a https://github.com/omegaup/omegaup y haz clic en el botón que dice **Fork**
 - En tu consola haz `git clone https://github.com/nombre/omegaup.git` (cambia `nombre` por tu username de github)
 
+# Actualiza tu copia local
 
-¡Listo! Ahora sigue los pasos de este artículo https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-tu-copia-local-de-omegaup-antes-de-hacer-cambios
+¡Estás listo! Ahora sigue los pasos de este artículo https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-tu-copia-local-de-omegaup-antes-de-hacer-cambios
