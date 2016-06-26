@@ -1,4 +1,6 @@
-* Tabs, no espacios.
+* Espacios, no tabs.
+* Puedes validar que estás cumpliendo con el estilo llamando `stuff/php-format.py --validate`.
+* El fin-de-linea debe ser estilo Unix (`\n`), no estilo Windows (`\r\n`).
 * La llave va en la misma línea que el statement anterior.
 
         if (condicion) {
@@ -18,8 +20,8 @@
 * **Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción**.
 * Cambios en funcionalidad deben ser acompañados por sus respectivos tests nuevos/modificados.
 * Todas las funciones deben estar comentadas con el estilo:
-> /**
->    * set
+>    /**
+>     * set
 >     *  
 >     * Si el cache está prendido, guarda value en key con el timeout dado
 >     *      
