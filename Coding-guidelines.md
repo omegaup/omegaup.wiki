@@ -17,20 +17,21 @@
 * No se deben usar comentarios de bloque `/* ... */`, solo de línea `// ...`.
 
 # PHP
-* **Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción**.
+
+* Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción.
 * Cambios en funcionalidad deben ser acompañados por sus respectivos tests nuevos/modificados.
 * Todas las funciones deben estar comentadas con el estilo:
->    /**
->     * set
->     *  
->     * Si el cache está prendido, guarda value en key con el timeout dado
->     *      
->     * @param string $value
->     * @param int $timeout   
->     * @return boolean
->     */
->    public function set($value, $timeout){ ....
 
+        /**
+         * set
+         *  
+         * Si el cache está prendido, guarda value en key con el timeout dado
+         *      
+         * @param string $value
+         * @param int $timeout   
+         * @return boolean
+         */
+        public function set($value, $timeout){ ....
 
 * Se deben usar excepciones para reportar condiciones erróneas. El uso de funciones que regresen true/false es permitido cuando son valores esperados.
 * Todas las APIs deben reportar sus resultados en forma de arreglos asociativos.
