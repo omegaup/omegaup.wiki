@@ -16,7 +16,7 @@ Al igual que js, aqui iran los css normales sin minificar.
 ... pensando como estara la cosa...
 
 ##  frontend/server
-Contendido:
+Contenido:
 
 * dao/
 * controllers/
