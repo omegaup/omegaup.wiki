@@ -5,6 +5,15 @@
 * Corre `vagrant up` y espera media hora en lo que instala todo. Puedes acceder a omegaUp a través de [http://localhost:8080/](http://localhost:8080/) (puedes cambiar eso si editas el Vagrantfile) y al ssh de la máquina virtual usando `vagrant ssh`.
 
 
+# Sincronizar un folder local con vagrant.
+Muy útil si quieres desarrollar usando un IDE.
+* Ejecuta `vagrant up` normalemente.
+* Ajusta la sección `config.vm.synced_folder` en tu `Vagrantfile` con el "\<path a tu omegaup local\>" 
+* Cambia la propiedad 'disabled' a false
+* Guarda los cambios a tu `Vagrantfile`
+* Ejecuta `vagrant reload`
+* Ejecuta `vagrant rsync` cada que hagas un cambio localmente para que se refleje en vagrant o `vagrant rsync-auto` para que se actualice automáticamente. 
+
 # Instalación manual
 
 Si te gusta el peligro, puedes seguir la instalación manual [aquí] (https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar---entorno-manual)
