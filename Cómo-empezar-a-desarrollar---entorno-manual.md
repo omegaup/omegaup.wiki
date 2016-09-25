@@ -86,13 +86,13 @@ Tenemos una serie de casos de prueba que se ejecutan de forma automática para v
 
 También es requerido agregar tests nuevos para probar nuevos features o bug fixes.
 
-Al igual que omegaup, los tests requieren el archivo `test_config.php` presente en `frontend/server/api/tests`. Puedes copiar el `config.php` de la sección anterior. 
-Es altamente recomendado apuntar los logs `OMEGAUP_LOG_ACCESS_FILE` y `OMEGAUP_LOG_ERROR_FILE` en `test_config.php` a otro archivo dentro de `frontend/server/api/tests`. Si algún test falla, puedes iniciar la investigación en el log.
+Al igual que omegaup, los tests requieren el archivo `test_config.php` presente en `frontend/tests`. Puedes copiar el `config.php` de la sección anterior. 
+Es altamente recomendado apuntar los logs `OMEGAUP_LOG_ACCESS_FILE` y `OMEGAUP_LOG_ERROR_FILE` en `test_config.php` a otro archivo dentro de `frontend/tests`. Si algún test falla, puedes iniciar la investigación en el log.
 
-Los tests de la API se encuentran en `frontend/server/api/tests`. Corren en PHP Unit.
+Los tests de la API se encuentran en `frontend/tests`. Corren en PHP Unit.
 
-Para ejecutar todos los tests hay que ir a la carpeta `frontend/server/api/tests` y ejecutar:
-`phpunit ./`
+Para ejecutar todos los tests hay que ir a la carpeta `frontend/tests` y ejecutar:
+`phpunit ./` (si usas vagrant el comando es: `hhvm /usr/bin/phpunit --bootstrap bootstrap.php --configuration phpunit.xml ./controllers/`)
 
 Para correr un test en particular:
 `phpunit NombreDelTest.php`
