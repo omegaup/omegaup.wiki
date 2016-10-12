@@ -1,5 +1,5 @@
 * Espacios, no tabs.
-* Puedes validar que estás cumpliendo con el estilo llamando `stuff/php-format.py --validate`.
+* Puedes validar que estás cumpliendo con el estilo llamando `stuff/php-format.py validate`.
 * El fin-de-linea debe ser estilo Unix (`\n`), no estilo Windows (`\r\n`).
 * La llave va en la misma línea que el statement anterior.
 
