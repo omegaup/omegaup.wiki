@@ -48,31 +48,41 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 Para validar [sumas](https://omegaup.com/arena/problem/sumas), podrías usar el siguiente código en C++11:
 
-    #include <iostream>
-    #include <fstream>
+```c++
+#include <iostream>
+#include <fstream>
     
-    using namespace std;
+using namespace std;
 
-    int main() {
-      // lee "data.in" para obtener la entrada original.
-      int64_t a, b, suma;
-      ifstream entrada_original("data.in", std::ifstream::in);
-      entrada_original >> a >> b;
-      suma = a + b;
+int main() {
+  // lee "data.in" para obtener la entrada original.
+  int64_t a, b, suma;
+  {
+    ifstream entrada_original("data.in", ifstream::in);
+    entrada_original >> a >> b;
+  }
+  suma = a + b;
 
-      // lee entrada estándar para obtener la salida del concursante.
-      int64_t suma_concursante;
-      cin >> suma_concursante;
-      cerr << "Cualquier cosa que imprimas a cerr se ignora" << endl;
+  // lee entrada estándar para obtener la salida del concursante.
+  int64_t suma_concursante;
+  if (!(cin >> suma_concursante)) {
+    // cualquier cosa que imprimas a cerr se ignora, pero es útil
+    // para depurar con debug-rejudge.
+    cerr << "Error leyendo la salida del concursante" << endl;
+    cout << 0.0 << endl;
+    return 0;
+  }
 
-      // determina si la respuesta es correcta.
-      if (suma == suma_concursante) {
-        cout << 1.0 << endl;
-      } else {
-        cout << 0.0 << endl;
-      }
-      return 0;
-    }
+  // determina si la respuesta es correcta.
+  if (suma == suma_concursante) {
+    cout << 1.0 << endl;
+  } else {
+    cerr << "Salida incorrecta" << endl;
+    cout << 0.0 << endl;
+  }
+  return 0;
+}
+```
 
 ### testplan (opcional)
 
