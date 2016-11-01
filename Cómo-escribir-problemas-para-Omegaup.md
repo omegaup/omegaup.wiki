@@ -38,13 +38,41 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 * Si tu problema necesita un validador personalizado, incluye un archivo llamado `validator.$lang$` en la raíz del zip, donde `$lang$` es uno de `c`, `cpp`, `java`, `p` (Pascal), `py`. Solo necesitas un validador, y es independiente del lenguaje del concursante.
 
-* Dentro del validador, puedes abrir un archivo llamado `data.in`, que contiene el mismo stdin que se le dio al programa del concursante. En el stdin, se encuentra la salida del concursante. Es similar a como si se ejecutara `./concursante < data.in | ./validador` en una consola.
+* Dentro del validador, puedes abrir un archivo llamado `data.in`, que es el mismo archivo de entrada que se le dio al programa del concursante. En la entrada del validador (que puedes leer normal usando `scanf` o `cin`), se encuentra la salida del concursante. Es similar a como si se ejecutara `./concursante < data.in | ./validador` en una consola.
 
 * El código del validador **debe** escribir un número de punto flotante entre 0 y 1 a salida estándar, que indica el porcentaje del caso que el concursante tuvo bien. Si no escribes nada, resultará en un JE.
 
 * Los validadores también corren en el sandbox, igual que los programas de los concursantes. Si llega a haber algún error con el código del validador (WA, RFE, RTE, etc.), el envío se juecea como JE.
 
 * Aunque uses validador, debes proporcionar archivos .out (no se van a utilizar, puedes mandar archivos vacíos).
+
+Para validar [sumas](https://omegaup.com/arena/problem/sumas), podrías usar el siguiente código en C++11:
+
+    #include <iostream>
+    #include <fstream>
+    
+    using namespace std;
+
+    int main() {
+      // lee "data.in" para obtener la entrada original.
+      int64_t a, b, suma;
+      ifstream entrada_original("data.in", std::ifstream::in);
+      entrada_original >> a >> b;
+      suma = a + b;
+
+      // lee entrada estándar para obtener la salida del concursante.
+      int64_t suma_concursante;
+      cin >> suma_concursante;
+      cerr << "Cualquier cosa que imprimas a cerr se ignora" << endl;
+
+      // determina si la respuesta es correcta.
+      if (suma == suma_concursante) {
+        cout << 1.0 << endl;
+      } else {
+        cout << 0.0 << endl;
+      }
+      return 0;
+    }
 
 ### testplan (opcional)
 
