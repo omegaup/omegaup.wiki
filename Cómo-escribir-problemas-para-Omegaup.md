@@ -84,6 +84,39 @@ int main() {
 }
 ```
 
+o Python:
+
+```python
+import logging
+import sys
+
+def main():
+  # lee "data.in" para obtener la entrada original.
+  with open('data.in', 'r') as f:
+    a, b = [int(x) for x in f.read().strip().split()]
+  suma = a + b
+
+  score = 0
+  try:
+    # Lee la salida del concursante
+    suma_concursante = int(raw_input().strip())
+
+    # Determina si la salida es correcta
+    if suma_concursante == suma:
+      suma = 1
+    else:
+      # Cualquier cosa que imprimas a sys.stderr se ignora, pero es útil
+      # para depurar con debug-rejudge.
+      print>>sys.stderr, 'Salida incorrecta'
+  except Exception as e:
+    log.exception('Error leyendo la salida del concursante')
+  finally:
+    print score
+
+if __name__ == '__main__':
+  main()
+```
+
 ### testplan (opcional)
 
 * Por default, cada caso tiene un valor de 1/número-de-casos. Si deseas darle valores distintos a cada caso, crea un archivo llamado `testplan` en la raíz del .zip. En este archivo, escribe una línea por caso, de la forma
