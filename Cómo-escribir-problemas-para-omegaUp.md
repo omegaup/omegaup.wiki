@@ -40,7 +40,7 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 * Dentro del validador, puedes abrir un archivo llamado `data.in`, que es el mismo archivo de entrada que se le dio al programa del concursante. En la entrada del validador (que puedes leer normal usando `scanf` o `cin`), se encuentra la salida del concursante. Es similar a como si se ejecutara `./concursante < data.in | ./validador` en una consola.
 
-* El código del validador **debe** escribir un número de punto flotante entre 0 y 1 a salida estándar, que indica el porcentaje del caso que el concursante tuvo bien. Si no escribes nada, resultará en un JE.
+* El código del validador **debe** escribir un número de punto flotante entre 0 y 1 a salida estándar, que indica el porcentaje del caso que el concursante tuvo bien. Si no escribes nada, resultará en un JE. Si escribes un valor menor que 0, el puntaje será 1, mientras que si escribes un valor mayor a 1, el puntaje será 1.
 
 * Los validadores también corren en el sandbox, igual que los programas de los concursantes. Si llega a haber algún error con el código del validador (WA, RFE, RTE, etc.), el envío se juecea como JE.
 
