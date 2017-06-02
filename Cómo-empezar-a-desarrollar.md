@@ -6,8 +6,10 @@
 
 
 # Sincronizar un folder local con vagrant.
-Muy útil si quieres desarrollar usando un IDE.
-* Ejecuta `vagrant up` normalemente.
+
+Muy útil si quieres desarrollar usando un IDE y estás corriendo Linux o macOS. Estos pasos NO funcionan en Windows.
+
+* Ejecuta `vagrant up` normalmente.
 * Ajusta la sección `config.vm.synced_folder` en tu `Vagrantfile` con el "\<path a tu omegaup local\>" 
 * Cambia la propiedad 'disabled' a false
 * Guarda los cambios a tu `Vagrantfile`
