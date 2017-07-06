@@ -1,6 +1,6 @@
 # Problemas de Lenguaje (C/C++/Java/Pascal)
 
-Para subir un problema a Omegaup hay que guardar los contenidos en un archivo **.ZIP** (no `.rar`, `.tar.bz2`, `.7z`, `.zx`). El nombre del zip no es importante.
+Para subir un problema a omegaup hay que guardar los contenidos en un archivo **.ZIP** (no `.rar`, `.tar.bz2`, `.7z`, `.zx`). El nombre del zip no es importante.
 
 El zip debe contener los siguientes elementos:
 
@@ -10,7 +10,7 @@ El zip debe contener los siguientes elementos:
 
 * **El uso del `.` (punto) para un nombre de caso está prohibido, a menos que desees usar casos agrupados:** 
 
-* Omegaup soporta casos agrupados. Es decir, para obtener puntos hay que resolver todos los casos de un sólo grupo. Este tipo de evaluación es útil cuando el conjunto de respuestas posibles para un problema es muy pequeño. Para agrupar, simplemente hay que separar el nombre del grupo con un `.` del nombre del caso. No hay límite en el número de grupos. 
+* omegaUp soporta casos agrupados. Es decir, para obtener puntos hay que resolver todos los casos de un sólo grupo. Este tipo de evaluación es útil cuando el conjunto de respuestas posibles para un problema es muy pequeño. Para agrupar, simplemente hay que separar el nombre del grupo con un `.` del nombre del caso. No hay límite en el número de grupos. 
 Por ejemplo `grupo1.caso1.in grupo1.caso1.out grupo1.caso2.in grupo1.caso2.out` es un sólo grupo con 2 casos.
 Los grupos pueden tener diferentes números de casos.
 
@@ -127,7 +127,7 @@ Asegúrate que ningún archivo tenga espacios en el nombre.
 
 ## Imágenes
 
-Omegaup ya tiene soporte nativo para imágenes :). Para insertar una imagen en tu redacción,  agrega el archivo de la imagen a tu zip dentro de la carpeta `statements/` y escribe en tu `es.markdown`:
+omegaUp ya tiene soporte nativo para imágenes :). Para insertar una imagen en tu redacción,  agrega el archivo de la imagen a tu zip dentro de la carpeta `statements/` y escribe en tu `es.markdown`:
 
 `![Texto alternativo](imagen.jpg)`
 
@@ -135,11 +135,11 @@ Los formatos soportados son: jpg, gif, png. Cuida el tamaño de tu imagen, no se
 
 ## Zips de ejemplo
 
-Aquí hay algunos zips de ejemplo que usamos en los tests de omegaup:
+Aquí hay algunos zips de ejemplo que usamos en los tests de omegaUp:
 
 [https://github.com/omegaup/omegaup/tree/master/frontend/tests/resources] (https://github.com/omegaup/omegaup/tree/master/frontend/tests/resources)
 
-## Errores y bugs conocidos de Omegaup
+## Errores y bugs conocidos de omegaUp
 
 * Es de suprema importancia que las carpetas `/cases` y `/statements` estén directamente en la raíz del .zip, sin carpetas intermedias. [Bug link] (https://github.com/omegaup/omegaup/issues/310)  Una forma de hacerlo en la consola de Linux/Mac es con el comando `zip -r miproblema.zip *` desde el directorio del problema.
 * **Asegúrate 2 veces de que los nombres de los casos .in y .out están correctamente pareados**. Un síntoma de este error es que el evaluador calificará como `JE` todos los envíos para ese problema por que no encuentra una entrada o una salida. [Bug link] (https://github.com/omegaup/omegaup/issues/311)
