@@ -1,5 +1,5 @@
 Una vez que instalaste la maquina virtual e hiciste los cambios que quieres proponer en ella. Haz los siguientes pasos:
-* Clona el repositorio de `https://github.com/omegaup/omegaup` a `https://github.com/tu-usuario/omegaup`.
+* Clona el repositorio de `https://github.com/omegaup/omegaup` a `https://github.com/tu-usuario/omegaup`
 * Después añade tu remote a la lista de remotes: `git remote add pr https://github.com/tu-usuario/omegaup.git`
 * Verifica que fue añadido tu remote: `git remote -v`
 * Añade tus cambios a un commit: `git add -f`
