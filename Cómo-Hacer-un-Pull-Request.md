@@ -8,7 +8,7 @@ Una vez que [instalaste la máquina virtual](https://github.com/omegaup/omegaup/
 * Añade tus cambios a un commit: 
 `git add .`
 * Añade tu commit: 
-`git commmit -m "Aquí pon una descripción de los cambios."`
+`git commit -m "Aquí pon una descripción de los cambios."`
 * Configura tus datos de usuario:
     * `git config --global user.email "tu-email@gmail.com"`
     * `git config --global user.name "tu-usuario"`
