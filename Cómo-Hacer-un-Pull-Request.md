@@ -1,5 +1,5 @@
 Una vez que instalaste la maquina virtual e hiciste los cambios que quieres proponer en ella. Haz los siguientes pasos:
-* Clona el repositorio de `https://github.com/omegaup/omegaup` a `https://github.com/tu-usuario/omegaup` dando clic en el botón "Fork":![](https://image.ibb.co/eQiFUv/Screenshot_from_2017_08_06_22_10_12.png)
+* Clona el repositorio de `https://github.com/omegaup/omegaup` a `https://github.com/tu-usuario/omegaup` dando clic en el botón "Fork":![](https://image.ibb.co/k3Oh9v/Screenshot_from_2017_08_06_22_10_12.png)
 
 * Después añade tu remote a la lista de remotes: `git remote add pr https://github.com/tu-usuario/omegaup.git`
 * Verifica que fue añadido tu remote: `git remote -v`
