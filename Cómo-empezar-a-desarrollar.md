@@ -16,6 +16,9 @@ Muy útil si quieres desarrollar usando un IDE y estás corriendo Linux o macOS.
 * Ejecuta `vagrant reload`
 * Ejecuta `vagrant rsync` cada que hagas un cambio localmente para que se refleje en vagrant o `vagrant rsync-auto` para que se actualice automáticamente. 
 
+# Cómo proponer cambios al código
+Cuando hayas hecho tus cambios al código, para que sean incorporados al repositorio de omegaup, sigue [estos pasos](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
+
 # Instalación manual
 
 Si te gusta el peligro, puedes seguir la instalación manual [aquí] (https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar---entorno-manual)
