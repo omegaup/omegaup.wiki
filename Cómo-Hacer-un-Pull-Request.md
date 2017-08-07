@@ -1,4 +1,4 @@
-Una vez que instalaste la maquina virtual e hiciste los cambios que quieres proponer en ella. Haz los siguientes pasos:
+Una vez que [instalaste la máquina virtual](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar) e hiciste los cambios que quieres proponer en ella. Haz los siguientes pasos:
 * Clona el repositorio de `https://github.com/omegaup/omegaup` a `https://github.com/tu-usuario/omegaup` dando clic en el botón "Fork":![](https://image.ibb.co/k3Oh9v/Screenshot_from_2017_08_06_22_10_12.png)
 
 * Después añade tu remote a la lista de remotes: 
