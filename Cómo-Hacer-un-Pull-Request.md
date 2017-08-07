@@ -9,4 +9,5 @@ Una vez que instalaste la maquina virtual e hiciste los cambios que quieres prop
     * `git config --global user.email "tu-email@gmail.com"`
     * `git config --global user.name "tu-usuario"`
 * Haz push de tu commit a tu fork del repositorio: `git push pr master`
-* En la pagina web, en tu fork del repositorio, haz clic en "Pull request".
+* En la pagina web, en tu fork del repositorio, haz clic en "Pull request":
+![](https://image.ibb.co/gM0ZNF/Screenshot_from_2017_08_06_22_16_08.png)
