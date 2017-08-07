@@ -6,7 +6,7 @@ Una vez que instalaste la maquina virtual e hiciste los cambios que quieres prop
 * Verifica que fue añadido tu remote: 
 `git remote -v`
 * Añade tus cambios a un commit: 
-`git add -f`
+`git add .`
 * Añade tu commit: 
 `git commmit -m "Aquí pon una descripción de los cambios."`
 * Configura tus datos de usuario:
