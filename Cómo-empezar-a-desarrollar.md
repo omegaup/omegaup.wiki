@@ -19,6 +19,10 @@ Muy útil si quieres desarrollar usando un IDE y estás corriendo Linux o macOS.
 # Cómo proponer cambios al código
 Cuando hayas hecho tus cambios al código, para que sean incorporados al repositorio de omegaup, sigue [estos pasos](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
 
+# Mis cambios no se ven reflejados!
+
+Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`. Si cambias alguno de los archivos de `frontend/templates/*.lang`, también necesitas correr `./stuff/i18n.py`.
+
 # Instalación manual
 
 Si te gusta el peligro, puedes seguir la instalación manual [aquí] (https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar---entorno-manual)
