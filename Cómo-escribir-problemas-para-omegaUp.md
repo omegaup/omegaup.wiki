@@ -87,10 +87,15 @@ int main() {
 o Python:
 
 ```python
+#!/usr/bin/python
+# -*- coding: utf-8 -*-
+
+from __future__ import print_function
+
 import logging
 import sys
 
-def main():
+def _main():
   # lee "data.in" para obtener la entrada original.
   with open('data.in', 'r') as f:
     a, b = [int(x) for x in f.read().strip().split()]
@@ -103,18 +108,18 @@ def main():
 
     # Determina si la salida es correcta
     if suma_concursante == suma:
-      suma = 1
+      score = 1
     else:
       # Cualquier cosa que imprimas a sys.stderr se ignora, pero es útil
       # para depurar con debug-rejudge.
-      print>>sys.stderr, 'Salida incorrecta'
+      print('Salida incorrecta', file=sys.stderr)
   except Exception as e:
     log.exception('Error leyendo la salida del concursante')
   finally:
-    print score
+    print(score)
 
 if __name__ == '__main__':
-  main()
+  _main()
 ```
 
 ### testplan (opcional)
