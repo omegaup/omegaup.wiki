@@ -13,10 +13,11 @@ Users participating in contests should be asked for feedback about the contest a
   * SQL
   * Python
 
-**Skill level**:
-
 **Possible mentor**:
+
 [heduenas](https://github.com/heduenas)
+
+**Skill level**:
 
 Medium
 
@@ -36,6 +37,7 @@ Users browsing the [problem list](https://omegaup.com/problem/?query=&language=a
   * Python
 
 **Possible mentor**:
+
 [heduenas](https://github.com/heduenas)
 
 **Skill level**:
