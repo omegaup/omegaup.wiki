@@ -42,4 +42,4 @@ Users browsing the [problem list](https://omegaup.com/problem/?query=&language=a
 
 **Skill level**:
 
-Medium
+Easy
