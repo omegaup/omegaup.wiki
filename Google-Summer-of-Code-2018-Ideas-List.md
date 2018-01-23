@@ -72,7 +72,7 @@ Medium
 
 **Brief description**:
 
-Whenever there is an online contest / programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest / course.
+Whenever there is an online contest / programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest / course. This can be achieved by calling a service such as [MOSS](https://theory.stanford.edu/~aiken/moss/).
 
 **Expected results**:
 
@@ -82,7 +82,6 @@ Build a service that given a set of code submissions generates a report of pairs
   * PHP
   * SQL
   * Python
-  * Machine Learning
 
 **Possible mentor**:
 
@@ -90,7 +89,7 @@ Build a service that given a set of code submissions generates a report of pairs
 
 **Skill level**:
 
-Medium / high
+Easy / medium
 
 ## Ghost mode for contests
 
