@@ -43,3 +43,51 @@ Users browsing the [problem list](https://omegaup.com/problem/?query=&language=a
 **Skill level**:
 
 Easy
+
+## Problem suggestions
+
+**Brief description**:
+
+It is difficult for any person to wade through the thousands of problems available to solve in the platform. It would be very helpful to have a way to suggest what problems to solve next. Two potential use cases would be to suggest problems appropriate for a persons's skill level for students that are trying to learn new skills by themselves, and for teachers to be able to request problems that are similar in nature to another in order to refresh their courses after each school term.
+
+**Expected results**:
+
+Build a service that given a set of problems (either the problems that a particular user has solved, or a set of problems that a teacher wants to be similar), and a corpus of available problems, and data about what users have solved what problems, can return a small set of next problems to try.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+  * Python
+  * Machine Learning
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium
+
+## Plagiarism detector
+
+**Brief description**:
+
+Whenever there is an online contest / programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest / course.
+
+**Expected results**:
+
+Build a service that given a set of code submissions generates a report of pairs of source code submissions that are structurally similar.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+  * Python
+  * Machine Learning
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium / high
