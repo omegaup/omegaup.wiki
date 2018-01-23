@@ -91,3 +91,25 @@ Build a service that given a set of code submissions generates a report of pairs
 **Skill level**:
 
 Medium / high
+
+## Ghost mode for contests
+
+**Brief description**:
+
+Students seeking to participate in competitions (such as state or national informatics olympiads) oftentimes replay the previous versions of the that same competition at omegaUp.com as part of their training (that is, they solve exactly the same problems and under the same time contraints, etc). We want to offer a more realistic to contest replay by also showing a replay of the scoreboard exactly as recorded during the original competition.
+
+**Expected results**:
+
+Students replaying any past competition will be able to see a replay of the scoreboard exactly as recorded during the original competition.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Easy
