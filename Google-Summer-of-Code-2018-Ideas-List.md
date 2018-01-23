@@ -76,7 +76,7 @@ Whenever there is an online contest / programming course, there is the risk of p
 
 **Expected results**:
 
-Build a service that given a set of code submissions generates a report of pairs of source code submissions that are structurally similar.
+Build a service that manages a queue of plagiarism analysis requests. Each request is a set of code submissions that will be uploaded to the plagiarism analysis service. Once the analysis is finished, it should be transformed in a way that can be presented to the user.
 
 **Preferred skills**:
   * PHP
