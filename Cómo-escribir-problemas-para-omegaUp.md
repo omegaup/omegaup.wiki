@@ -38,7 +38,7 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 * Si tu problema necesita un validador personalizado, incluye un archivo llamado `validator.$lang$` en la raíz del zip, donde `$lang$` es uno de `c`, `cpp`, `java`, `p` (Pascal), `py`. Solo necesitas un validador, y es independiente del lenguaje del concursante.
 
-* Dentro del validador, puedes abrir un archivo llamado `data.in`, que es el mismo archivo de entrada que se le dio al programa del concursante. En la entrada del validador (que puedes leer normal usando `scanf` o `cin`), se encuentra la salida del concursante. Es similar a como si se ejecutara `./concursante < data.in | ./validador nombredelcaso` en una consola.
+* Dentro del validador, puedes abrir un archivo llamado `data.in`, que es el mismo archivo de entrada que se le dio al programa del concursante. En la entrada del validador (que puedes leer normal usando `scanf` o `cin`), se encuentra la salida del concursante. Es similar a como si se ejecutara `./concursante < data.in | ./validador nombredelcaso` en una consola, donde `nombredelcaso` es el nombre del `.in` del caso actual, pero sin la extensión.
 
 * Adicionalmente puedes abrir un archivo llamado `data.out`, que contiene el `.out` asociado al `.in` actual.
 
