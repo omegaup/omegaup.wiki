@@ -8,7 +8,7 @@
 
 omegaUp can be found at `/opt/omegaup`. The dev installation has two user accounts preconfigured by default: `omegaup` (admin) y `user` (normal user). Their passwords `omegaup` and `user`, respectively.
 
-When you have made the changes you wish to propose to omegaUp on your dev environment, follow [these steps](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
+When you have made the changes you wish to propose to omegaUp on your dev environment, follow [these steps](https://github.com/omegaup/omegaup/wiki/How-to-Make-a-Pull-Request-(English)).
 
 # The Web App Is Showing My Changes!
 
