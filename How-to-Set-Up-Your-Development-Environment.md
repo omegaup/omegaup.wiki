@@ -1,0 +1,15 @@
+# Installing Development Environment VM:
+
+* Install [Vagrant](http://www.vagrantup.com/downloads.html) and VirtualBox in your computer.
+* Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
+* Run `vagrant up` and wait about 30 minutes while the VM is set up. Once that's finished, you can access omegaUp via [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (you can change that in Vagrantfile if you want to) and via ssh running `vagrant ssh`.
+
+# How To Make Changes To The Code
+
+omegaUp can be found at `/opt/omegaup`. The dev installation has two user accounts preconfigured by default: `omegaup` (admin) y `user` (normal user). Their passwords `omegaup` and `user`, respectively.
+
+When you have made the changes you wish to propose to omegaUp on your dev environment, follow [these steps](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
+
+# The Web App Is Showing Up My Changes!
+
+You need to run `cd /opt/omegaup && yarn run dev`. If you change any of the files in `frontend/templates/*.lang`, you also need to run `./stuff/i18n.py`.
