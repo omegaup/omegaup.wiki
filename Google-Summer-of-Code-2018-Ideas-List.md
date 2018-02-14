@@ -1,4 +1,4 @@
-#### Ideas List ####
+# Ideas List #
 
 ## Quality Contents: Add quality and difficulty measurement for contests
 
