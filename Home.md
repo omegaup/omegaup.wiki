@@ -7,8 +7,8 @@
 
 ## Quieres ayudar a desarrollar?
 
-* [[Cómo empezar a desarrollar]]
-* [[Coding guidelines]]
+* [[Cómo empezar a desarrollar]] ([Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)))
+* [[Coding guidelines]] ([Also available in English](https://github.com/omegaup/omegaup/wiki/Coding-Guidelines-(English)))
 
 ## Decisiones de diseño
 
