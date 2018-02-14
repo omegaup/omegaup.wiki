@@ -10,6 +10,6 @@ omegaUp can be found at `/opt/omegaup`. The dev installation has two user accoun
 
 When you have made the changes you wish to propose to omegaUp on your dev environment, follow [these steps](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
 
-# The Web App Is Showing Up My Changes!
+# The Web App Is Showing My Changes!
 
 You need to run `cd /opt/omegaup && yarn run dev`. If you change any of the files in `frontend/templates/*.lang`, you also need to run `./stuff/i18n.py`.
