@@ -1,6 +1,6 @@
 These changes will be merged with the [official page](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List).
 
-# How To Ramp Up#
+# How To Ramp Up #
 If you you are interested spending this summer collaborating with us, first of all we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase plase follow these steps:
 * Send us email at `googlesummerofcode@omegaup.com` introducing your self and expressing your interest, we would like to meet you.
 * Visit [omegaup.org](https://omegaup.org/) to learn more about our work, our vision, and the people who are being benefited by our work.
