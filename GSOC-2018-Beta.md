@@ -1,0 +1,131 @@
+These changes will be merged with the [official page](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List).
+
+# How To Ramp Up#
+If you you are interested spending this summer collaborating with us, first of all we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase plase follow these steps:
+* Send us email at `googlesummerofcode@omegaup.com` introducing your self and expressing your interest, we would like to meet you.
+* Visit [omegaup.org](https://omegaup.org/) to learn more about our organization, our vision, and the people who are being benefited by our work.
+* Visit [omegaup.com](https://omegaup.com/), create an account and read a couple of our [problems English.](https://omegaup.com/problem/?query=&language=en&order_by=quality&mode=desc)
+* Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and design of our platform.
+* Read our [instructions to set up your development environment.](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
+* Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to `googlesummerofcode@omegaup.com` asking for one and we will be happy to find a good fit for you.
+* Coming soon: Ramp up information for specific project ideas.
+
+# How to Write Your Application #
+Once you feel like you are ready to start writing your proposal, craft a design document for your project using [this template](https://docs.google.com/document/d/13lCU-FJJs0WNvsSfOPddQLcrERAEdW99iZhSXKSFP08/edit). Coming soon: design document examples.
+
+# Ideas List #
+
+## Quality Contents: Add quality and difficulty measurement for contests
+
+**Brief description**:
+
+Recently we introduced the capability of gathering feedback from users about a problem right after they solve it. Explicitly, we ask for quality, difficulty and topics related to the task. We aggregate that feedback every night and show a measurement of quality and difficulty as well as a list of tags for each problem to users looking at the [problem list](https://omegaup.com/problem/?query=&language=all&order_by=difficulty&mode=desc). In this project we want to the same kind of feedback about contests and show aggregations of that data to users looking for [contests](https://omegaup.com/arena/) to participate in.
+
+**Expected results**:
+
+Users participating in contests should be asked for feedback about the contest and users looking for a contest to participate in should see quality, difficulty and topic tags attached to each contest.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+  * Python
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium
+
+## Quality Contents: Show quality and difficulty histograms
+
+**Brief description**:
+
+Recently we introduced the capability of gathering feedback from users about a problem right after they solve it. Explicitly, we ask for quality (a number between 1 and 5), difficulty (another number between 1 and 5) and topics related to the task. We aggregate that feedback every night and show a measurement of quality and difficulty as well as a list of tags for each problem to users looking at the [problem list](https://omegaup.com/problem/?query=&language=all&order_by=difficulty&mode=desc). The measurements of quality and difficulty are computed by taking a bayesian average of the data gathered from the users, we need to also compute and show the % of people who voted for each of the 5 possible values.
+
+**Expected results**:
+
+Users browsing the [problem list](https://omegaup.com/problem/?query=&language=all&order_by=difficulty&mode=desc) will see a histogram of the votes that the problem received for quality and for difficulty.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+  * Python
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Easy
+
+## Problem suggestions
+
+**Brief description**:
+
+It is difficult for any person to wade through the thousands of problems available to solve in the platform. It would be very helpful to have a way to suggest what problems to solve next. Two potential use cases would be to suggest problems appropriate for a persons's skill level for students that are trying to learn new skills by themselves, and for teachers to be able to request problems that are similar in nature to another in order to refresh their courses after each school term.
+
+**Expected results**:
+
+Build a service that given a set of problems (either the problems that a particular user has solved, or a set of problems that a teacher wants to be similar), and a corpus of available problems, and data about what users have solved what problems, can return a small set of next problems to try.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+  * Python
+  * Machine Learning
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium
+
+## Plagiarism detector
+
+**Brief description**:
+
+Whenever there is an online contest / programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest / course. This can be achieved by calling a service such as [MOSS](https://theory.stanford.edu/~aiken/moss/).
+
+**Expected results**:
+
+Build a service that manages a queue of plagiarism analysis requests. Each request is a set of code submissions that will be uploaded to the plagiarism analysis service. Once the analysis is finished, it should be transformed in a way that can be presented to the user.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+  * Python
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Easy / medium
+
+## Ghost mode for contests
+
+**Brief description**:
+
+Students seeking to participate in competitions (such as state or national informatics olympiads) oftentimes replay the previous versions of the that same competition at omegaUp.com as part of their training (that is, they solve exactly the same problems and under the same time contraints, etc). We want to offer a more realistic to contest replay by also showing a replay of the scoreboard exactly as recorded during the original competition.
+
+**Expected results**:
+
+Students replaying any past competition will be able to see a replay of the scoreboard exactly as recorded during the original competition.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Easy
