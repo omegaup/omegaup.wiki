@@ -6,7 +6,7 @@ If you you are interested spending this summer collaborating with us, first of a
 * Visit [omegaup.org](https://omegaup.org/) to learn more about our work, our vision, and the people who are being benefited by our work.
 * Visit [omegaup.com](https://omegaup.com/), create an account and read a couple of our [problems in English](https://omegaup.com/problem/?query=&language=en&order_by=quality&mode=desc) to get a feel of our main product.
 * Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and design of our platform.
-* Read our [instructions to set up your development environment.](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
+* Follow these [instructions](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)) to set up your development environment.
 * Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to `googlesummerofcode@omegaup.com` asking for one and we will be happy to find a good fit for you.
 * Coming soon: Ramp up information for specific project ideas.
 
