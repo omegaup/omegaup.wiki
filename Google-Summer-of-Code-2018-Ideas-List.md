@@ -4,8 +4,8 @@
 * [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
 
 # How To Ramp Up #
-If you you are interested spending this summer collaborating with us, first of all we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase plase follow these steps:
-* Send us email at `googlesummerofcode@omegaup.com` introducing yourself and expressing your interest, we would like to meet you.
+If you are interested spending this summer collaborating with us, first of all, we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase please follow these steps:
+* Send us an email at `googlesummerofcode@omegaup.com` introducing yourself and expressing your interest, we would like to meet you.
 * Visit [omegaup.org](https://omegaup.org/) to learn more about our work, our vision, and the people who are being benefited by our work.
 * Visit [omegaup.com](https://omegaup.com/), create an account and read a couple of our [problems in English](https://omegaup.com/problem/?query=&language=en&order_by=quality&mode=desc) to get a feel of our main product.
 * Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and design of our platform.
@@ -68,7 +68,7 @@ Easy
 
 **Brief description**:
 
-It is difficult for any person to wade through the thousands of problems available to solve in the platform. It would be very helpful to have a way to suggest what problems to solve next. Two potential use cases would be to suggest problems appropriate for a persons's skill level for students that are trying to learn new skills by themselves, and for teachers to be able to request problems that are similar in nature to another in order to refresh their courses after each school term.
+It is difficult for any person to wade through the thousands of problems available to solve in the platform. It would be very helpful to have a way to suggest what problems to solve next. Two potential use cases would be to suggest problems appropriate for a persons' skill level for students that are trying to learn new skills by themselves, and for teachers to be able to request problems that are similar in nature to another in order to refresh their courses after each school term.
 
 **Expected results**:
 
@@ -92,7 +92,7 @@ Medium
 
 **Brief description**:
 
-Whenever there is an online contest / programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest / course. This can be achieved by calling a service such as [MOSS](https://theory.stanford.edu/~aiken/moss/).
+Whenever there is an online contest/programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest/course. This can be achieved by calling a service such as [MOSS](https://theory.stanford.edu/~aiken/moss/).
 
 **Expected results**:
 
@@ -115,7 +115,7 @@ Easy / medium
 
 **Brief description**:
 
-Students seeking to participate in competitions (such as state or national informatics olympiads) oftentimes replay the previous versions of the that same competition at omegaUp.com as part of their training (that is, they solve exactly the same problems and under the same time contraints, etc). We want to offer a more realistic to contest replay by also showing a replay of the scoreboard exactly as recorded during the original competition.
+Students seeking to participate in competitions (such as state or national informatics olympiads) oftentimes replay the previous versions of that same competition at omegaUp.com as part of their training (that is, they solve exactly the same problems and under the same time constraints, etc). We want to offer a more realistic to contest replay by also showing a replay of the scoreboard exactly as recorded during the original competition.
 
 **Expected results**:
 
