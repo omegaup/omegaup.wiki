@@ -1,4 +1,4 @@
-# Instalación automática: Vagrant (recomendado)
+# Instalación con Vagrant
 
 * Instala [Vagrant](http://www.vagrantup.com/downloads.html) y VirtualBox en tu máquina local.
 * Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
@@ -24,3 +24,7 @@ Cuando hayas hecho tus cambios al código, para que sean incorporados al reposit
 # Mis cambios no se ven reflejados!
 
 Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`. Si cambias alguno de los archivos de `frontend/templates/*.lang`, también necesitas correr `./stuff/i18n.py`.
+
+# Vagrant no funciona :(
+
+Abre un issue en https://github.com/omegaup/deploy/issues/new
