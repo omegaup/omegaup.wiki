@@ -6,7 +6,7 @@
 # How To Ramp Up #
 If you are interested spending this summer collaborating with us, first of all, we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase please follow these steps:
 * Send us an email at `googlesummerofcode@omegaup.com` introducing yourself and expressing your interest, we would like to meet you.
-* Sign up for our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte).
+* Subscribe to our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte).
 * Visit [omegaup.org](https://omegaup.org/) to learn more about our work, our vision, and the people who are being benefited by our work.
 * Visit [omegaup.com](https://omegaup.com/), create an account and read a couple of our [problems in English](https://omegaup.com/problem/?query=&language=en&order_by=quality&mode=desc) to get a feel of our main product.
 * Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and design of our platform.
