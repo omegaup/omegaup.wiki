@@ -1,4 +1,4 @@
-# Instalación manual del ambiente de desarrollo -- DEPRECADO
+# DEPRECADO -- Instalación manual del ambiente de desarrollo
 
 Estas instrucciones ya no están soportadas porque se desactualizan muy rápido y es muy fácil terminar con un entorno mal configurado :(
 
