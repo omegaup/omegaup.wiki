@@ -5,6 +5,8 @@ These instructions work well on linux, but not on Windows.
 * Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
 * Run `vagrant up` and wait about 30 minutes while the VM is set up. Once that's finished, you can access omegaUp via [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (you can change that in Vagrantfile if you want to) and via ssh running `vagrant ssh`.
 
+If you encounter any problems while running these steps, please file an issue at https://github.com/omegaup/deploy/issues with your reproduction steps and the error message you are getting.
+
 # How To Make Changes To The Code
 
 omegaUp can be found at `/opt/omegaup`. The dev installation has two user accounts preconfigured by default: `omegaup` (admin) y `user` (normal user). Their passwords `omegaup` and `user`, respectively.
