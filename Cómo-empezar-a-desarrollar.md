@@ -6,16 +6,11 @@
 * Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
 * Corre `vagrant up` y espera media hora en lo que instala todo. Puedes acceder a omegaUp a través de [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (puedes cambiar eso si editas el Vagrantfile) y al ssh de la máquina virtual usando `vagrant ssh`.
 
-# Sincronizar un folder local con vagrant.
+# Sincronizar `/opt/omegaup` con tu máquina local
 
-Muy útil si quieres desarrollar usando un IDE y estás corriendo Linux o macOS. Estos pasos NO funcionan en Windows.
+Si quieres desarrollar usando un IDE y estás corriendo Linux o macOS, después de haber ejecutado `vagrant up` se debió haber creado un directorio `omegaup/` junto al `Vagrantfile`. Este directorio está sincronizado con `/opt/omegaup` dentro de la máquina virtual.
 
-* Ejecuta `vagrant up` normalmente.
-* Ajusta la sección `config.vm.synced_folder` en tu `Vagrantfile` con el "\<path a tu omegaup local\>" 
-* Cambia la propiedad 'disabled' a false
-* Guarda los cambios a tu `Vagrantfile`
-* Ejecuta `vagrant reload`
-* Ejecuta `vagrant rsync` cada que hagas un cambio localmente para que se refleje en vagrant o `vagrant rsync-auto` para que se actualice automáticamente. 
+Si estás corriendo Windows, intenta usar una herramienta como https://github.com/Foreveryone-cz/win-sshfs y dinos si funciona para tí! 
 
 # Cómo proponer cambios al código
 
