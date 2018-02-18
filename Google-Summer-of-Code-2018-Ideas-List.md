@@ -133,3 +133,7 @@ Students replaying any past competition will be able to see a replay of the scor
 **Skill level**:
 
 Easy
+
+# How To Ramp Up #
+* **The development environment installation script is throwing me an error.** Please file a bug to the [deploy repository](https://github.com/omegaup/deploy/issues) and make sure to include your reproduction steps and the error you are getting.
+* **Am I expected to speak Spanish?** Not at all, we try our best to be as inclusive to non-Spanish volunteers. Please feel free to use English everywhere in our communication channels and in your code. We have also found Google Translate to be very useful in assisting with translations of the things we write.
