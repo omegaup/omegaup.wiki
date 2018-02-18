@@ -1,5 +1,6 @@
 ## Table of Contents ##
 * [How to Ramp Up](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
+* [Our mailing list](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#our-mailing-list)
 * [How to Write Your Application](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-write-your-application)
 * [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
 * [FAQs](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#frequently-asked-questions)
@@ -15,6 +16,10 @@ If you are interested spending this summer collaborating with us, first of all, 
 * Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the mailing list asking for one and we will be happy to find a good fit for you. We look forward to your pull request. Most of the conversations in the issue tracker are in Spanish, but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on [omegaup.com](https://omegaup.com) yourself, then report them in our [issue tracker](https://github.com/omegaup/omegaup/issues), and then fix them.
 * Coming soon: Ramp up information for specific project ideas.
 
+# Our mailing list #
+## We ask you to read this entire document carefully. If you still have any question, first make sure it has not been answered in FAQs or in our mailing list.
+
+The [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte) is designed to answer any type of question related to omegaUp and participating in Google Summer of Code. For now, this is the only space where your questions will be answered.
 # How to Write Your Application #
 Once you feel like you are ready to start writing your proposal, craft a design document for your project using [this template](https://docs.google.com/document/d/13lCU-FJJs0WNvsSfOPddQLcrERAEdW99iZhSXKSFP08/edit). Coming soon: design document examples.
 
