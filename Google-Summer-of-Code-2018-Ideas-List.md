@@ -137,5 +137,5 @@ Easy
 
 # Frequently Asked Questions #
 * **The development environment installation script is throwing me an error.** Please file a bug to the [deploy repository](https://github.com/omegaup/deploy/issues) and make sure to include your reproduction steps and the error you are getting.
-* **Am I expected to speak Spanish?** Not at all, we try our best to be as inclusive to non-Spanish volunteers. Please feel free to use English everywhere in our communication channels and in your code. We have also found Google Translate to be very useful in assisting with translations of the things we write.
+* **Am I expected to speak Spanish?** Not at all. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English everywhere in our communication channels and in your code. We have also found Google Translate to be very useful in assisting with translations of the things we write.
 * **Do you have a mailing list where I can ask more questions?** Yes! Please join our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte).
