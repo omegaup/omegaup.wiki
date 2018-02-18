@@ -2,6 +2,7 @@
 * [How to Ramp Up](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
 * [How to Write Your Application](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-write-your-application)
 * [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
+* [FAQs](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#frequently-asked-questions)
 
 # How To Ramp Up #
 If you are interested spending this summer collaborating with us, first of all, we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase please follow these steps:
@@ -134,6 +135,7 @@ Students replaying any past competition will be able to see a replay of the scor
 
 Easy
 
-# How To Ramp Up #
+# Frequently Asked Questions #
 * **The development environment installation script is throwing me an error.** Please file a bug to the [deploy repository](https://github.com/omegaup/deploy/issues) and make sure to include your reproduction steps and the error you are getting.
 * **Am I expected to speak Spanish?** Not at all, we try our best to be as inclusive to non-Spanish volunteers. Please feel free to use English everywhere in our communication channels and in your code. We have also found Google Translate to be very useful in assisting with translations of the things we write.
+* **Do you have a mailing list where I can ask more questions?** Yes! Please join our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte).
