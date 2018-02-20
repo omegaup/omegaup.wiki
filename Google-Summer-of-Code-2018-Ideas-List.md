@@ -124,11 +124,16 @@ Easy / medium
 
 Students seeking to participate in competitions (such as state or national informatics olympiads) oftentimes replay the previous versions of that same competition at omegaUp.com as part of their training (that is, they solve exactly the same problems and under the same time constraints, etc). We want to offer a more realistic to contest replay by also showing a replay of the scoreboard exactly as recorded during the original competition.
 
+Given a contest that has already finished, you should be able to select it and create a new contest based on it. Once the contest starts, a virtual timer will start running. The scoreboard of this new contest will merge the current standings with the standings of the original contest that corresponds with the virtual timer.
+
+The name "Ghost mode" was chosen due to its similarity with the feature found in [Mario Kart](https://www.mariowiki.com/Ghost_(Mario_Kart)).
+
 **Expected results**:
 
-Students replaying any past competition will be able to see a replay of the scoreboard exactly as recorded during the original competition.
+Students replaying any past competition will be able to see a replay of the scoreboard exactly as recorded during the original competition. This can be done mostly on the client-side to avoid having to update the database and/or invalidate caches.
 
 **Preferred skills**:
+  * JavaScript
   * PHP
   * SQL
 
