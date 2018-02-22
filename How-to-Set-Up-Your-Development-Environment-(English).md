@@ -9,9 +9,9 @@ These instructions usually work well on linux, but are sometimes problematic on 
 
 Alternatively, you can watch these instructions being done in our videos:
 * Windows
-  [![omegaUp dev environment installation on Windows](https://img.youtube.com/vi/-8OO_y5MaJE/1.jpg)](https://www.youtube.com/watch?v=-8OO_y5MaJE)
+    * [![omegaUp dev environment installation on Windows](https://img.youtube.com/vi/-8OO_y5MaJE/1.jpg)](https://www.youtube.com/watch?v=-8OO_y5MaJE)
 * Linux
-  [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
+    * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
 
 If you encounter any problems while running these steps, please file an issue at https://github.com/omegaup/deploy/issues with your reproduction steps and the error message you are getting.
 
