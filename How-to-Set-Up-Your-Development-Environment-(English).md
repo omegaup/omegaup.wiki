@@ -1,5 +1,5 @@
 # Installing Development Environment VM:
-These instructions work well on linux, but not on Windows.
+These instructions usually work well on linux, but are sometimes problematic on Windows. So, if you have the choice we recommend using linux.
 
 * Install [Vagrant](http://www.vagrantup.com/downloads.html) and VirtualBox in your computer.
 * Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
