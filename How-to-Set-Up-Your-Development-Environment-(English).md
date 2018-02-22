@@ -1,3 +1,5 @@
+[También disponible en Español](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
+
 # Installing Development Environment VM:
 These instructions usually work well on linux, but are sometimes problematic on Windows. So, if you have the choice we recommend using linux.
 
