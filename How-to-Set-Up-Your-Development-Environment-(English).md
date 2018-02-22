@@ -5,7 +5,7 @@ These instructions usually work well on linux, but are sometimes problematic on 
 * Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
 * Run `vagrant up` and wait about 30 minutes while the VM is set up. Once that's finished, you can access omegaUp via [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (you can change that in Vagrantfile if you want to) and via ssh running `vagrant ssh`.
 
-Alternatively, you can watch these instructions being done in our videos for for [Windows](https://www.youtube.com/watch?v=-8OO_y5MaJE) and for [Linux](https://youtu.be/-Tn-BMMYUIg).
+Alternatively, you can watch these instructions being done in our videos for [Windows](https://www.youtube.com/watch?v=-8OO_y5MaJE) and for [Linux](https://youtu.be/-Tn-BMMYUIg).
 
 If you encounter any problems while running these steps, please file an issue at https://github.com/omegaup/deploy/issues with your reproduction steps and the error message you are getting.
 
