@@ -6,7 +6,11 @@
 * Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
 * Corre `vagrant up` y espera media hora en lo que instala todo. Puedes acceder a omegaUp a través de [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (puedes cambiar eso si editas el Vagrantfile) y al ssh de la máquina virtual usando `vagrant ssh`.
 
-Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros videos para [Windows](https://www.youtube.com/watch?v=-8OO_y5MaJE) y para [Linux](https://youtu.be/-Tn-BMMYUIg).
+Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros videos:
+* Windows:
+    * [![omegaUp dev environment installation on Windows](https://img.youtube.com/vi/-8OO_y5MaJE/1.jpg)](https://www.youtube.com/watch?v=-8OO_y5MaJE)
+* Linux:
+    * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
 
 # Sincronizar `/opt/omegaup` con tu máquina local
 
