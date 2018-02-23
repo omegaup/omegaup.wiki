@@ -1,6 +1,6 @@
 ## Table of Contents ##
 * [How to Ramp Up](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
-* [Our Mailing List and Slack Channel](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#our-mailing-list)
+* [Our Mailing List and Slack Channel](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#our-mailing-list-and-slack-channel)
 * [How to Write Your Application](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-write-your-application)
 * [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
 * [FAQs](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#frequently-asked-questions)
