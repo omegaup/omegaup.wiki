@@ -15,7 +15,7 @@ Alternatively, you can watch these instructions being done in our videos:
 
 # Troubleshooting
 Here we list some common problems that people encounter while installing the dev environment:
-* **"The box failed to unpackage properly"** The ".box" file probably didn't download correctly. In order to verify that's the case, run `md5sum <the .box file>` and verify that it matches the value listed in [MD5SUMS](https://cloud-images.ubuntu.com/xenial/current/MD5SUMS).
+* **"The box failed to unpackage properly"** The ".box" file probably didn't download correctly. In order to verify that's the case, run `md5sum <the .box file>` and verify that it matches the value listed in [MD5SUMS](https://cloud-images.ubuntu.com/xenial/current/MD5SUMS). Try downloading the .box file again under a more stable connection.
 
 If you encounter any problems not covered in this section, please file an issue at https://github.com/omegaup/deploy/issues with your reproduction steps and the error message you are getting.
 
