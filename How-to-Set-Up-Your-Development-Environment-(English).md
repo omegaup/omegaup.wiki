@@ -13,7 +13,11 @@ Alternatively, you can watch these instructions being done in our videos:
 * Linux:
     * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
 
-If you encounter any problems while running these steps, please file an issue at https://github.com/omegaup/deploy/issues with your reproduction steps and the error message you are getting.
+# Troubleshooting
+Here we list some common problems that people encounter while installing the dev environment:
+* **The box failed to "**
+
+If you encounter any problems not covered in this section, please file an issue at https://github.com/omegaup/deploy/issues with your reproduction steps and the error message you are getting.
 
 # How To Make Changes To The Code
 
