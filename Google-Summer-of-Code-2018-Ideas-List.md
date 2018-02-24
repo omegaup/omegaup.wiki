@@ -20,7 +20,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 # Our Mailing List and Slack Channel #
 ## We ask you to read this entire document carefully. If you still have any question, first make sure it has not been answered in FAQs, in our mailing list or slack channel.
 
-The [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte) and [slack channel](https://omegaup-slack.herokuapp.com/) is designed to answer any type of question related to omegaUp and participating in Google Summer of Code. For now, these are the only spaces where your questions will be answered. The token for our slack channel is "GSOC2018".
+The [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte) and [slack channel](https://omegaup-slack.herokuapp.com/) is designed to answer any type of question related to omegaUp and participating in Google Summer of Code. For now, these are the only spaces where your questions will be answered. Join us! The token for our slack channel is "GSOC2018".
 
 # How to Write Your Application #
 Once you feel like you are ready to start writing your proposal, craft a design document for your project using [this template](https://docs.google.com/document/d/13lCU-FJJs0WNvsSfOPddQLcrERAEdW99iZhSXKSFP08/edit). Coming soon: design document examples.
