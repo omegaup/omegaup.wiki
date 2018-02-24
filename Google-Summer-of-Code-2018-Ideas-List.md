@@ -25,7 +25,7 @@ The [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte) and 
 When you subscribe to our mailing list make sure to subscribe for notifications. [Here](http://www.youtube.com/watch?v=CnyO5XoTD4A&t=2m2s) is how to do that.
 
 # How to Write Your Application #
-Once you feel like you are ready to start writing your proposal, craft a design document for your project using [this template](https://docs.google.com/document/d/13lCU-FJJs0WNvsSfOPddQLcrERAEdW99iZhSXKSFP08/edit). Coming soon: design document examples.
+Once you feel like you are ready to start writing your proposal, craft a design document for your project using [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit).
 
 # Ideas List #
 
