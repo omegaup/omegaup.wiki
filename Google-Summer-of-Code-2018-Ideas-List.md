@@ -1,31 +1,9 @@
 ## Table of Contents ##
+* [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
 * [How to Ramp Up](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
 * [Our Mailing List and Slack Channel](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#our-mailing-list-and-slack-channel)
 * [How to Write Your Application](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-write-your-application)
-* [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
 * [FAQs](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#frequently-asked-questions)
-
-# How To Ramp Up #
-If you are interested spending this summer collaborating with us, first of all, we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase please follow these steps:
-* Send us an email at `googlesummerofcode@omegaup.com` introducing yourself, expressing your interest and your prior experience in computer programming, we would like to meet you.
-* Subscribe to our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte).
-* Join our [slack channel](https://omegaup-slack.herokuapp.com/) (token is "GSOC2018")
-* Visit [omegaup.org](https://omegaup.org/) to learn more about our work, our vision, and the people who are being benefited by our work.
-* Visit [omegaup.com](https://omegaup.com/), create an account and read a couple of our [problems in English](https://omegaup.com/problem/?query=&language=en&order_by=quality&mode=desc) to get a feel of our main product.
-* Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and design of our platform.
-* Follow these [instructions](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)) to set up your development environment.
-* Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the mailing list asking for one and we will be happy to find a good fit for you. We look forward to your pull request. Most of the conversations in the issue tracker are in Spanish, but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on [omegaup.com](https://omegaup.com) yourself, then report them in our [issue tracker](https://github.com/omegaup/omegaup/issues), and then fix them.
-* Coming soon: Ramp up information for specific project ideas.
-
-# Our Mailing List and Slack Channel #
-## We ask you to read this entire document carefully. If you still have any question, first make sure it has not been answered in FAQs, in our mailing list or slack channel.
-
-The [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte) and [slack channel](https://omegaup-slack.herokuapp.com/) is designed to answer any type of question related to omegaUp and participating in Google Summer of Code. For now, these are the only spaces where your questions will be answered. Join us! The token for our slack channel is "GSOC2018".
-
-When you subscribe to our mailing list make sure to subscribe for notifications. [Here](http://www.youtube.com/watch?v=CnyO5XoTD4A&t=2m2s) is how to do that.
-
-# How to Write Your Application #
-Once you feel like you are ready to start writing your proposal, craft a design document for your project using [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). Coming soon: Proposal samples.
 
 # Ideas List #
 
@@ -148,6 +126,28 @@ Students replaying any past competition will be able to see a replay of the scor
 **Skill level**:
 
 Easy
+
+# How To Ramp Up #
+If you are interested spending this summer collaborating with us, first of all, we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with omegaUp.com and start working with our codebase please follow these steps:
+* Send us an email at `googlesummerofcode@omegaup.com` introducing yourself, expressing your interest and your prior experience in computer programming, we would like to meet you.
+* Subscribe to our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte).
+* Join our [slack channel](https://omegaup-slack.herokuapp.com/) (token is "GSOC2018")
+* Visit [omegaup.org](https://omegaup.org/) to learn more about our work, our vision, and the people who are being benefited by our work.
+* Visit [omegaup.com](https://omegaup.com/), create an account and read a couple of our [problems in English](https://omegaup.com/problem/?query=&language=en&order_by=quality&mode=desc) to get a feel of our main product.
+* Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and design of our platform.
+* Follow these [instructions](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)) to set up your development environment.
+* Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the mailing list asking for one and we will be happy to find a good fit for you. We look forward to your pull request. Most of the conversations in the issue tracker are in Spanish, but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on [omegaup.com](https://omegaup.com) yourself, then report them in our [issue tracker](https://github.com/omegaup/omegaup/issues), and then fix them.
+* Coming soon: Ramp up information for specific project ideas.
+
+# Our Mailing List and Slack Channel #
+## We ask you to read this entire document carefully. If you still have any question, first make sure it has not been answered in FAQs, in our mailing list or slack channel.
+
+The [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte) and [slack channel](https://omegaup-slack.herokuapp.com/) is designed to answer any type of question related to omegaUp and participating in Google Summer of Code. For now, these are the only spaces where your questions will be answered. Join us! The token for our slack channel is "GSOC2018".
+
+When you subscribe to our mailing list make sure to subscribe for notifications. [Here](http://www.youtube.com/watch?v=CnyO5XoTD4A&t=2m2s) is how to do that.
+
+# How to Write Your Application #
+Once you feel like you are ready to start writing your proposal, craft a design document for your project using [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). Coming soon: Proposal samples.
 
 # Frequently Asked Questions #
 * **The development environment installation script is throwing me an error.** Please file a bug to the [deploy repository](https://github.com/omegaup/deploy/issues) and make sure to include your reproduction steps and the error you are getting.
