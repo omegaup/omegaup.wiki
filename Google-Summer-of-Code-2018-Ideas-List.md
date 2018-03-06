@@ -152,4 +152,7 @@ Once you feel like you are ready to start writing your proposal, craft a design 
 # Frequently Asked Questions #
 * **The development environment installation script is throwing me an error.** Please file a bug to the [deploy repository](https://github.com/omegaup/deploy/issues) and make sure to include your reproduction steps and the error you are getting.
 * **Am I expected to speak Spanish?** Not at all. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English everywhere in our communication channels and in your code. We have also found Google Translate to do a decent job in assisting with translations of the things we have written in the past.
-* **Do you have a mailing list where I can ask more questions?** Yes! Please join our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte).
+* **Do you have a mailing list where I can ask more questions?** Yes! Please join our [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte). You can also ask questions on our 
+* **How do you choose your students?** We will review each application that we receive and will choose one or two (depending on how many good proposals and mentors we find) based on two things:
+    * Candidate's skill level. There are two good ways to show your skill level in your application: Through impactful pull requests sent to our repositories, or through previous experience. Make sure to include evidence of at least one of those in your application.
+    * Candidate's work plan. We ask you to write a high level design of your project following our [proposal template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit)
