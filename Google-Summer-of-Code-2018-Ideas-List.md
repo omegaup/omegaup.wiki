@@ -147,7 +147,7 @@ The [mailing list](https://groups.google.com/forum/#!forum/omegaup-soporte) and 
 When you subscribe to our mailing list make sure to subscribe for notifications. [Here](http://www.youtube.com/watch?v=CnyO5XoTD4A&t=2m2s) is how to do that.
 
 # How to Write Your Application #
-Before start writing your proposal, we hope you are familiar with our development environment and code since that makes it easier to understand our project ideas. Craft a design document for your project using [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit).
+Before start writing your proposal, we hope you are familiar with our development environment and code since that makes it easier to understand our project ideas. Craft a design document for your project using [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). If you want to work in two projects, write one proposal with one design followed by the other. 
 
 We also encourage you to **send us your draft proposal to review and give feedback**. Send the link of your draft to `googlesummerofcode@omegaup.com`. Make sure that the subject says *Proposal* and that anyone with the link can see and comment. 
 
