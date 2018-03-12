@@ -151,7 +151,7 @@ Before start writing your proposal, we hope you are familiar with our developmen
 
 We also encourage you to **send us your draft proposal to review and give feedback**. Send the link of your draft to `googlesummerofcode@omegaup.com`. Make sure that the subject says *Proposal* and that anyone with the link can see and comment. 
 
-When you consider that your application is ready, don't forget to **send it to [Google](https://summerofcode.withgoogle.com/organizations/6023687027818496/)** because if you don't do it, you will not be able to be considered in GSoC 2018.
+When you consider that your application is ready, don't forget to **send it to [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)** because if you don't do it, you will not be able to be considered in GSoC 2018.
 
 # Frequently Asked Questions #
 * **The development environment installation script is throwing me an error.** Please file a bug to the [deploy repository](https://github.com/omegaup/deploy/issues) and make sure to include your reproduction steps and the error you are getting.
