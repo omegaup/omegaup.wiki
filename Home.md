@@ -32,3 +32,15 @@ Para más detalles, puedes consultar los dos papers que han sido publicados en e
 * Luis Héctor CHÁVEZ, Alan GONZÁLEZ, Joemmanuel PONCE.
 omegaUp: [Cloud-Based Contest Management System and Training Platform in the Mexican Olympiad in Informatics](http://ioinformatics.org/oi/pdf/v8_2014_169_178.pdf)
 * Luis Héctor CHÁVEZ. [libinteractive: A Better Way to Write Interactive Tasks](http://ioinformatics.org/oi/shtm/v9_2015_3_14.shtml)
+
+## Navegadores Soportados
+
+Los navegadores oficialmente soportados son los siguientes:
+
+* [Chrome](https://www.chromium.org/getting-involved/dev-channel): Stable Channel
+
+* [Firefox](https://www.mozilla.org/en-US/firefox/releases/): V.46+
+
+* [Internet Explorer](https://support.microsoft.com/en-us/help/969393/information-about-internet-explorer-versions): 10 Consumer Preview
+
+* [Edge](https://www.microsoft.com/es-mx/windows/microsoft-edge): All versions
