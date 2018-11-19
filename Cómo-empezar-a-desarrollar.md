@@ -12,12 +12,6 @@ Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros video
 * Linux:
     * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
 
-# Sincronizar `/opt/omegaup` con tu máquina local
-
-Si quieres desarrollar usando un IDE y estás corriendo Linux o macOS, después de haber ejecutado `vagrant up` se debió haber creado un directorio `omegaup/` junto al `Vagrantfile`. Este directorio está sincronizado con `/opt/omegaup` dentro de la máquina virtual.
-
-Si estás corriendo Windows, intenta usar una herramienta como https://github.com/Foreveryone-cz/win-sshfs y dinos si funciona para tí! 
-
 # Cómo proponer cambios al código
 
 omegaUp se encuentra en `/opt/omegaup`. La instalación de desarrollo trae dos cuentas preconfiguradas: `omegaup` (administrador) y `user` (usuario normal). Su contraseñas son `omegaup` y `user`, respectivamente.
