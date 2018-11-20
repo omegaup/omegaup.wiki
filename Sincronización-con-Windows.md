@@ -1,5 +1,5 @@
 # Prerrequisitos
-* Instalar la máquina virtual como se describe en "([Como empezar a desarrollar] (https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar))"
+* Instalar la máquina virtual como se describe en ([Como empezar a desarrollar] (https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar))
 * Supongamos que la máquina virtual quedó instalada en `c:\documentos\omegaup\vm`
 
 # Software
