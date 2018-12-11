@@ -1,4 +1,15 @@
-### For those of you who want to contribute on the vuefication read this [link](https://pastebin.com/5psKRQpH). 
+### To those of you who want to contribute on the migration of the `smarty templates` to *Vue*.
+This is the workflow I usually follow (please, if there's something I'm wrong about, let me know):
+ 
+- Look for the php file that renders the template you plan to migrate in https://github.com/omegaup/omegaup/tree/master/frontend/www. Then look in that file if there are some variables being passed to the view through smarty.
+- (Omit this if there are not variables being passed) Create in the view an script tag, with the content similar to: https://github.com/omegaup/omegaup/blob/master/frontend/templates/user.profile.tpl#L4
+- In the `template` file, create a `div` tag with an id to be used for the Vue instance, similar to: https://github.com/omegaup/omegaup/blob/master/frontend/templates/user.profile.tpl#L5
+- Create the Vue component in a `.vue` file, it should contain all similar to the template you are migrating (and don't forget to delete that code on the smarty template file). Make sure that the Vue component is located in its respective folder inside: https://github.com/omegaup/omegaup/tree/master/frontend/www/js/omegaup/components
+- Create the Vue instance that will render the Vue component you created before in a `.js` file in its folder inside: https://github.com/omegaup/omegaup/tree/master/frontend/www/js/omegaup
+- Add the entry to `webpack.config.js` with the `js` file you created before, similar to (or any of the entries there): https://github.com/omegaup/omegaup/blob/master/webpack.config.js#L29
+- Run `yarn install && yarn run dev`, a new file should be created on `./frontend/www/js/dist/your_file_name_in_webpack_entry`
+- Create a script tag inside the template you are migrating that references the file created in the previous step, similar to: https://github.com/omegaup/omegaup/blob/master/frontend/templates/user.profile.tpl#L6
+
 Special thanks to @CarlosCordova18
 
 ***
