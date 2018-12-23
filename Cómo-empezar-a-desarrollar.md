@@ -1,10 +1,16 @@
 [Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
 
-# Instalación con Vagrant
+* [Instalación con Vagrant](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#instalaci%C3%B3n-con-vagrant)
+* [Estructura del código](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
+* [Cómo actualizar el código en la copia local](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#our-mailing-list-and-slack-channel)
+* [Cómo proponer cambios al código](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-write-your-application)
+
+
+# Instalación con Vagrant #
 
 * Instala [Vagrant](http://www.vagrantup.com/downloads.html) y VirtualBox en tu máquina local.
 * Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
-* Corre `vagrant up` y espera media hora en lo que instala todo. Puedes acceder a omegaUp a través de [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (puedes cambiar eso si editas el Vagrantfile) y al ssh de la máquina virtual usando `vagrant ssh`.
+* Corre `vagrant up` y espera media hora en lo que instala todo. Puedes acceder a la interfaz de omegaUp.com a través de [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (puedes cambiar eso si editas el Vagrantfile) y al ssh de la máquina virtual usando `vagrant ssh`.
 
 Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros videos:
 * Windows:
@@ -12,15 +18,31 @@ Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros video
 * Linux:
     * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
 
-# Cómo proponer cambios al código
+# Estructura del código #
 
-omegaUp se encuentra en `/opt/omegaup`. La instalación de desarrollo trae dos cuentas preconfiguradas: `omegaup` (administrador) y `user` (usuario normal). Su contraseñas son `omegaup` y `user`, respectivamente.
+El código se encuentra en `/opt/omegaup`. La instalación de desarrollo trae dos cuentas preconfiguradas: `omegaup` (administrador) y `user` (usuario normal). Su contraseñas son `omegaup` y `user`, respectivamente.
+
+Estos son los directorios que estamos usando activamente en el desarrollo:
+
+* [frontend/server/controllers](https://github.com/omegaup/omegaup/tree/master/frontend/server/controllers): La lógica de negocio que implementa el API de omegaUp.
+* [frontend/server/libs](https://github.com/omegaup/omegaup/tree/master/frontend/server/libs): Bibliotecas y utilerías.
+* [frontend/server/libs/dao](https://github.com/omegaup/omegaup/tree/master/frontend/server/libs/dao): Los Data Access Objects [DAO] y Value Objects [VO]. Clases utilizadas para representar los esquemas de la base de datos y facilitar su consumo por los controladores.
+* [frontend/templates](https://github.com/omegaup/omegaup/tree/master/frontend/templates): plantillas de Smarty utilizadas para generar el HTML que se despliega a los usuarios. También aquí están los archivos de internacionalización para inglés, español y portugués.
+* [frontend/www](https://github.com/omegaup/omegaup/tree/master/frontend/www): Los contenidos completos de la página de Internet.
+
+Para más detalles, ver [aquí](https://github.com/omegaup/omegaup/wiki/Frontend).
+
+# Cómo actualizar el código en la copia local #
+
+Antes de comenzar a hacer cambios en el código, es recomendable actualizar el código a su versión más reciente, eso se puede hacer siguiendo estos pasos: [Actualizar copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-tu-copia-local-de-omegaup-antes-de-hacer-cambios).
+
+# Cómo proponer cambios al código #
 
 Cuando hayas hecho tus cambios al código, para que sean incorporados al repositorio de omegaUp, sigue [estos pasos](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
 
 # Mis cambios no se ven reflejados!
 
-Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`. Si cambias alguno de los archivos de `frontend/templates/*.lang`, también necesitas correr `./stuff/i18n.py`.
+Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`. Si cambias alguno de los archivos de `frontend/templates/*.lang`, estos serán actualizados por un linter al momento de hacer commit.
 
 # Vagrant no funciona :(
 
