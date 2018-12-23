@@ -1,9 +1,9 @@
 [Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
 
 * [Instalación con Vagrant](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#instalaci%C3%B3n-con-vagrant)
-* [Estructura del código](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
-* [Cómo actualizar el código en la copia local](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#our-mailing-list-and-slack-channel)
-* [Cómo proponer cambios al código](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-write-your-application)
+* [Estructura del código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#estructura-del-c%C3%B3digo)
+* [Cómo actualizar el código en la copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
+* [Cómo proponer cambios al código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
 
 
 # Instalación con Vagrant #
