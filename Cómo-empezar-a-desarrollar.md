@@ -42,7 +42,7 @@ Cuando hayas hecho tus cambios al código, para que sean incorporados al reposit
 
 # Mis cambios no se ven reflejados!
 
-Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`. Si cambias alguno de los archivos de `frontend/templates/*.lang`, estos serán actualizados por un linter al momento de hacer commit.
+Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`.
 
 # Vagrant no funciona :(
 
