@@ -1,5 +1,5 @@
 
-## Quality Contents: Capture and aggregate feedback from users who tried but didn’t solve the problem.
+## Quality Contents: Collect feedback from unsuccessful problem solving attempts.
 
 **Brief description**:
 
