@@ -42,8 +42,7 @@ Feature stakeholders will be able to access a dashboard where relevant informati
 
 **Possible mentor**:
 
-[tvanessa](https://github.com/tvanessa)
-[yoniihdc](https://github.com/yoniihdc)
+[tvanessa](https://github.com/tvanessa), [yoniihdc](https://github.com/yoniihdc)
 
 **Skill level**:
 
