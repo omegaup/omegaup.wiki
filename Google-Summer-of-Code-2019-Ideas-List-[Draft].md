@@ -16,8 +16,7 @@ After a user makes a number (TBD) pf unsuccessful attempts to solve a problem, t
 
 **Possible mentors**:
 
-[heduenas](https://github.com/heduenas)
-[tvanessa](https://github.com/tvanessa)
+[heduenas](https://github.com/heduenas), [tvanessa](https://github.com/tvanessa)
 
 **Skill level**:
 
