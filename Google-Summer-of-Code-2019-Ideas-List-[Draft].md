@@ -164,7 +164,7 @@ Returning and new users should find [/arena](https://omegaup.com/arena) and [/pr
 
 **Skill level**:
 
-Medium
+Medium / Hard
 
 ## User Experience: Redesign [redaccion.php](https://omegaup.com/redaccion.php)
 
