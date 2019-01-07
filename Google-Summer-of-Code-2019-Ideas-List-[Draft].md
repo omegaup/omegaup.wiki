@@ -1,12 +1,5 @@
-## Table of Contents ##
-* [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
-* [How to Ramp Up](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
-* [Our Mailing List and Slack Channel](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#our-mailing-list-and-slack-channel)
-* [How to Write Your Application](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-write-your-application)
-* [FAQs](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#frequently-asked-questions)
 
 ## Quality Contents: Capture and aggregate feedback from users who tried but didn’t solve the problem.
-
 
 **Brief description**:
 
@@ -133,11 +126,11 @@ Medium
 
 **Brief description**:
 
-We currently have an online IDE of our own [](https://omegaup.com/grader/ephemeral/). In the near future it will be [https://github.com/omegaup/omegaup/pull/2298](displayed in our problem page for all problems). We would like to integrate a third-party so that we don't have to maintain [](https://omegaup.com/grader/ephemeral/).
+We currently have an online IDE of our own [grader/ephemeral/](https://omegaup.com/grader/ephemeral/). In the near future it will be [displayed in our problem page for all problems](https://github.com/omegaup/omegaup/pull/2298). We would like to integrate a third-party so that we don't have to maintain [grader/ephemeral/](https://omegaup.com/grader/ephemeral/).
 
 **Expected results**:
 
-Users see a functional IDE at [](https://omegaup.com/grader/ephemeral/) and at our problem page just below the problem description. omegaUp engineers maintain the integration of that IDE but not the IDE itself.
+Users see a functional IDE at [grader/ephemeral/](https://omegaup.com/grader/ephemeral/) and at our problem page just below the problem description. omegaUp engineers maintain the integration of that IDE but not the IDE itself.
 
 **Preferred skills**:
   * PHP
@@ -151,15 +144,15 @@ Users see a functional IDE at [](https://omegaup.com/grader/ephemeral/) and at o
 
 Easy / Medium
 
-## User Experience: Redesign [](https://omegaup.com/arena) and [](https://omegaup.com/problem)
+## User Experience: Redesign [/arena](https://omegaup.com/arena) and [/problem](https://omegaup.com/problem)
 
 **Brief description**:
 
-Improving the UX of omegaUp is one of our biggest challenges right now. There are currently undergoing efforts to redesign our homepage, which is our most visited page. `/arena` and `/problem` are our second and third most visited pages. Both existing and potential omegaUp users would greatly benefit from having the user experience of these two pages improved.
+Improving the UX of omegaUp is one of our biggest challenges right now. There are currently undergoing efforts to redesign our homepage, which is our most visited page. [/arena](https://omegaup.com/arena) and [/problem](https://omegaup.com/problem) are our second and third most visited pages. Both existing and potential omegaUp users would greatly benefit from having the user experience of these two pages improved.
 
 **Expected results**:
 
-Returning and new users should find [https://omegaup.com/arena] and [https://omegaup.com/problem] engaging, functional and easy to use.
+Returning and new users should find [/arena](https://omegaup.com/arena) and [/problem](https://omegaup.com/problem) engaging, functional and easy to use.
 
 **Preferred skills**:
   * UX Design.
@@ -175,15 +168,15 @@ Returning and new users should find [https://omegaup.com/arena] and [https://ome
 
 Medium
 
-## User Experience: Redesign [https://omegaup.com/redaccion.php]
+## User Experience: Redesign [redaccion.php](https://omegaup.com/redaccion.php)
 
 **Brief description**:
 
-When a user wants to craft a new problem and add it to the omegaUp problem base, they use [https://omegaup.com/redaccion.php] to write the description. Right now it is a very basic tool that let's the user write the task description in markdown and shows them a preview of the text. Problem authors would greatly benefit from having a more complete tool to create/edit problem descriptions. Features that the tool should include: multi-language task description writing, upload/download zip file with markdown files, update images,  etc.
+When a user wants to craft a new problem and add it to the omegaUp problem base, they use [redaccion.php](https://omegaup.com/redaccion.php) to write the description. Right now it is a very basic tool that let's the user write the task description in markdown and shows them a preview of the text. Problem authors would greatly benefit from having a more complete tool to create/edit problem descriptions. Features that the tool should include: multi-language task description writing, upload/download zip file with markdown files, update images,  etc.
 
 **Expected results**:
 
-[https://omegaup.com/redaccion.php] will be a one-stop shop for problem authors.
+[redaccion.php](https://omegaup.com/redaccion.php) will be a one-stop shop for problem authors.
 
 **Preferred skills**:
   * UX Design.
