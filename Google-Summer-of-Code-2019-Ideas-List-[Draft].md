@@ -166,7 +166,7 @@ Returning and new users should find [/arena](https://omegaup.com/arena) and [/pr
 
 Medium / Hard
 
-## User Experience: Redesign [redaccion.php](https://omegaup.com/redaccion.php)
+## User Experience: Expand Problem Authoring Tool
 
 **Brief description**:
 
@@ -174,7 +174,7 @@ When a user wants to craft a new problem and add it to the omegaUp problem base,
 
 **Expected results**:
 
-[redaccion.php](https://omegaup.com/redaccion.php) will be a one-stop shop for problem authors.
+[redaccion.php](https://omegaup.com/redaccion.php) will redirect users to [/preview](https://omegaup.com/previw), and it will be a one-stop shop for problem authors. As a stretch goal, it will algo be integrated to the [problem create](https://omegaup.com/problem/new/) and edit views.
 
 **Preferred skills**:
   * UX Design.
