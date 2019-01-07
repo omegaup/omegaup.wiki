@@ -133,11 +133,11 @@ Medium
 
 **Brief description**:
 
-We currently have an online IDE of our own [https://omegaup.com/grader/ephemeral/]. In the near future it will be [https://github.com/omegaup/omegaup/pull/2298](displayed in our problem page for all problems). We would like to integrate a third-party so that we don't have to maintain [https://omegaup.com/grader/ephemeral/].
+We currently have an online IDE of our own [](https://omegaup.com/grader/ephemeral/). In the near future it will be [https://github.com/omegaup/omegaup/pull/2298](displayed in our problem page for all problems). We would like to integrate a third-party so that we don't have to maintain [](https://omegaup.com/grader/ephemeral/).
 
 **Expected results**:
 
-Users see a functional IDE at [https://omegaup.com/grader/ephemeral/] and at our problem page just below the problem description. omegaUp engineers maintain the integration of that IDE but not the IDE itself.
+Users see a functional IDE at [](https://omegaup.com/grader/ephemeral/) and at our problem page just below the problem description. omegaUp engineers maintain the integration of that IDE but not the IDE itself.
 
 **Preferred skills**:
   * PHP
@@ -151,7 +151,7 @@ Users see a functional IDE at [https://omegaup.com/grader/ephemeral/] and at our
 
 Easy / Medium
 
-## User Experience: Redesign [https://omegaup.com/arena] and [https://omegaup.com/problem]
+## User Experience: Redesign [](https://omegaup.com/arena) and [](https://omegaup.com/problem)
 
 **Brief description**:
 
