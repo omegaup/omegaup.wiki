@@ -156,7 +156,7 @@ Returning and new users should find [/arena](https://omegaup.com/arena) and [/pr
 
 **Preferred skills**:
   * UX Design.
-  * Vue
+  * Vue.js
   * PHP
   * SQL
 
@@ -180,7 +180,7 @@ When a user wants to craft a new problem and add it to the omegaUp problem base,
 
 **Preferred skills**:
   * UX Design.
-  * Vue
+  * Vue.js
   * PHP
 
 **Possible mentor**:
