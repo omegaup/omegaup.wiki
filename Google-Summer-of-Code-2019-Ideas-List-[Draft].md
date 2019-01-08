@@ -88,6 +88,7 @@ Anyone interested in introducing a new badge to omegaUp will be directed to the 
   * PHP
   * SQL
   * Python
+  * Vue.js
 
 **Possible mentor**:
 
@@ -111,6 +112,7 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
   * PHP
   * SQL
   * Python
+  * Vue.js
 
 **Possible mentor**:
 
