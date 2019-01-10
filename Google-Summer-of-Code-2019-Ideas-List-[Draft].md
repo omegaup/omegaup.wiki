@@ -190,3 +190,17 @@ When a user wants to craft a new problem and add it to the omegaUp problem base,
 **Skill level**:
 
 Easy
+
+# Frequently Asked Questions #
+* **The development environment installation script is throwing me an error.** Please post an screenshot of the error to the slack channel and make sure to include your reproduction steps.
+* **Am I expected to speak Spanish?** Of course not. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English throughout our communication channels and in your code. We have also found Google Translate to do a decent job in translating the Spanish contents of our github page, we advise you to use it to navigate our issue tracker, wiki, etc.
+* **How many spots will your organization have for GSoC 2019?** We will ask for 3 students this year, but there is no guarantee yet, we will know for sure until around mid April 2019.
+* **How do you choose your students?** We will review each application that we receive and will choose our candidates based on two things:
+    * Candidate's skill level. There are two good ways to show your skill level in your application: Through impactful pull requests sent to our repositories (this is the recommended way), or through previous experience. Make sure to include evidence of at least one of those in your application.
+    * Candidate's work plan. We ask you to write a high level design of your project following our [proposal template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit)
+* **Are there any sample applications for I can look at?** Two good samples are:
+    * Vincent Fango's [proposal from last year](https://docs.google.com/document/d/1ei3AV1ByLpONbTgO3Grnl8aVOIL2hwz48IxLmDyuOWA/edit#heading=h.gjdgxs).
+    * Carlos Cordoba's [proposal from last year](https://docs.google.com/document/d/1ZEnC33hW4WjZ1WcsDjEtuIeNPuvW62q_hBFjhFosLOI/edit#heading=h.30j0zll)
+* **Can I propose solution to multiple problems from the ideas list?** This year we ask that you include the design for only one project in your application. When you are in the coding phase and if you finish that project early, you are more than welcome to work on an additional project.
+* **Are there more opportunities at omegaUp for me if I don't get selected for GSoC?** Of course there are. We always welcome new volunteers who are interested in supporting our efforts. Around the time when results are released we will announce a plan to onboard those of you how are interested in becoming volunteers.
+
