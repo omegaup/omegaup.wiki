@@ -7,7 +7,7 @@ Recently we introduced the capability of gathering feedback from users about a p
 
 **Expected results**:
 
-After a user makes a number (TBD) pf unsuccessful attempts to solve a problem, they are asked for feedback about the problem. That feedback will directly influence the quality/difficulty/topics tags assigned to the problem.
+After a user makes a number (TBD) of unsuccessful attempts to solve a problem, they are asked for feedback about the problem. That feedback will directly influence the quality/difficulty/topics tags assigned to the problem.
 
 **Preferred skills**:
   * PHP
@@ -111,7 +111,7 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
 **Preferred skills**:
   * PHP
   * SQL
-  * Python
+  * Golang
   * Vue.js
 
 **Possible mentor**:
@@ -166,7 +166,7 @@ Returning and new users should find [/arena](https://omegaup.com/arena) and [/pr
 
 **Skill level**:
 
-Medium / Hard
+Hard
 
 ## User Experience: Expand Problem Authoring Tool
 
