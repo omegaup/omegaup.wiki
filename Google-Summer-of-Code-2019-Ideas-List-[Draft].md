@@ -1,11 +1,11 @@
 # Table of Contents
 - [Ideas List](#ideas-list)
-  * [Quality Contents: Collect feedback from unsuccessful problem solving attempts.](#quality-contents--collect-feedback-from-unsuccessful-problem-solving-attempts)
   * [Usage Growth and Quality Assurance Dashboards](#usage-growth-and-quality-assurance-dashboards)
   * [Website Security and Penetration Testing](#website-security-and-penetration-testing)
   * [User Badges](#user-badges)
   * [omegaUp for Schools: Plagiarism Detector](#omegaup-for-schools--plagiarism-detector)
   * [omegaUp for Schools: Integrate an Online IDE](#omegaup-for-schools--integrate-an-online-ide)
+  * [Quality Contents: Collect feedback from unsuccessful problem solving attempts.](#quality-contents--collect-feedback-from-unsuccessful-problem-solving-attempts)
   * [User Experience: Redesign `/arena` and `/problem`](#user-experience--redesign---arena--https---omegaupcom-arena--and---problem--https---omegaupcom-problem-)
   * [User Experience: Expand Problem Authoring Tool](#user-experience--expand-problem-authoring-tool)
 - [How to Ramp Up](#how-to-ramp-up)
@@ -15,28 +15,6 @@
 - [Frequently Asked Questions](#frequently-asked-questions)
 
 # Ideas List
-## Quality Contents: Collect feedback from unsuccessful problem solving attempts.
-
-**Brief description**:
-
-Recently we introduced the capability of gathering feedback from users about a problem right after they solve it. Explicitly, we ask for quality, difficulty and topics related to the task. We aggregate that feedback every night and show a measurement of quality and difficulty as well as a list of tags for each problem to users looking at the [problem list](https://omegaup.com/problem/?query=&language=all&order_by=difficulty&mode=desc). In this project we want to also collect feedback from users that attempted the problem but could not solve it and aggregate that data together with the feedback from users who did solve the problem.
-
-**Expected results**:
-
-After a user makes a number (TBD) of unsuccessful attempts to solve a problem, they are asked for feedback about the problem. That feedback will directly influence the quality/difficulty/topics tags assigned to the problem.
-
-**Preferred skills**:
-  * PHP
-  * SQL
-  * Python
-
-**Possible mentors**:
-
-[heduenas](https://github.com/heduenas), [tvanessa](https://github.com/tvanessa)
-
-**Skill level**:
-
-Medium
 
 ## Usage Growth and Quality Assurance Dashboards
 
@@ -133,6 +111,28 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
 **Possible mentor**:
 
 [heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium
+## Quality Contents: Collect feedback from unsuccessful problem solving attempts.
+
+**Brief description**:
+
+Recently we introduced the capability of gathering feedback from users about a problem right after they solve it. Explicitly, we ask for quality, difficulty and topics related to the task. We aggregate that feedback every night and show a measurement of quality and difficulty as well as a list of tags for each problem to users looking at the [problem list](https://omegaup.com/problem/?query=&language=all&order_by=difficulty&mode=desc). In this project we want to also collect feedback from users that attempted the problem but could not solve it and aggregate that data together with the feedback from users who did solve the problem.
+
+**Expected results**:
+
+After a user makes a number (TBD) of unsuccessful attempts to solve a problem, they are asked for feedback about the problem. That feedback will directly influence the quality/difficulty/topics tags assigned to the problem.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+  * Python
+
+**Possible mentors**:
+
+[heduenas](https://github.com/heduenas), [tvanessa](https://github.com/tvanessa)
 
 **Skill level**:
 
