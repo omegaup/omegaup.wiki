@@ -191,6 +191,40 @@ When a user wants to craft a new problem and add it to the omegaUp problem base,
 
 Easy
 
+# How to Ramp Up
+
+If you are interested spending this summer collaborating with us, first of all, we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with [omegaUp.com](omegaup.com) and start working with us please follow these steps:
+
+ - Visit [omegaup.org](omegaup.org) to learn more about our work, our vision, and the people who are being benefited by our work.
+ - Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and overall design of our platform.
+ - Join our [slack channel](https://)
+
+#### This year our application process consists of three phases. If you want to participate with us this year, you must complete each of them in order.
+
+### Phase One: Complete our test 
+
+ - First create an account at [omegaUp.com](omegaUp.com).
+ - Join to our contest [GSoC 2019 Test](https://omegaup.com/arena/gsoc2019/). The test consists of three problems, you have to solve any two of them in order to pass. In case of plagiarism we will disqualify those applicants involved.
+
+### Phase Two: Familiarize yourself with our codebase
+
+We ask that you complete phase one before you start working with our codebase.
+
+ - Follow these [instructions](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-%28English%29) to set up your development environment.
+ - Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the slack channel asking for one and we will be happy to find a good fit for you. Most of the conversations in the issue tracker are in Spanish, but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on omegaup.com    yourself, then report them in our issue tracker, and then fix them.
+
+### Phase three: Writing your proposal
+
+At this step we hope you are familiar with our development environment and code since that makes it easier to understand our project ideas. We ask that you get at least one PR merged into one of the omegaUp repositories before working on a design for a specific project.
+
+ - Craft a design document for your project using  [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). If you want to work in more than one project, we ask that you mention that but include only one design in your application.
+ - We also encourage you to **send us your draft proposal to review and give feedback**. Send the link of your draft to `googlesummerofcode@omegaup.com`. Make sure that the subject says _Proposal_ and that anyone with the 
+ link can see and comment.
+ - We will try to provide you with as much feedback as we can. However, we will not provide feedback to candidates who have not successfully completed phases 1 or 2.
+ - When you consider that your application is ready, don't forget to **send it to [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)** because if you don't do it, you will not be able to be considered in GSoC 2019.
+
+We will only consider candidates that finished all 3 phases of the application.
+
 # Frequently Asked Questions #
 * **The development environment installation script is throwing me an error.** Please post an screenshot of the error to the slack channel and make sure to include your reproduction steps.
 * **Am I expected to speak Spanish?** Of course not. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English throughout our communication channels and in your code. We have also found Google Translate to do a decent job in translating the Spanish contents of our github page, we advise you to use it to navigate our issue tracker, wiki, etc.
