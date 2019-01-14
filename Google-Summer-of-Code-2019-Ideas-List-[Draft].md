@@ -6,7 +6,7 @@
   * [User Badges](#user-badges)
   * [omegaUp for Schools: Plagiarism Detector](#omegaup-for-schools--plagiarism-detector)
   * [omegaUp for Schools: Integrate an Online IDE](#omegaup-for-schools--integrate-an-online-ide)
-  * [User Experience: Redesign `/arena` and `/problem`(#user-experience--redesign---arena--https---omegaupcom-arena--and---problem--https---omegaupcom-problem-)
+  * [User Experience: Redesign `/arena` and `/problem`](#user-experience--redesign---arena--https---omegaupcom-arena--and---problem--https---omegaupcom-problem-)
   * [User Experience: Expand Problem Authoring Tool](#user-experience--expand-problem-authoring-tool)
 - [How to Ramp Up](#how-to-ramp-up)
     + [Phase One: Complete our test](#phase-one--complete-our-test)
