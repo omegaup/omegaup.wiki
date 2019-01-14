@@ -13,6 +13,14 @@ Alternatively, you can watch these instructions being done in our videos:
 * Linux:
     * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
 
+# Installing Development Environment on a Cloud VM
+You can also install the dev environment on a VM running on the cloud and connect to it through SSH.
+* Sign up for a free trial account on any cloud computing service:
+  * [Google Cloud Platform](https://cloud.google.com/free/).
+  * [Amazon Web Services](https://aws.amazon.com/free/start-your-free-trial/).
+  * [Microsoft Azure](https://azure.microsoft.com/en-us/free/).
+  * [Alibaba Cloud](https://www.alibabacloud.com/campaign/free-trial).
+
 # Troubleshooting
 Here we list some common problems that people encounter while installing the dev environment:
 * **"The box failed to unpackage properly"** The ".box" file probably didn't download correctly. In order to verify that's the case, run `md5sum <the .box file>` and verify that it matches the value listed in [MD5SUMS](https://cloud-images.ubuntu.com/xenial/current/MD5SUMS). Try downloading the .box file again on a more stable connection.
