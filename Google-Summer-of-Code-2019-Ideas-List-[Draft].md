@@ -9,7 +9,6 @@
   * [User Experience: Redesign [/arena](https://omegaup.com/arena) and [/problem](https://omegaup.com/problem)](#user-experience--redesign---arena--https---omegaupcom-arena--and---problem--https---omegaupcom-problem-)
   * [User Experience: Expand Problem Authoring Tool](#user-experience--expand-problem-authoring-tool)
 - [How to Ramp Up](#how-to-ramp-up)
-      - [This year our application process consists of three phases. If you want to participate with us this year, you must complete each of them in order.](#this-year-our-application-process-consists-of-three-phases-if-you-want-to-participate-with-us-this-year--you-must-complete-each-of-them-in-order)
     + [Phase One: Complete our test](#phase-one--complete-our-test)
     + [Phase Two: Familiarize yourself with our codebase](#phase-two--familiarize-yourself-with-our-codebase)
     + [Phase Three: Writing your proposal](#phase-three--writing-your-proposal)
