@@ -252,7 +252,7 @@ We will only consider candidates that finished all 3 phases of the application.
     * Candidate's work plan. We ask you to write a high level design of your project following our [proposal template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit)
 * **Are there any sample applications for I can look at?** Two good samples are:
     * Vincent Fango's [proposal from last year](https://docs.google.com/document/d/1ei3AV1ByLpONbTgO3Grnl8aVOIL2hwz48IxLmDyuOWA/edit#heading=h.gjdgxs). You can also watch Vincent's final project presentation: <br>
-[![omegaUp dev environment installation on Windows](https://img.youtube.com/vi/cOnJ_5M1DFs/3.jpg)](https://www.youtube.com/watch?v=cOnJ_5M1DFs)
+[![omegaUp dev environment installation on Windows](https://img.youtube.com/vi/cOnJ_5M1DFs/4.jpg)](https://www.youtube.com/watch?v=cOnJ_5M1DFs)
     * Carlos Cordoba's [proposal from last year](https://docs.google.com/document/d/1ZEnC33hW4WjZ1WcsDjEtuIeNPuvW62q_hBFjhFosLOI/edit#heading=h.30j0zll)
 * **Can I propose solution to multiple problems from the ideas list?** This year we ask that you include the design for only one project in your application. When you are in the coding phase and if you finish that project early, you are more than welcome to work on an additional project.
 * **Are there more opportunities at omegaUp for me if I don't get selected for GSoC?** Of course there are. We always welcome new volunteers who are interested in supporting our efforts. Around the time when results are released we will announce a plan to onboard those of you how are interested in becoming volunteers.
