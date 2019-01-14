@@ -1,6 +1,6 @@
 [También disponible en Español](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar)
 
-# Installing Development Environment VM:
+# Installing Development Environment on a Vagrant VM:
 These instructions usually work well on linux, but are sometimes problematic on Windows. So, if you have the choice we recommend using linux.
 
 * Install [Vagrant](http://www.vagrantup.com/downloads.html) and VirtualBox in your computer.
