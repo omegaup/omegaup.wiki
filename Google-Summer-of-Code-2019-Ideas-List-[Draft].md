@@ -197,7 +197,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 
  - Visit [omegaup.org](omegaup.org) to learn more about our work, our vision, and the people who are being benefited by our work.
  - Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and overall design of our platform.
- - Join our [slack channel](https://) and fellow candidates and omegaUp volunteers.
+ - Join our [slack channel](https://) and greet fellow candidates and omegaUp volunteers.
 
 #### This year our application process consists of three phases. If you want to participate with us this year, you must complete each of them in order.
 
