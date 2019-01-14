@@ -203,7 +203,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 
 ### Phase One: Complete our test 
 
- - First create an account at [omegaUp.com](omegaUp.com).
+ - First create an account at [omegaUp.com](https://omegaUp.com).
  - Join to our contest [GSoC 2019 Test](https://omegaup.com/arena/gsoc2019/). The test consists of three problems, you have to solve any two of them in order to pass. In case of plagiarism we will disqualify those applicants involved.
 
 ### Phase Two: Familiarize yourself with our codebase
