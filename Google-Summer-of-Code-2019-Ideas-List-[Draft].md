@@ -212,10 +212,11 @@ We ask that you complete phase one before you start working with our codebase.
 
  - Follow these [instructions](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-%28English%29) to set up your development environment.
  - Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the slack channel asking for one and we will be happy to find a good fit for you. Most of the conversations in the issue tracker are in Spanish, but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on omegaup.com    yourself, then report them in our issue tracker, and then fix them.
+ - Implement your fix and submit is for review. Once it's merged you can move onto the third phase.
 
 ### Phase Three: Writing your proposal
 
-At this step we hope you are familiar with our development environment and code since that makes it easier to understand our project ideas. We ask that you get at least one PR merged into one of the omegaUp repositories before working on a design for a specific project.
+At this step we hope you are familiar with our development environment and code since that makes it easier to understand our project ideas. **We ask that you get at least one PR merged into one of the omegaUp repositories before working on a design for a specific project.**
 
  - Craft a design document for your project using  [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). If you want to work in more than one project, we ask that you mention that in your application but include only one design. This is to reduce the workload for reviewers.
  - We also encourage you to **send us your draft proposal to review and give feedback**. Send the link of your draft to `googlesummerofcode@omegaup.com`. Make sure that the subject says _Proposal_ and that anyone with the 
