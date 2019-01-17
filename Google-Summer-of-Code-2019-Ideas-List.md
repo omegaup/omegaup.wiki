@@ -228,7 +228,7 @@ Communication with our organization and fellow candidates is carried through our
 ### Phase One: Complete our test 
 
  - First create an account at [omegaUp.com](https://omegaUp.com).
- - Join to our contest [GSoC 2019 Test](https://omegaup.com/arena/gsoc2019/). The test consists of three problems, you have to solve any two of them in order to pass. In case of plagiarism we will disqualify those applicants involved.
+ - Join to our [GSoC 2019 omegaUp Test](https://omegaup.com/arena/gsoc2019/). The test consists of three problems, you have to solve any two of them in order to pass. In case of plagiarism we will disqualify those applicants involved.
 
 ### Phase Two: Familiarize yourself with our codebase
 
@@ -242,10 +242,10 @@ We ask that you complete phase one before you start working with our codebase.
 
 At this step we hope you are familiar with our development environment and code since that makes it easier to understand our project ideas. **We ask that you get at least one PR merged into one of the omegaUp repositories before working on a design for a specific project.**
 
- - Craft a design document for your project using  [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). If you want to work in more than one project, we ask that you mention that in your application but include only one design. This is to reduce the workload for reviewers. Starting this year we also accept proposals written in Spanish.
+ - Craft a design document for your project using [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). If you want to work in more than one project, we ask that you mention that in your application but include only one design. This is to reduce the workload for reviewers. Starting this year we also accept proposals written in Spanish.
  - We also encourage you to **send us your draft proposal to review and give feedback**. Send the link of your draft to `googlesummerofcode@omegaup.com`. Make sure that the subject says _Proposal_ and that anyone with the 
  link can see and comment.
- - We will try to provide you with as much feedback as we can. However, we will not provide feedback to candidates who have not successfully completed phases 1 or 2.
+ - We will try to provide you with as much feedback as we can and as soon as we can. However, we will not provide feedback to candidates who have not successfully completed phases 1 or 2.
  - When you consider that your application is ready, don't forget to **send it to [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)** because if you don't do it, you will not be able to be considered in GSoC 2019.
 
 We will only consider candidates that finished all 3 phases of the application.
