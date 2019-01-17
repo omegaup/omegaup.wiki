@@ -47,7 +47,7 @@ These are the directories that we are actively using in the development:
 
 For more details, see [here](https://github.com/omegaup/omegaup/wiki/Frontend).
 
-# Cómo actualizar el código en la copia local #
+# How To Update Your Copy of omegaUp #
 
 Before you start making changes to the code, you should update the code to its latest version, that can be done by following [these steps](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-tu-copia-local-de-omegaup-antes-de-hacer-cambios).
 
