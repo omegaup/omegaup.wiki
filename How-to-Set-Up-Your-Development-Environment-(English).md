@@ -1,11 +1,11 @@
 
-[También disponible en Español](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
+[También disponible en Español](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar)
 
-* [Installing Development Environment VM](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#instalaci%C3%B3n-con-vagrant)
-*  [Installing Development Environment on a Cloud VM](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#instalaci%C3%B3n-con-vagrant)
-* [Codebase structure](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#estructura-del-c%C3%B3digo)
-* [How To Update Your Copy of omegaUp](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
-* [How To Make Changes To The Code](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
+* [Installing Development Environment VM](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#installing-development-environment-vm)
+*  [Installing Development Environment on a Cloud VM](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#installing-development-environment-on-a-cloud-vm)
+* [Codebase structure](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#codebase-structure)
+* [How To Update Your Copy of omegaUp](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#how-to-update-your-copy-of-omegaup)
+* [How To Make Changes To The Code](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#how-to-make-changes-to-the-code)
 
 
 # Installing Development Environment VM #
