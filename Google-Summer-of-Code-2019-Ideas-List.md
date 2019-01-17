@@ -12,6 +12,8 @@
     + [Phase One: Complete our test](#phase-one-complete-our-test)
     + [Phase Two: Familiarize yourself with our codebase](#phase-two-familiarize-yourself-with-our-codebase)
     + [Phase Three: Writing your proposal](#phase-three-writing-your-proposal)
+- [Communications](#communications)
+- [Application Process](#application-process)
 - [Frequently Asked Questions](#frequently-asked-questions)
 
 # Ideas List
