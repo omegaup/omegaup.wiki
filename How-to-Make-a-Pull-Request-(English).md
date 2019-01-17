@@ -1,3 +1,5 @@
+[También disponible en Español](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request)
+
 Once you [installed your dev environment](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)) and you made the changes you wish to propose. Follow these steps:
 
 * Clone the repository `https://github.com/omegaup/omegaup` onto `https://github.com/<your-username>/omegaup` by clicking on the "Fork" button:![](https://image.ibb.co/k3Oh9v/Screenshot_from_2017_08_06_22_10_12.png)
