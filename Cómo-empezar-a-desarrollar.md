@@ -1,6 +1,7 @@
 [Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
 
 * [Instalación con Vagrant](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#instalaci%C3%B3n-con-vagrant)
+* [Instalación en Cloud VM](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request)
 * [Estructura del código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#estructura-del-c%C3%B3digo)
 * [Cómo actualizar el código en la copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
 * [Cómo proponer cambios al código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
@@ -17,6 +18,19 @@ Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros video
     * [![omegaUp dev environment installation on Windows](https://img.youtube.com/vi/-8OO_y5MaJE/1.jpg)](https://www.youtube.com/watch?v=-8OO_y5MaJE)
 * Linux:
     * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
+
+# Instalación en Cloud VM
+
+También puedes instalar el entorno de desarrollo en una máquina virtual que corra en la nube y conectarte a ella vía SSH.
+
+	* Crea una cuenta de prueba gratis en cualquier servicio de cloud computing:
+		* * Google Cloud Platform.
+                * * Amazon Web Services.
+                * * Microsoft Azure.
+                * * Alibaba Cloud.
+    * Configura una máquina con Linux y conéctate a ella vía SSH. Es importante que pongas como username _vagrant_, o agrega un nuevo usuario _vagrant_ después de que tu máquina este lista y corriendo y agregalo al archivo sudoers.
+    * Descarga el repositorio omegaup/deploy y extraelo en un directorio vacío.
+    * Corre el script linux-install.sh. Espera unos minutos mientras termina.
 
 # Estructura del código #
 
