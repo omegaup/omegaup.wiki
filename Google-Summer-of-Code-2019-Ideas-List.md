@@ -216,6 +216,11 @@ If you are interested spending this summer collaborating with us, first of all, 
  - Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and overall design of our platform.
  - Join our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2019') and greet fellow candidates and omegaUp volunteers.
 
+# Communications
+Communication with our organization and fellow candidates is carried through our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2019'). We encourage you to join it :)
+
+# Application Process
+
 #### This year our application process consists of three phases. If you want to participate with us this year, you must complete each of them in order.
 
 ### Phase One: Complete our test 
