@@ -24,13 +24,13 @@ Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros video
 También puedes instalar el entorno de desarrollo en una máquina virtual que corra en la nube y conectarte a ella vía SSH.
 
 * Crea una cuenta de prueba gratis en cualquier servicio de cloud computing:
-    * Google Cloud Platform.
-    * Amazon Web Services.
-    * Microsoft Azure.
-    * Alibaba Cloud.
-* Configura una máquina con Linux y conéctate a ella vía SSH. Es importante que pongas como username _vagrant_, o agrega un nuevo usuario _vagrant_ después de que tu máquina este lista y corriendo y agregalo al archivo sudoers.
-* Descarga el repositorio omegaup/deploy y extraelo en un directorio vacío.
-* Corre el script linux-install.sh. Espera unos minutos mientras termina.
+    -   [Google Cloud Platform](https://cloud.google.com/free/).
+    -   [Amazon Web Services](https://aws.amazon.com/free/start-your-free-trial/).
+    -   [Microsoft Azure](https://azure.microsoft.com/en-us/free/).
+    -   [Alibaba Cloud](https://www.alibabacloud.com/campaign/free-trial).
+* Configura una máquina con Linux y conéctate a ella vía SSH. **Es importante que pongas como username `vagrant`**, o agrega un nuevo usuario `vagrant` después de que tu máquina este lista y corriendo y [agregalo al archivo sudoers](https://superuser.com/a/120342)..
+* Descarga el repositorio[omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
+* Corre el script [linux-install.sh](https://github.com/omegaup/deploy/blob/master/linux-install.sh). Espera unos minutos mientras termina.
 
 # Estructura del código #
 
