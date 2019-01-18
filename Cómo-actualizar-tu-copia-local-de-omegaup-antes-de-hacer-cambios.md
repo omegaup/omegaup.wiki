@@ -1,3 +1,5 @@
+[Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Update-Your-Local-Copy-of-omegaup-Before-Making-Changes)
+
 Esto solo lo tienes que hacer una vez para configurar `upstream` y que puedas descargar los cambios:
 
 `git remote add upstream https://github.com/omegaup/omegaup.git`
