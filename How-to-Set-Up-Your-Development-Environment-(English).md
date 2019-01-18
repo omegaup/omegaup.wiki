@@ -49,7 +49,7 @@ For more details, see [here](https://github.com/omegaup/omegaup/wiki/Frontend).
 
 # How To Update Your Copy of omegaUp #
 
-Before you start making changes to the code, you should update the code to its latest version, that can be done by following [these steps](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-tu-copia-local-de-omegaup-antes-de-hacer-cambios).
+Before you start making changes to the code, you should update the code to its latest version, that can be done by following [these steps](https://github.com/omegaup/omegaup/wiki/How-to-Update-Your-Local-Copy-of-omegaup-Before-Making-Changes).
 
 # How To Make Changes To The Code #
 
