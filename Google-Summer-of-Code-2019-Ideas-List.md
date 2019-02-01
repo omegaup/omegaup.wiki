@@ -219,6 +219,8 @@ If you are interested spending this summer collaborating with us, first of all, 
  - Join our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2019') and greet fellow candidates and omegaUp volunteers.
 
 # Communications
+## We ask you to read this entire document carefully. If you still have any question, first make sure it has not been answered in FAQs or slack channel.
+
 Communication with our organization and fellow candidates is carried through our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2019'). We encourage you to join it :)
 
 # Application Process
