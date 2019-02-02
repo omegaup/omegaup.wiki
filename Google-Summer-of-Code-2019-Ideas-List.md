@@ -219,7 +219,7 @@ If you are interested spending this summer collaborating with us, first of all, 
  - Join our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2019') and greet fellow candidates and omegaUp volunteers.
 
 # Communications
-## We ask you to read this entire document carefully. If you still have any question, first make sure it has not been answered in FAQs or slack channel.
+## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-%28English%29) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
 
 Communication with our organization and fellow candidates is carried through our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2019'). We encourage you to join it :)
 
@@ -253,7 +253,7 @@ At this step we hope you are familiar with our development environment and code 
 We will only consider candidates that finished all 3 phases of the application.
 
 # Frequently Asked Questions #
-* **The development environment installation script is throwing me an error.** Please post an screenshot of the error to the [slack channel](https://omegaup-slack.herokuapp.com/) and make sure to include your reproduction steps.
+* **The development environment installation script is throwing me an error.** Please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your issue resolved.
 * **Am I expected to speak Spanish?** Of course not. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English throughout our communication channels and in your code. We have also found Google Translate to do a decent job in translating the Spanish contents of our github page, we advise you to use it to navigate our issue tracker, wiki, etc.
 * **How many spots will your organization have for GSoC 2019?** We will ask for 3 students this year, but there is no guarantee yet, we will know for sure until around mid April 2019.
 * **How do you choose your students?** We will review each application that we receive and will choose our candidates based on three things:
