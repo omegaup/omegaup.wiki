@@ -21,5 +21,5 @@ It is also important to **help your peers** with their questions. We do [take th
  
 ### We ask that you avoid doing the following things:
 * Do not send direct messages asking for help. Please post them in the general channel so that other people can see your question and/or the answers.
-* Do not tag specific people when asking your question. We as an organization promote a culture of inclusion, please post your question open to anyone to anyone to join the conversation.
+* Do not tag specific people when asking your question. We as an organization promote a culture of inclusion, please post your question in a way that anyone can join the conversation.
 * Do not re-post questions. Search for your question in the message history and reply to existing threads if your question has been posted int the past.
