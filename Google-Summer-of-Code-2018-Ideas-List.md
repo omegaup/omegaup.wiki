@@ -1,3 +1,5 @@
+### Interested in applying to GSoC 2019? checkout our [2019 Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2019-Ideas-List) ###
+
 ## Table of Contents ##
 * [Project Ideas List](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#ideas-list)
 * [How to Ramp Up](https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2018-Ideas-List#how-to-ramp-up)
