@@ -1,3 +1,30 @@
+# Configuración
+
+Los problemas de omegaUp tiene algunas variables que se pueden configurar:
+
+* Validador:
+    * **Token por token**: Lee todos los tokens (secuencias de hasta 4,194,304 caracteres imprimibles contiguos separados por espacios) del archivo de salida esperada y la salida del usuario y valida que ambas secuencias de tokens sean idénticas.
+    * **Token por token, ignorando mayúsculas y minúsculas**: Lee todos los tokens (secuencias de hasta 4,194,304 caracteres imprimibles contiguos separados por espacios) del archivo de salida esperada y la salida del usuario, convierte todos los tokens a minúsculas, y valida que ambas secuencias de tokens sean idénticas.
+    * **Tokens numéricos con tolerancia de 1e-9**: Lee todos los tokens numéricos (secuencias contiguas de números y separadores decimales) del archivo de salida esperada y la salida del usuario, interpreta todos los tokens como números, y valida que ambas secuencias de números tengan la misma longitud y que los números correspondientes en el archivo de salida esperada tengan un error absoluto O relativo de hasta 1e-9.
+    * **Interpretar salida estándar como puntaje**: Lee la salida estándar, la convierte a un número flotante, la restringe al intervalo cerrado [0.0, 1.0] y usa eso como puntuación final. Normalmente sólo se utiliza con problemas interactivos, para evitar trampas del concursante.
+    * **Validador personalizado (validator.$lang$)**: Permite proporcionar un programa que lee la salida estándar del concursante (y tanto la entrada estándar del caso como la salida esperada), e imprime un número flotante en el intervalo cerrado [0.0, 1.0]. Para ver cómo se debe escribir dicho programa, ver la sección de [validator.$lang$ (opcional)](#validatorlang-opcional).
+* Lenguajes:
+    * **C, C++, etc.**: Permite que el concursante proporcione el código fuente en uno de los lenguajes soportados para resolver el problema.
+    * **Karel**: Permite que el concursante proporcione el código fuente en Karel para resolver el problema.
+    * **Sólo salida**: Permite que el concursante proporcione un archivo .zip con las respuestas de todos los casos.
+    * **Sin envíos**: No permite que el concursante haga envíos. Esto se utiliza únicamente para mostrar contenido en un curso.
+* **Tiempo límite para el validador (ms)**: El número máximo de milisegundos (en tiempo real) que el evaluador esperará a que el validador emita un veredicto para cada caso antes de regresar `JE`.
+* **Tiempo límite (ms)**: El número máximo de milisegundos (en tiempo de CPU) que el sistema operativo permitirá que el proceso del concursante se ejecute para cada caso antes de terminarlo con `TLE`.
+* **Tiempo límite total (ms)**: El número máximo de milisegundos (en tiempo real) que el evaluador esperará a que el problema completo termine de ejecutar antes de terminarlo con `TLE`. Si algún caso no alcanzó a ejecutarse antes de este límite, no se evaluará. Para intentar tener cierta cantidad de consistencia, los casos se evaluarán en orden lexicográfico.
+* **Tiempo extra para libinteractive (ms)**: El número máximo de milisegundos (en tiempo real) que el evaluador esperará a que el programa del evaluador termine para cada caso antes de terminarlo con `TLE`.
+* **Límite de memoria (KiB)**: La cantidad máxima de memoria RAM (heap+stack) en [kibibytes](https://es.wikipedia.org/wiki/Kibibyte) que el sistema operativo permitirá que el programa del concursante utilice antes de terminarlo con `MLE`.
+* **Límite de salida (bytes)**: El número máximo de bytes que el programa del concursante puede escribir a salida o error estándar antes de terminarlo con `OLE`. Normalmente este límite se autodetecta con los archivos `.out`, obteniendo el tamaño más grande de ellos y sumándole 10KiB. Para problemas que necesitan un validador personalizado, este valor se debe proporcionar explícitamente.
+* **Límite de entrada (bytes)**: Longitud máxima (en bytes) del programa del concursante. Utilizado si se desea evitar que los concursantes utilicen una solución precalculada.
+* **Fuente**: Atribución u origen de la redacción del problema.
+* **Aparece en el listado público**: Si el problema se puede mostrar en el listado público y usar para concursos y cursos de terceros.
+* **Enviar clarificaciones por correo**: Si omegaUp puede enviar clarificaciones que hagan los usuarios acerca de este problema por correo al autor del problema.
+* **Tags**: Etiquetas de clasificación para este problema.
+
 # Problemas de Lenguaje (C/C++/Java/Pascal)
 
 Para subir un problema a omegaup hay que guardar los contenidos en un archivo **.ZIP** (no `.rar`, `.tar.bz2`, `.7z`, `.zx`). El nombre del zip no es importante.
