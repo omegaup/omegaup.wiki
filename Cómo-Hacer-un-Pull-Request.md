@@ -1,20 +1,74 @@
 [Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Make-a-Pull-Request-(English))
 
-Una vez que [instalaste la máquina virtual](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar) e hiciste los cambios que quieres proponer en ella. Haz los siguientes pasos:
-* Clona el repositorio de `https://github.com/omegaup/omegaup` a `https://github.com/<tu-usuario>/omegaup` dando clic en el botón "Fork":![](https://image.ibb.co/k3Oh9v/Screenshot_from_2017_08_06_22_10_12.png)
+Para cada Pull Request que vayas a realizar tienes que hacer lo siguiente.
 
-* Después añade tu remote a la lista de remotes: 
-    * `git remote add pr https://github.com/<tu-usuario>/omegaup.git`
-* Verifica que fue añadido tu remote: 
-`git remote -v`
+# Empezar un nuevo cambio
+
+**Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con `omegaUp`:
+
+* `git fetch upstream` # descarga el repositorio de omegaup/master
+* `git checkout -b nombredelfeaturequequiereshacer upstream/master` # crea una rama nueva y la sincroniza con omegaup
+* `git push pr nombredelfeaturequequiereshacer` # avienta tu cambio a GitHub
+
+# Subir tus cambios y hacer Pull Request
+
+Una vez que hiciste los cambios que quieres proponer, realiza los siguientes pasos:
+
 * Añade tus cambios a un commit: 
 `git add .`
+
 * Añade tu commit: 
 `git commit -m "Aquí pon una descripción de los cambios."`
-* Configura tus datos de usuario:
-    * `git config --global user.email "tu-email@gmail.com"`
-    * `git config --global user.name "<tu-usuario>"`
-* Haz push de tu commit a tu fork del repositorio: `git push pr master`
-* En la pagina web, en tu fork del repositorio, haz clic en "Pull request":
-![](https://image.ibb.co/gM0ZNF/Screenshot_from_2017_08_06_22_16_08.png)
-* Clic en el botón "Create Pull request" y después de comentar nuevamente en el botón "Create Pull request"
+
+* Haz push de tu commit a tu fork del repositorio: 
+`git push -u pr`
+
+
+* Ve a la página de [GitHub](https://github.com), si vas a tu fork del repositorio, haz clic en el botón _Branch_ [0] y selecciona la rama en que realizaste los cambios _nombredelfeaturequequiereshacer_[1.1]. Después presiona el botón _Pull request_[2]:
+
+![Select Branch and Pull Request](https://i.ibb.co/0Dd1ngf/Select-Branch-Own-Repository.png)
+Alternativamente, si estás en el repositorio de omegaUp o en el tuyo puedes presionar el botón [1.2] y después presiona el botón _Pull request_[2].
+
+* Llena la información requerida y después de comentar presiona el botón "Create Pull request"
+![Create Pull Request](https://i.ibb.co/KzJYC2D/Create-Pull-Request.png)
+
+Si llegas a realizar más cambios después de hacer el Pull Request realiza los siguientes pasos:
+
+* Añade tus cambios a un commit: 
+`git add .`
+
+* Añade tu commit: 
+`git commit -m "Aquí pon una descripción de los cambios."`
+
+* Haz push de tu commit a tu fork del repositorio: 
+`git push`
+
+# Eliminar una rama
+
+Puedes ver qué ramas tienes en tu copia ejecutando `git branch`. Puedes cambiar entre ramas haciendo `git checkout nombredelarama`. 
+
+Si ya hicimos merge de un Pull Request, puedes limpiar tu rama local con `git branch -D nombredelarama`, pero también tienes que ir a GitHub y eliminar la rama ahí (haciendo click en "Branches") o directamente en el Pull Request.
+
+![Delete Branch](https://i.ibb.co/99PMQC6/Delete-Branch-Git.png)
+
+
+Después de esto aún verás la rama remota ejecutando el comando `git branch -a` encontrarás una línea similar a:
+```
+remotes/pr/nombredelfeaturequequiereshacer
+```
+Puedes eliminarla de la siguiente forma:
+
+* Ingresa el siguiente comando `git remote prune pr --dry-run`, después te pedirá que ingreses tus credenciales. Verás algo similar a esto:
+```
+ * [would prune] pr/nombredelfeaturequequiereshacer
+```
+
+* Ahora ingresa el comando `git remote prune pr`, vuelve a ingresar tus credenciales. Verás algo similar a esto:
+```
+Pruning pr
+URL: git@github.com:pabo99/omegaup.git
+ * [pruned] pr/nombredelfeaturequequiereshacer
+```
+
+Si vuelves a ejecutar el comando `git branch -a` notarás que ya desapareció todo lo relacionado a `nombredelfeaturequequiereshacer`.
+ 
