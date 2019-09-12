@@ -38,11 +38,12 @@ El código se encuentra en `/opt/omegaup`. La instalación de desarrollo trae do
 
 Estos son los directorios que estamos usando activamente en el desarrollo:
 
-* [frontend/server/controllers](https://github.com/omegaup/omegaup/tree/master/frontend/server/controllers): La lógica de negocio que implementa el API de omegaUp.
-* [frontend/server/libs](https://github.com/omegaup/omegaup/tree/master/frontend/server/libs): Bibliotecas y utilerías.
-* [frontend/server/libs/dao](https://github.com/omegaup/omegaup/tree/master/frontend/server/libs/dao): Los Data Access Objects [DAO] y Value Objects [VO]. Clases utilizadas para representar los esquemas de la base de datos y facilitar su consumo por los controladores.
+* [frontend/server/src/Controllers](https://github.com/omegaup/omegaup/tree/master/frontend/server/src/Controllers): La lógica de negocio que implementa el API de omegaUp.
+* [frontend/server/src](https://github.com/omegaup/omegaup/tree/master/frontend/server/src): Bibliotecas y utilerías.
+* [frontend/server/src/DAO](https://github.com/omegaup/omegaup/tree/master/frontend/server/src/DAO): Los Data Access Objects [DAO] y Value Objects [VO]. Clases utilizadas para representar los esquemas de la base de datos y facilitar su consumo por los controladores.
 * [frontend/templates](https://github.com/omegaup/omegaup/tree/master/frontend/templates): plantillas de Smarty utilizadas para generar el HTML que se despliega a los usuarios. También aquí están los archivos de internacionalización para inglés, español y portugués.
 * [frontend/www](https://github.com/omegaup/omegaup/tree/master/frontend/www): Los contenidos completos de la página de Internet.
+* [frontend/www/js/omegaup/components](https://github.com/omegaup/omegaup/tree/master/frontend/www/js/omegaup/components): Aquí se encuentran todos los componentes de Vue que se han estado migrando.
 
 Para más detalles, ver [aquí](https://github.com/omegaup/omegaup/wiki/Frontend).
 
