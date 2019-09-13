@@ -32,10 +32,6 @@ En caso contrario, sólo tienes que realizar lo siguiente una vez para configura
 * Verifica que fue añadido tu remote: 
 `git remote -v`
 
-* Configura tus datos de usuario:
-    * `git config --global user.email "tu-email@gmail.com"`
-    * `git config --global user.name "<tu-usuario>"`
-
 
 # Actualizar tu rama `master`
 
