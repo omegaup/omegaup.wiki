@@ -6,6 +6,7 @@ Para cada Pull Request que vayas a realizar tienes que hacer lo siguiente.
 
 **Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con `omegaUp`:
 
+* `git checkout master` # te cambia a la rama master en caso de no estar en ella
 * `git fetch upstream` # descarga el repositorio de omegaup/master
 * `git checkout -b nombredelfeaturequequiereshacer upstream/master` # crea una rama nueva y la sincroniza con omegaup
 * `git push pr nombredelfeaturequequiereshacer` # avienta tu cambio a GitHub
@@ -19,6 +20,10 @@ Una vez que hiciste los cambios que quieres proponer, realiza los siguientes pas
 
 * Añade tu commit: 
 `git commit -m "Aquí pon una descripción de los cambios."`
+
+* Configura tus datos de usuario (Sólo necesitas ingresar esta información la primera vez que haces un push):
+    * `git config --global user.email "tu-email@gmail.com"`
+    * `git config --global user.name "<tu-usuario>"`
 
 * Haz push de tu commit a tu fork del repositorio: 
 `git push -u pr`
