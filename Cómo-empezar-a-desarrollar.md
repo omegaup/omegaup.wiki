@@ -5,6 +5,7 @@
 * [Estructura del código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#estructura-del-c%C3%B3digo)
 * [Cómo actualizar el código en la copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
 * [Cómo proponer cambios al código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
+* [Sincronización con Windows](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#Sincronizaci%C3%B3n-con-Windows)
 
 
 # Instalación con Vagrant #
@@ -54,6 +55,10 @@ Antes de comenzar a hacer cambios en el código, es recomendable actualizar el c
 # Cómo proponer cambios al código #
 
 Cuando hayas hecho tus cambios al código, para que sean incorporados al repositorio de omegaUp, sigue [estos pasos](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
+
+# Sincronización con Windows #
+
+Si utilizas un equipo con cualquier versión de Windows, te puede interesar como hacer la [sincronización con Windows](https://github.com/omegaup/omegaup/wiki/Sincronizaci%C3%B3n-con-Windows).
 
 # Mis cambios no se ven reflejados!
 
