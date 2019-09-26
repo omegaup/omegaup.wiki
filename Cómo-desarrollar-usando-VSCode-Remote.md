@@ -1,7 +1,7 @@
 > Opcionalmente a seguir los pasos descritos a continuación, se puede seguir la propia guía de la extensión SSH de vscode: https://code.visualstudio.com/docs/remote/ssh
 ## Requisitos
 - Realizar todas las configuraciones especificadas en: https://github.com/omegaup/deploy
-- [Visual Studio Code - Insiders](https://code.visualstudio.com/insiders/) (se debe optar por la versión estable de vscode una vez que el conjunto de extensiones Remote esté disponible).
+- [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Instalación
 1) Instalar el [Remote Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack) en vscode
