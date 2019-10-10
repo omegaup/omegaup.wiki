@@ -1,11 +1,11 @@
-# Bienvenido a omegaUp!
+# ¡Bienvenido a omegaUp!
 
-## Quieres hacer un concurso?
+## ¿Quieres hacer un concurso?
 
 * [[Cómo escribir problemas para omegaUp]]
 * [[Corre un concurso en tu escuela]]
 
-## Quieres ayudar a desarrollar?
+## ¿Quieres ayudar a desarrollar?
 
 * [[Cómo empezar a desarrollar]] ([Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)))
 * [[Coding guidelines]] ([Also available in English](https://github.com/omegaup/omegaup/wiki/Coding-Guidelines-(English)))
