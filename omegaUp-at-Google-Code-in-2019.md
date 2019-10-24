@@ -3,6 +3,7 @@
 
 # Documentation/Training
 * Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
+* Write a guide on how to add an [internationalized string](https://github.com/omegaup/omegaup/blob/master/frontend/templates/en.lang) and replicate it to the necessary files using the [i18n.py](https://github.com/omegaup/omegaup/blob/master/stuff/i18n.py) script.
 
 # Outreach/Research
 
