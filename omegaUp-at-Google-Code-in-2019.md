@@ -2,6 +2,7 @@
 * 
 
 # Documentation/Training
+* Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
 
 # Outreach/Research
 
