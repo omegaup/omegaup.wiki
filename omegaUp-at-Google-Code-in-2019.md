@@ -10,7 +10,7 @@
 # Quality Assurance
 
 # Design
-* Design a certificate of accomplishment that will be awarded to users that complete a course/contest at omegaup.com
+* Design a certificate of accomplishment that will be awarded to users/schools that complete a course/contest at omegaup.com
 * Design a ![badge](https://omegaup.com/badge/list/). We currently need designs for 7 different badges:
   * Contest admin.
   * Virtual contest user.
