@@ -7,6 +7,7 @@
 * Write a guide on how to add an [internationalized string](https://github.com/omegaup/omegaup/blob/master/frontend/templates/en.lang) and replicate it to the necessary files using the [i18n.py](https://github.com/omegaup/omegaup/blob/master/stuff/i18n.py) script.
 * Write a reference doc that explains how the different validator types work. [#2021](https://github.com/omegaup/omegaup/issues/2021)
 * Add a link to the document created in the previous task in the problem creation view.
+* Write a reference doc on how to use the public API to manipulate contests. [#2054](https://github.com/omegaup/omegaup/issues/2054)
 
 # Outreach/Research
 
