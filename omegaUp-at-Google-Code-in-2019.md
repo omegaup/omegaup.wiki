@@ -12,6 +12,7 @@
 * Write a reference doc on how to use the public API to manipulate contests. [#2054](https://github.com/omegaup/omegaup/issues/2054)
 
 # Outreach/Research
+* Explore ranking formulas: https://github.com/omegaup/omegaup/issues/2042
 
 # Quality Assurance
 
