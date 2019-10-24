@@ -10,6 +10,15 @@
 
 # Design
 * Design a certificate of accomplishment that will be awarded to users that complete a course/contest at omegaup.com
+* Design a ![badge](https://omegaup.com/badge/list/). We currently need designs for 7 different badges:
+  * Contest admin.
+  * Virtual contest user.
+  * Coder of the month.
+  * Problem creator.
+  * Feedback provider.
+  * 500 score.
+  * Legacy user.
+* Design a gender-free profile picture that will be shown by default when users haven't set one.
 
 # Communications
 ## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-%28English%29) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
