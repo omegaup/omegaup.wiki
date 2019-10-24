@@ -1,5 +1,5 @@
 # Coding
-* 
+* Fix [issue](https://github.com/omegaup/omegaup/issues/2046) where hitting "back" button doesn't go back. 
 
 # Documentation/Training
 * Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
