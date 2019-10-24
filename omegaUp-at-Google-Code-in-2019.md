@@ -5,6 +5,8 @@
 # Documentation/Training
 * Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
 * Write a guide on how to add an [internationalized string](https://github.com/omegaup/omegaup/blob/master/frontend/templates/en.lang) and replicate it to the necessary files using the [i18n.py](https://github.com/omegaup/omegaup/blob/master/stuff/i18n.py) script.
+* Write a reference doc that explains how the different validator types work. [#2021](https://github.com/omegaup/omegaup/issues/2021)
+* Add a link to the document created in the previous task in the problem creation view.
 
 # Outreach/Research
 
