@@ -1,5 +1,5 @@
 # Coding
-* Fix [issue](https://github.com/omegaup/omegaup/issues/2046) where hitting "back" button doesn't go back.
+* Fix issue where hitting "back" button doesn't go back. [#2046](https://github.com/omegaup/omegaup/issues/2046)
 * Validate that user has access to contest in clarification creation API. [#1932](https://github.com/omegaup/omegaup/issues/1932)
 * https://github.com/omegaup/omegaup/issues/1927
 * https://github.com/omegaup/omegaup/issues/1893
