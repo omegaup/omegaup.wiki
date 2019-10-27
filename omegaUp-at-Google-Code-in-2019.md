@@ -15,6 +15,7 @@
 * Write a reference doc that explains how the different validator types work. [#2021](https://github.com/omegaup/omegaup/issues/2021)
 * Add a link to the document created in the previous task in the problem creation view.
 * Write a reference doc on how to use the public API to manipulate contests. [#2054](https://github.com/omegaup/omegaup/issues/2054)
+* Write a reference doc that explains what the different tags used on issue tracker are and how to use them.
 
 ## Outreach/Research
 * Explore ranking formulas: https://github.com/omegaup/omegaup/issues/2042
