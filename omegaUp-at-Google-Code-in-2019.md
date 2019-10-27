@@ -38,6 +38,7 @@
   * Legacy user.
 * Design a gender-free profile picture that will be shown by default when users haven't set one.
 * Design a default school profile picture.
+* Design a poster to promote the use of omegaUp in schools. Meant to be posted on bulletin boards.
 
 # Communications
 ## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-%28English%29) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
