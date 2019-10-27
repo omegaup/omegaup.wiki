@@ -22,6 +22,7 @@
 * Design and perform an analysis of dataset of feedback provided by users about problems (difficulty, quality and subjects).
 
 ## Quality Assurance
+* Spend a couple of hours using omegaup.com and report issues/bugs that you find.
 * Find non-localized strings in the platform.
 
 ## Design
