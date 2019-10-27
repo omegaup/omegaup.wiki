@@ -16,6 +16,7 @@
 
 ## Outreach/Research
 * Explore ranking formulas: https://github.com/omegaup/omegaup/issues/2042
+* Design and perform an analysis of dataset of feedback provided by users about problems (difficulty, quality and subjects).
 
 ## Quality Assurance
 
