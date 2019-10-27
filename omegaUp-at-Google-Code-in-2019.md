@@ -5,6 +5,7 @@
 * https://github.com/omegaup/omegaup/issues/1893
 * https://github.com/omegaup/omegaup/issues/2994
 * https://github.com/omegaup/omegaup/issues/2907
+* https://github.com/omegaup/omegaup/issues/1958
 
 # Documentation/Training
 * Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
