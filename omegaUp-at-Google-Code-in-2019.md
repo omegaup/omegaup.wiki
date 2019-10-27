@@ -2,7 +2,7 @@
 ## Coding
 * Fix issue where hitting "back" button doesn't go back. [#2046](https://github.com/omegaup/omegaup/issues/2046)
 * Validate that user has access to contest in clarification creation API. [#1932](https://github.com/omegaup/omegaup/issues/1932)
-* https://github.com/omegaup/omegaup/issues/1927
+* Render graduation date as empty when it is invalid. [#1927](https://github.com/omegaup/omegaup/issues/1927)
 * https://github.com/omegaup/omegaup/issues/1893
 * https://github.com/omegaup/omegaup/issues/2994
 * https://github.com/omegaup/omegaup/issues/2907
