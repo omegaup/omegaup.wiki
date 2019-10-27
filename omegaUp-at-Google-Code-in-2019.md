@@ -6,8 +6,8 @@
 * Help box in submission list is inclosable. [#2994](https://github.com/omegaup/omegaup/issues/2994)
 * Some dates are rendered as timestamps. [#2907](https://github.com/omegaup/omegaup/issues/2907)
 * Show recently active users' usernames in **bold** and inactive ones as normal. [#1958](https://github.com/omegaup/omegaup/issues/1958)
-* Switching languages corrupts graduation date. [2998](https://github.com/omegaup/omegaup/issues/2998)
-* Render subject list ordered by popularity in problem feedback box. [2997](https://github.com/omegaup/omegaup/issues/2997)
+* Switching languages corrupts graduation date. [#2998](https://github.com/omegaup/omegaup/issues/2998)
+* Render subject list ordered by popularity in problem feedback box. [#2997](https://github.com/omegaup/omegaup/issues/2997)
 
 ## Documentation/Training
 * Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
