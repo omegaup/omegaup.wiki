@@ -1,12 +1,11 @@
 # Tasks
 ## Coding
-* Fix issue where hitting "back" button doesn't go back. [#2046](https://github.com/omegaup/omegaup/issues/2046)
+* "back" button doesn't go back. [#2046](https://github.com/omegaup/omegaup/issues/2046)
 * Validate that user has access to contest in clarification creation API. [#1932](https://github.com/omegaup/omegaup/issues/1932)
 * Render graduation date as empty when it is invalid. [#1927](https://github.com/omegaup/omegaup/issues/1927)
-* https://github.com/omegaup/omegaup/issues/1893
-* https://github.com/omegaup/omegaup/issues/2994
-* https://github.com/omegaup/omegaup/issues/2907
-* https://github.com/omegaup/omegaup/issues/1958
+* Help box in submission list is inclosable. [#2994](https://github.com/omegaup/omegaup/issues/2994)
+* Some dates are rendered as timestamps. [#2907](https://github.com/omegaup/omegaup/issues/2907)
+* Show recently active users' usernames in **bold** and inactive ones as normal. https://github.com/omegaup/omegaup/issues/1958
 
 ## Documentation/Training
 * Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
