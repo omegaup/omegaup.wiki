@@ -20,6 +20,7 @@
 ## Outreach/Research
 * Explore ranking formulas: https://github.com/omegaup/omegaup/issues/2042
 * Design and perform an analysis of dataset of feedback provided by users about problems (difficulty, quality and subjects).
+* Propose a good way to [rank schools](https://omegaup.com/schoolsrank/).
 
 ## Quality Assurance
 * Spend a couple of hours using omegaup.com and report issues/bugs that you find.
