@@ -3,6 +3,7 @@
 * Validate that user has access to contest in clarification creation API. [#1932](https://github.com/omegaup/omegaup/issues/1932)
 * https://github.com/omegaup/omegaup/issues/1927
 * https://github.com/omegaup/omegaup/issues/1893
+* https://github.com/omegaup/omegaup/issues/2994
 
 # Documentation/Training
 * Write guide doc for [db-migrate.py](https://github.com/omegaup/omegaup/blob/master/stuff/db-migrate.py) script, which is a tool that helps perform database schema migrations.
