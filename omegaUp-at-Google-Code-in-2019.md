@@ -19,6 +19,7 @@
 * Design and perform an analysis of dataset of feedback provided by users about problems (difficulty, quality and subjects).
 
 ## Quality Assurance
+* Find non-localized strings in the platform.
 
 ## Design
 * Design a certificate of accomplishment that will be awarded to users/schools that complete a course/contest at omegaup.com
