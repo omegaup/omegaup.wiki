@@ -43,3 +43,11 @@ Se recomienda que no hagas cambios en `master`, porque es muy difícil regresarl
 * `git push pr`
 
 Si `git push` falla, es porque violaste la regla de no hacer cambios en `master` -_-. Intenta hacer `git push -f`.
+
+# Configuraciones adicionales
+
+- La máquina virtual no trae a `en_US.UTF-8` como lenguaje por defecto. Para actualizarlo hay que hacer lo que se describe en [este enlace](https://askubuntu.com/questions/881742/locale-cannot-set-lc-ctype-to-default-locale-no-such-file-or-directory-locale/893586#893586).
+
+- Al inicio, hay muchas dependencias sin instalar aún, por lo que es necesario ejecutar `composer install`.
+
+- Para evitar ciertos errores que hacen que no se muestre nada en el navegador cuando accedes a `localhost:8080`, es importante ejecutar: `yarn install && yarn run dev`
