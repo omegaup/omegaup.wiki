@@ -2,6 +2,14 @@
 
 Para cada Pull Request que vayas a realizar tienes que hacer lo siguiente.
 
+# Configuraciones previas
+
+- La máquina virtual no trae a `en_US.UTF-8` como lenguaje por defecto. Para actualizarlo hay que hacer lo que se describe en [este enlace](https://askubuntu.com/questions/881742/locale-cannot-set-lc-ctype-to-default-locale-no-such-file-or-directory-locale/893586#893586).
+
+- Al inicio, hay muchas dependencias sin instalar aún, por lo que es necesario ejecutar `composer install`.
+
+- Para evitar ciertos errores que hacen que no se muestre nada en el navegador cuando accedes a `localhost:8080`, es importante ejecutar: `yarn install && yarn run dev`
+
 # Empezar un nuevo cambio
 
 **Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con `omegaUp`:
