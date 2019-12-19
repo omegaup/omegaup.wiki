@@ -50,7 +50,7 @@ Para más detalles, ver [aquí](https://github.com/omegaup/omegaup/wiki/Frontend
 
 # Cómo actualizar el código en la copia local #
 
-Antes de comenzar a hacer cambios en el código, es recomendable actualizar el código a su versión más reciente, eso se puede hacer siguiendo estos pasos: [Actualizar copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-tu-copia-local-de-omegaup-antes-de-hacer-cambios).
+Antes de comenzar a hacer cambios en el código, es recomendable actualizar el código a su versión más reciente, eso se puede hacer siguiendo estos pasos: [Actualizar copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-y-configurar-tu-copia-local-de-omegaup-antes-de-hacer-cambios).
 
 # Cómo proponer cambios al código #
 
