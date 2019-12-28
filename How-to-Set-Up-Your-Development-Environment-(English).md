@@ -32,6 +32,8 @@ You can also install the dev environment on a VM running on the cloud and connec
 -   Setup a linux machine and connect to it via SSH. **Important: Let username be `vagrant`**, otherwise create a new user `vagrant` after your machine is up and running and [add it to the sudoers file](https://superuser.com/a/120342).
 -   Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
 -   Run the [linux-install.sh](https://github.com/omegaup/deploy/blob/master/linux-install.sh) script. This will take several minutes to complete.
+-   Open `frontend/server/config.php` in a text editor and replace `define('OMEGAUP_URL', 'http://localhost');` with `define('OMEGAUP_URL', 'http://IP');` where `IP` is the IP address of your VM.
+-   Open `http://IP` in your browser to access your omegaUp instance.
 
 # Codebase structure #
 
