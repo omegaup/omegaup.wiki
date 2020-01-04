@@ -31,7 +31,7 @@ Para más detalles, puedes consultar los dos papers que han sido publicados en e
 
 * Luis Héctor CHÁVEZ, Alan GONZÁLEZ, Joemmanuel PONCE.
 omegaUp: [Cloud-Based Contest Management System and Training Platform in the Mexican Olympiad in Informatics](http://ioinformatics.org/oi/pdf/v8_2014_169_178.pdf)
-* Luis Héctor CHÁVEZ. [libinteractive: A Better Way to Write Interactive Tasks](http://ioinformatics.org/oi/shtm/v9_2015_3_14.shtml)
+* Luis Héctor CHÁVEZ. [libinteractive: A Better Way to Write Interactive Tasks](https://ioinformatics.org/journal/v9_2015_3_14.pdf)
 
 ## Navegadores Soportados
 
