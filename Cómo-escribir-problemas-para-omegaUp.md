@@ -75,51 +75,56 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 
 * Aunque uses validador, debes proporcionar archivos .out (no se van a utilizar, puedes mandar archivos vacíos).
 
-Para validar [sumas](https://omegaup.com/arena/problem/sumas), podrías usar el siguiente código en C++11:
+Para validar [sumas](https://omegaup.com/arena/problem/sumas), podrías usar el siguiente código en C++17:
 
 ```c++
 #include <iostream>
 #include <fstream>
-    
-using namespace std;
 
 int main() {
   // lee "data.in" para obtener la entrada original.
-  int64_t a, b, suma;
+  int64_t a, b;
   {
-    ifstream entrada_original("data.in", ifstream::in);
+    std::ifstream entrada_original("data.in", std::ifstream::in);
     entrada_original >> a >> b;
   }
-  suma = a + b;
+  // puedes guardar cualquier cosa que te ayude a evaluar
+  // en "data.out".
+  int64_t suma;
+  {
+    std::ifstream salida_original("data.out", std::ifstream::in);
+    salida_original >> suma;
+  }
 
   // lee entrada estándar para obtener la salida del concursante.
   int64_t suma_concursante;
-  if (!(cin >> suma_concursante)) {
+  if (!(std::cin >> suma_concursante)) {
     // cualquier cosa que imprimas a cerr se ignora, pero es útil
-    // para depurar con debug-rejudge.
-    cerr << "Error leyendo la salida del concursante" << endl;
-    cout << 0.0 << endl;
+    // para depurar.
+    std::cerr << "Error leyendo la salida del concursante\n";
+    std::cout << 0.0 << '\n';
     return 0;
   }
 
-  // determina si la respuesta es correcta.
-  if (suma == suma_concursante) {
-    cout << 1.0 << endl;
-  } else {
-    cerr << "Salida incorrecta" << endl;
-    cout << 0.0 << endl;
+  // determina si la respuesta es incorrecta.
+  if (suma != suma_concursante && suma != a + b) {
+    std::cerr << "Salida incorrecta\n";
+    std::cout << 0.0 << '\n';
+    return 0;
   }
+
+  // Si la ejecución llega hasta aquí, la salida del concursante
+  // es correcta.
+  std::cout << 1.0 << '\n';
   return 0;
 }
 ```
 
-o Python:
+o Python 3:
 
 ```python
-#!/usr/bin/python
+#!/usr/bin/python3
 # -*- coding: utf-8 -*-
-
-from __future__ import print_function
 
 import logging
 import sys
@@ -128,22 +133,28 @@ def _main():
   # lee "data.in" para obtener la entrada original.
   with open('data.in', 'r') as f:
     a, b = [int(x) for x in f.read().strip().split()]
-  suma = a + b
+  # puedes guardar cualquier cosa que te ayude a evaluar la
+  # en "data.out".
+  with open('data.out', 'r') as f:
+    suma = int(f.read().strip())
 
   score = 0
   try:
     # Lee la salida del concursante
-    suma_concursante = int(raw_input().strip())
+    suma_concursante = int(input().strip())
 
-    # Determina si la salida es correcta
-    if suma_concursante == suma:
-      score = 1
-    else:
+    # Determina si la salida es incorrecta
+    if suma_concursante not in (suma, a + b):
       # Cualquier cosa que imprimas a sys.stderr se ignora, pero es útil
-      # para depurar con debug-rejudge.
+      # para depurar.
       print('Salida incorrecta', file=sys.stderr)
-  except Exception as e:
-    log.exception('Error leyendo la salida del concursante')
+      return
+
+    # Si la ejecución llega hasta aquí, la salida del concursante
+    # es correcta.
+    score = 1
+  except:
+    logging.exception('Error leyendo la salida del concursante')
   finally:
     print(score)
 
@@ -171,14 +182,12 @@ Los formatos soportados son: jpg, gif, png. Cuida el tamaño de tu imagen, no se
 
 Aquí hay algunos zips de ejemplo que usamos en los tests de omegaUp:
 
-[https://github.com/omegaup/omegaup/tree/master/frontend/tests/resources] (https://github.com/omegaup/omegaup/tree/master/frontend/tests/resources)
+https://github.com/omegaup/omegaup/tree/master/frontend/tests/resources
 
 ## Errores y bugs conocidos de omegaUp
 
 * Es de suprema importancia que las carpetas `/cases` y `/statements` estén directamente en la raíz del .zip, sin carpetas intermedias. [Bug link] (https://github.com/omegaup/omegaup/issues/310)  Una forma de hacerlo en la consola de Linux/Mac es con el comando `zip -r miproblema.zip *` desde el directorio del problema.
-* **Asegúrate 2 veces de que los nombres de los casos .in y .out están correctamente pareados**. Un síntoma de este error es que el evaluador calificará como `JE` todos los envíos para ese problema por que no encuentra una entrada o una salida. [Bug link] (https://github.com/omegaup/omegaup/issues/311)
 * omegaUp corre en Linux, así que sí hay diferencia entre mayúsculas y minúsculas. Si tu carpeta se llama `Cases`, no la va a encontrar, al igual que si tus archivos de entrada terminan en `.In`.
-
 
 Cualquier duda, contacta a [joemmanuel](mailto:joemmanuel@gmail.com) y [lhchavez](mailto:lhchavez@lhchavez.com)
 
