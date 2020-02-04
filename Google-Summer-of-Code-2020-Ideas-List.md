@@ -57,6 +57,7 @@ A security and penetration testing plan should be proposed and performed. Vulner
   * Computer systems security
   * PHP
   * Go
+  * Python
 
 **Possible mentor**:
 
