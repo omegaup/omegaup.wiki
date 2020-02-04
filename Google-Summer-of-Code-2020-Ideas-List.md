@@ -1,11 +1,12 @@
 
+
 # Table of Contents
 - [Ideas List](#ideas-list)
   * [Usage Growth and Quality Assurance Dashboards](#usage-growth-and-quality-assurance-dashboards)
   * [Website Security and Penetration Testing](#website-security-and-penetration-testing)
+  * [Integrate an Online IDE](#integrate-an-online-ide)
   * [Courses on omegaUp: Plagiarism Detector](#omegaup-for-schools-plagiarism-detector)
-  * [Courses on omegaUp: Integrate an Online IDE](#omegaup-for-schools-integrate-an-online-ide)
-  * [User Experience: Redesign `/arena`](#user-experience-redesign-arena-and-problem)
+  * [User Experience: Improve UX](#user-experience-improve-ux)
   * [User Experience: Expand Problem Authoring Tool](#user-experience-expand-problem-authoring-tool)
 - [How to Ramp Up](#how-to-ramp-up)
     + [Phase One: Complete our test](#phase-one-complete-our-test)
@@ -37,7 +38,7 @@ Feature stakeholders will be able to access a dashboard where relevant informati
 
 **Possible mentor**:
 
-[tvanessa](https://github.com/tvanessa), [yoniihdc](https://github.com/yoniihdc)
+[tvanessa](https://github.com/tvanessa), [heduenas](https://github.com/heduenas)
 
 **Skill level**:
 
@@ -67,6 +68,28 @@ A security and penetration testing plan should be proposed and performed. Vulner
 
 Medium
 
+## Integrate an Online IDE
+
+**Brief Description**:
+
+We currently have an online IDE of our own [grader/ephemeral/](https://omegaup.com/grader/ephemeral/). We want to tightly integrate this IDE with our [problem page](https://omegaup.com/arena/problem/A-Lot-of-Games#problems) so that students can write and test their solutions all from our website. We should also explore the idea of adopting a third-party online IDE so that we don't have to maintain [grader/ephemeral/](https://omegaup.com/grader/ephemeral/).
+
+**Expected results**:
+
+Users see a functional IDE integrated with our problem page and they can write and test their code from there. If feasible, omegaUp engineers maintain the integration of that IDE but not the IDE itself.
+
+**Preferred skills**:
+  * PHP
+  * SQL
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas), [carlosabcs](https://github.com/carlosabcs)
+
+**Skill level**:
+
+Easy / Medium
+
 ## Courses on omegaUp: Plagiarism Detector
 
 **Brief Description**:
@@ -85,43 +108,21 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
 
 **Possible mentor**:
 
-[heduenas](https://github.com/heduenas)
+[heduenas](https://github.com/heduenas), [carlosabcs](https://github.com/carlosabcs)
 
 **Skill level**:
 
 Medium
 
-## Courses on omegaUp: Integrate an Online IDE
+
+## User Experience: Improve UX
 
 **Brief Description**:
 
-We currently have an online IDE of our own [grader/ephemeral/](https://omegaup.com/grader/ephemeral/). In the near future, it will be [displayed in our problem page for all problems](https://github.com/omegaup/omegaup/pull/2298). We would like to integrate a third-party so that we don't have to maintain [grader/ephemeral/](https://omegaup.com/grader/ephemeral/).
+Improving the UX of omegaUp is one of our big challenges right now. In this project we are looking to perform as much UX improvements as we can fit in 12 weeks.
 
 **Expected results**:
-
-Users see a functional IDE at [grader/ephemeral/](https://omegaup.com/grader/ephemeral/) and at our problem page just below the problem description. omegaUp engineers maintain the integration of that IDE but not the IDE itself.
-
-**Preferred skills**:
-  * PHP
-  * SQL
-
-**Possible mentor**:
-
-[heduenas](https://github.com/heduenas)
-
-**Skill level**:
-
-Easy / Medium
-
-## User Experience: Redesign [/arena](https://omegaup.com/arena)
-
-**Brief Description**:
-
-Improving the UX of omegaUp is one of our biggest challenges right now. There are currently undergoing efforts to redesign our homepage, which is our most visited page. [/arena](https://omegaup.com/arena) and [/problem](https://omegaup.com/problem) are our second and third most visited pages. Both existing and potential omegaUp users would greatly benefit from having the user experience of these two pages improved.
-
-**Expected results**:
-
-Returning and new users should find [/arena](https://omegaup.com/arena) and [/problem](https://omegaup.com/problem) engaging, functional and easy to use.
+A better user experience for students and teachers.
 
 **Preferred skills**:
   * UX Design.
@@ -131,7 +132,7 @@ Returning and new users should find [/arena](https://omegaup.com/arena) and [/pr
 
 **Possible mentor**:
 
-[yoniihdc](https://github.com/yoniihdc)
+[heduenas](https://github.com/heduenas), [tvanessa](https://github.com/tvanessa)
 
 **Skill level**:
 
@@ -154,7 +155,7 @@ When a user wants to craft a new problem and add it to the omegaUp problem base,
 
 **Possible mentor**:
 
-[mentor](https://github.com/yoniihdc)
+[tvanessa](https://github.com/tvanessa), [carlosabcs](https://github.com/carlosabcs)
 
 **Skill level**:
 
