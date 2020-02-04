@@ -5,7 +5,7 @@
   * [Usage Growth and Quality Assurance Dashboards](#usage-growth-and-quality-assurance-dashboards)
   * [Website Security and Penetration Testing](#website-security-and-penetration-testing)
   * [Integrate an Online IDE](#integrate-an-online-ide)
-  * [Courses on omegaUp: Plagiarism Detector](#omegaup-for-schools-plagiarism-detector)
+  * [Courses on omegaUp: Plagiarism Detector](#courses-on-omegaup-plagiarism-detector)
   * [User Experience: Improve UX](#user-experience-improve-ux)
   * [User Experience: Expand Problem Authoring Tool](#user-experience-expand-problem-authoring-tool)
 - [How to Ramp Up](#how-to-ramp-up)
