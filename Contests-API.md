@@ -1,3 +1,4 @@
+**NOTA**: Esta documentación está desactualizada.
 
 ## GET `contests/`
 
