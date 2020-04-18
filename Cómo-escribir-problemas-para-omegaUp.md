@@ -1,3 +1,4 @@
+
 # Configuración
 
 Los problemas de omegaUp tiene algunas variables que se pueden configurar:
@@ -54,6 +55,10 @@ Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el proble
 * Para dar una mejor experiencia a los concursantes, por favor asegúrate de que la previsualización se ve como deseas, incluyendo la tabla de casos de entrada y salida.
 
 * Igualmente, encierra los nombres de variables en tu redacción así: `$n$`, `$x$`, etc... para que resalten de la redacción y sea fácil de localizar para los concursantes al momento del concurso, además de que evita confusiones. Para usar subíndices:  `$x_i$`
+
+### solutions/
+*  Es similar a **statements/**. Debe contener la redacción de la solución del problema en formato markdown. El archivo se debe llamar `es.markdown`, y en caso de tener traducciones `en.markdown` y `pt.markdown`.
+* Tenemos ejemplos de archivos de problemas [aquí](https://github.com/omegaup/omegaup/tree/master/frontend/tests/resources) . En especial https://github.com/omegaup/omegaup/blob/master/frontend/tests/resources/testproblem.zip tiene un ejemplo con soluciones.
 
 ### interactive/ (opcional)
 
