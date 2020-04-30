@@ -12,7 +12,7 @@ Los problemas de omegaUp tiene algunas variables que se pueden configurar:
 * Lenguajes:
     * **C, C++, etc.**: Permite que el concursante proporcione el código fuente en uno de los lenguajes soportados para resolver el problema.
     * **Karel**: Permite que el concursante proporcione el código fuente en Karel para resolver el problema.
-    * **Sólo salida**: Permite que el concursante proporcione un archivo .zip con las respuestas de todos los casos.
+    * **Sólo salida**: Permite que el concursante proporcione un archivo .zip con las respuestas de todos los casos. Si se desea permitir que el concursante envíe un único caso de salida como texto en vez de un .zip, debe existir un sólo caso llamado `Main.in`/`Main.out`.
     * **Sin envíos**: No permite que el concursante haga envíos. Esto se utiliza únicamente para mostrar contenido en un curso.
 * **Tiempo límite para el validador (ms)**: El número máximo de milisegundos (en tiempo real) que el evaluador esperará a que el validador emita un veredicto para cada caso antes de regresar `JE`.
 * **Tiempo límite (ms)**: El número máximo de milisegundos (en tiempo de CPU) que el sistema operativo permitirá que el proceso del concursante se ejecute para cada caso antes de terminarlo con `TLE`.
