@@ -4,7 +4,7 @@ This is the recommended workflow, divided in sections:
 1. Look for the PHP function that specifies [the template](https://github.com/omegaup/omegaup/blob/master/frontend/server/src/Controllers/User.php#L3632) you are going to migrate.
 2. Make sure all data returned in the previous function, that is relevant for the template, is inside the `smartyProperties['payload']` field.
 3. Once the data is ready in the `payload`, now is time to create a `psalm` type for the payload. These are some examples:
-- https://github.com/omegaup/omegaup/blob/master/frontend/server/src/Controllers/User.php#L3632
+- https://github.com/omegaup/omegaup/blob/master/frontend/server/src/Controllers/User.php#L3630
 - https://github.com/omegaup/omegaup/blob/master/frontend/server/src/Controllers/User.php#L10
 - https://github.com/omegaup/omegaup/blob/master/frontend/server/src/Controllers/User.php#L16
 4. Don't forget to pass the previously created types, as annotations for the function you are using to pass the data to the frontend. (Ex.: https://github.com/omegaup/omegaup/blob/master/frontend/server/src/Controllers/User.php#L2552)
