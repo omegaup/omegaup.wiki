@@ -1,14 +1,49 @@
 
 [También disponible en Español](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar)
 
-* [Installing Development Environment VM](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#installing-development-environment-vm)
-*  [Installing Development Environment on a Cloud VM](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#installing-development-environment-on-a-cloud-vm)
-* [Codebase structure](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#codebase-structure)
-* [How To Update Your Copy of omegaUp](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#how-to-update-your-copy-of-omegaup)
-* [How To Make Changes To The Code](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)#how-to-make-changes-to-the-code)
+- [Installing Development Environment (Docker)](#installing-development-environment--docker-)
+- [Installing Development Environment VM](#installing-development-environment-vm)
+- [Installing Development Environment on a Cloud VM](#installing-development-environment-on-a-cloud-vm)
+- [Codebase structure](#codebase-structure)
+- [How To Update Your Copy of omegaUp](#how-to-update-your-copy-of-omegaup)
+- [How To Make Changes To The Code](#how-to-make-changes-to-the-code)
+- [The Web App Is Not Showing My Changes!](#the-web-app-is-not-showing-my-changes-)
+- [Troubleshooting](#troubleshooting)
 
+# Installing Development Environment (Docker)
 
-# Installing Development Environment VM #
+This is probably the easiest method. After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory and inside that directory run
+
+```shell
+docker-compose up --no-build
+```
+
+after some time, you should be able to access omegaUp via [http://127.0.0.1:8001](http://127.0.0.1:8001). Normally what signals when the container is ready is an output similar to
+
+```
+frontend_1     | Child frontend:
+frontend_1     |        1550 modules
+frontend_1     |     Child HtmlWebpackCompiler:
+frontend_1     |            1 module
+frontend_1     | Child style:
+frontend_1     |        1 module
+frontend_1     |     Child extract-text-webpack-plugin node_modules/extract-text-webpack-plugin/dist node_modules/css-loader/dist/cjs.js!node_modules/sass-loader/dist/cjs.js!frontend/www/sass/main.scss:
+frontend_1     |            2 modules
+frontend_1     | Child grader:
+frontend_1     |        1131 modules
+frontend_1     |     Child vs/editor/editor:
+frontend_1     |            36 modules
+frontend_1     |     Child vs/language/css/cssWorker:
+frontend_1     |            67 modules
+frontend_1     |     Child vs/language/html/htmlWorker:
+frontend_1     |            61 modules
+frontend_1     |     Child vs/language/json/jsonWorker:
+frontend_1     |            60 modules
+frontend_1     |     Child vs/language/typescript/tsWorker:
+frontend_1     |            41 modules
+```
+
+# Installing Development Environment VM
 
 * Install [Vagrant](http://www.vagrantup.com/downloads.html) and VirtualBox in your computer.
 * Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
