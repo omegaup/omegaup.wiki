@@ -12,10 +12,17 @@
 
 # Installing Development Environment (Docker)
 
-This is probably the easiest method. After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory and inside that directory run
+This is probably the easiest method. After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory
 
 ```shell
-docker-compose up --no-build
+git clone --recurse-submodules https://github.com/YOURUSERNAME/omegaup
+cd omegaup
+```
+
+ and inside that directory run
+
+```shell
+docker-compose up
 ```
 
 after some time, you should be able to access omegaUp via [http://127.0.0.1:8001](http://127.0.0.1:8001). Normally what signals when the container is ready is an output similar to
