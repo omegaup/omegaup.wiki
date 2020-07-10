@@ -1,7 +1,7 @@
 
 [También disponible en Español](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar)
 
-- [Installing Development Environment (Docker)](#installing-development-environment--docker-)
+- [Installing Development Environment (Docker)](#installing-development-environment-docker)
 - [Installing Development Environment VM](#installing-development-environment-vm)
 - [Installing Development Environment on a Cloud VM](#installing-development-environment-on-a-cloud-vm)
 - [Codebase structure](#codebase-structure)
@@ -25,7 +25,7 @@ cd omegaup
 docker-compose up
 ```
 
-after some time, you should be able to access omegaUp via [http://127.0.0.1:8001](http://127.0.0.1:8001). Normally what signals when the container is ready is an output similar to
+after some time, you should be able to access omegaUp via [http://localhost:8001](http://localhost:8001). Normally what signals when the container is ready is an output similar to
 
 ```
 frontend_1     | Child frontend:
@@ -54,7 +54,7 @@ frontend_1     |            41 modules
 
 * Install [Vagrant](http://www.vagrantup.com/downloads.html) and VirtualBox in your computer.
 * Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
-* Run `vagrant up` and wait about 15 minutes while the VM is set up. Once that's finished, you can access omegaUp via [http://127.0.0.1:8080/](http://127.0.0.1:8080/) (you can change that in Vagrantfile if you want to) and via ssh running `vagrant ssh`.
+* Run `vagrant up` and wait about 15 minutes while the VM is set up. Once that's finished, you can access omegaUp via [http://localhost:8080/](http://localhost:8080/) (you can change that in Vagrantfile if you want to) and via ssh running `vagrant ssh`.
 
 Alternatively, you can watch these instructions being done in our videos:
 * Windows:
