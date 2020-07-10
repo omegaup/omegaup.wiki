@@ -22,8 +22,8 @@ cd omegaup
  and inside that directory run
 
 ```shell
-docker-compose pull
-docker-compose up
+docker-compose pull  # only needed the first time, or when the following command complains.
+docker-compose up --no-build
 ```
 
 after some time, you should be able to access omegaUp via [http://localhost:8001](http://localhost:8001). Normally what signals when the container is ready is an output similar to
