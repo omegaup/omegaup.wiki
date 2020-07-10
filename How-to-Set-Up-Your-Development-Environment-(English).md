@@ -51,6 +51,14 @@ frontend_1     |     Child vs/language/typescript/tsWorker:
 frontend_1     |            41 modules
 ```
 
+To run commands inside the container, you can run
+
+```shell
+docker exec -it omegaup_frontend_1 /bin/bash
+```
+
+to open a commandline console.
+
 # Installing Development Environment VM
 
 * Install [Vagrant](http://www.vagrantup.com/downloads.html) and VirtualBox in your computer.
