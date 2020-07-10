@@ -1,12 +1,61 @@
 [Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
 
-* [Instalación con Vagrant](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#instalaci%C3%B3n-con-vagrant)
-* [Instalación en Cloud VM](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#instalaci%C3%B3n-en-cloud-vm)
-* [Estructura del código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#estructura-del-c%C3%B3digo)
-* [Cómo actualizar el código en la copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
-* [Cómo proponer cambios al código](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
-* [Sincronización con Windows](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar#Sincronizaci%C3%B3n-con-Windows)
+- [Instalación con Docker](#instalaci%C3%B3n-con-docker)
+- [Instalación con Vagrant](#instalaci%C3%B3n-con-vagrant)
+- [Instalación en Cloud VM](#instalaci%C3%B3n-en-cloud-vm)
+- [Estructura del código](#estructura-del-c%C3%B3digo)
+- [Cómo actualizar el código en la copia local](#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
+- [Cómo proponer cambios al código](#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
+- [Sincronización con Windows](#Sincronizaci%C3%B3n-con-Windows)
 
+# Instalación con Docker
+
+Este es posiblemente el método más fácil. Después de instalar [`docker-compose`](https://docs.docker.com/compose/install/) para tu Sistema Operativo, crea un fork del repositorio [omegaup/omegaup](https://github.com/omegaup/omegaup) y clónalo a un directorio:
+
+```shell
+git clone --recurse-submodules https://github.com/TUUSUARIODEGITHUB/omegaup
+cd omegaup
+```
+
+y dentro de ese directorio ejecuta
+
+```shell
+docker-compose pull  # necesario la primera vez, o cuando el siguiente comando falla.
+docker-compose up --no-build
+```
+
+después de un poco de tiempo (2-10 minutos), deberías poder acceder a la instancia local de omegaUp en [http://localhost:8001](http://localhost:8001). Normalmente lo que indica que el contenedor está listo es que el comando anterior muestra algo similar a:
+
+```
+frontend_1     | Child frontend:
+frontend_1     |        1550 modules
+frontend_1     |     Child HtmlWebpackCompiler:
+frontend_1     |            1 module
+frontend_1     | Child style:
+frontend_1     |        1 module
+frontend_1     |     Child extract-text-webpack-plugin node_modules/extract-text-webpack-plugin/dist node_modules/css-loader/dist/cjs.js!node_modules/sass-loader/dist/cjs.js!frontend/www/sass/main.scss:
+frontend_1     |            2 modules
+frontend_1     | Child grader:
+frontend_1     |        1131 modules
+frontend_1     |     Child vs/editor/editor:
+frontend_1     |            36 modules
+frontend_1     |     Child vs/language/css/cssWorker:
+frontend_1     |            67 modules
+frontend_1     |     Child vs/language/html/htmlWorker:
+frontend_1     |            61 modules
+frontend_1     |     Child vs/language/json/jsonWorker:
+frontend_1     |            60 modules
+frontend_1     |     Child vs/language/typescript/tsWorker:
+frontend_1     |            41 modules
+```
+
+Para correr comandos dentro del contenedor, hay que ejecutar
+
+```shell
+docker exec -it omegaup_frontend_1 /bin/bash
+```
+
+para abrir una consola.
 
 # Instalación con Vagrant #
 
