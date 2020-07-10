@@ -22,6 +22,7 @@ cd omegaup
  and inside that directory run
 
 ```shell
+docker-compose pull
 docker-compose up
 ```
 
