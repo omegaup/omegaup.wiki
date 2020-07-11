@@ -51,3 +51,12 @@ Si `git push` falla, es porque violaste la regla de no hacer cambios en `master`
 - Al inicio, hay muchas dependencias sin instalar aún, por lo que es necesario ejecutar `composer install`.
 
 - Para evitar ciertos errores que hacen que no se muestre nada en el navegador cuando accedes a `localhost:8080`, es importante ejecutar: `yarn install && yarn run dev`
+
+# Antes de hacer cambios
+
+**Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con `omegaUp`:
+
+* `git checkout master` # te cambia a la rama master en caso de no estar en ella
+* `git fetch upstream` # descarga el repositorio de omegaup/master
+* `git checkout -b nombredelfeaturequequiereshacer upstream/master` # crea una rama nueva y la sincroniza con omegaup
+* `git push pr nombredelfeaturequequiereshacer` # avienta tu cambio a GitHub
