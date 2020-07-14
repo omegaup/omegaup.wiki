@@ -7,7 +7,7 @@ Una vez que [instalaste la máquina virtual](https://github.com/omegaup/omegaup/
 * Clona el repositorio de `https://github.com/omegaup/omegaup` a `https://github.com/<tu-usuario>/omegaup` dando clic en el botón "Fork":![](https://image.ibb.co/k3Oh9v/Screenshot_from_2017_08_06_22_10_12.png)
 
 
-Ingresa al directorio donde se encuentra el código:
+En la máquina virtual, ingresa al directorio donde se encuentra el código:
 
 `cd /opt/omegaup`
 
