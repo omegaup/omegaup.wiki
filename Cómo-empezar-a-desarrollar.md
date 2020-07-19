@@ -75,7 +75,7 @@ También puedes instalar el entorno de desarrollo en una máquina virtual que co
 
 * Crea una cuenta de prueba gratis en cualquier servicio de cloud computing:
     -   [Google Cloud Platform](https://cloud.google.com/free/).
-    -   [Amazon Web Services](https://aws.amazon.com/free/start-your-free-trial/).
+    -   [Amazon Web Services](https://aws.amazon.com/free).
     -   [Microsoft Azure](https://azure.microsoft.com/en-us/free/).
     -   [Alibaba Cloud](https://www.alibabacloud.com/campaign/free-trial).
 * Configura una máquina con Linux y conéctate a ella vía SSH. **Es importante que pongas como username `vagrant`**, o agrega un nuevo usuario `vagrant` después de que tu máquina este lista y corriendo y [agregalo al archivo sudoers](https://superuser.com/a/120342)..
