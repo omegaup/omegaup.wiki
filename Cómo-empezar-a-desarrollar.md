@@ -61,7 +61,7 @@ para abrir una consola.
 
 * Instala [Vagrant](http://www.vagrantup.com/downloads.html) y VirtualBox en tu máquina local.
 * Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
-* Corre `vagrant up` y espera media hora en lo que se instala todo. Puedes acceder a la interfaz de omegaUp.com a través de [http://localhost:8080/](http://localhost:8080/) (puedes cambiar eso si editas el Vagrantfile) y al ssh de la máquina virtual usando `vagrant ssh`.
+* Corre `vagrant up` y espera media hora en lo que se instala todo. Puedes acceder a la interfaz de omegaUp.com a través de [http://localhost:8001/](http://localhost:8001/) (puedes cambiar eso si editas el Vagrantfile) y para acceder al ssh de la máquina virtual usa `vagrant ssh`.
 
 Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros videos:
 * Windows:
