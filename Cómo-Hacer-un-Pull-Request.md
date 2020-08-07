@@ -8,7 +8,7 @@ Para cada Pull Request que vayas a realizar tienes que hacer lo siguiente.
 
 - Al inicio, hay muchas dependencias sin instalar aún, por lo que es necesario ejecutar `composer install`.
 
-- Para evitar ciertos errores que hacen que no se muestre nada en el navegador cuando accedes a `localhost:8080`, es importante ejecutar: `yarn install && yarn run dev`
+- Para evitar ciertos errores que hacen que no se muestre nada en el navegador cuando accedes a `localhost:8001`, es importante ejecutar: `yarn install && yarn run dev`
 
 # Empezar un nuevo cambio
 
