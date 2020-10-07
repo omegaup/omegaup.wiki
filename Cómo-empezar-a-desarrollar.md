@@ -17,6 +17,11 @@ git clone --recurse-submodules https://github.com/TUUSUARIODEGITHUB/omegaup
 cd omegaup
 ```
 
+Si ya tienes el repositorio clonado, en la raíz del repositorio corre:
+```shell
+git submodule update --init --recursive
+```
+
 y dentro de ese directorio ejecuta
 
 ```shell
