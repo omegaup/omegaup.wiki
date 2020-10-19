@@ -3,6 +3,7 @@
 - [Instalación con Docker](#instalaci%C3%B3n-con-docker)
 - [Instalación con Vagrant](#instalaci%C3%B3n-con-vagrant)
 - [Instalación en Cloud VM](#instalaci%C3%B3n-en-cloud-vm)
+- [Autenticación](#autenticaci%C3%B3n)
 - [Estructura del código](#estructura-del-c%C3%B3digo)
 - [Cómo actualizar el código en la copia local](#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
 - [Cómo proponer cambios al código](#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
@@ -88,6 +89,15 @@ También puedes instalar el entorno de desarrollo en una máquina virtual que co
 * Corre el script [linux-install.sh](https://github.com/omegaup/deploy/blob/master/linux-install.sh). Espera unos minutos mientras termina.
 * Abre el archivo `frontend/server/config.php` en un editor de texto y reemplaza `define('OMEGAUP_URL', 'http://localhost');` por `define('OMEGAUP_URL', 'http://IP');` donde `IP` es la dirección IP de tu VM.
 * Abre `http://IP` en tu navegador web para acceder a tu instancia de omegaUp.
+
+# Autenticación
+
+Ya que está corriendo omegaup en tu máquina local, puedes acceder a http://localhost:8001/ para ver el sitio. Si haces login con
+
+* `omegaup` (password `omegaup`): Usuario con privilegios administrativos.
+* `user` (password `user`): Usuario normal.
+
+También puedes crear más usuarios. No se pedirá confirmación de correo electrónico, así que puedes usar cualquier correo.
 
 # Estructura del código #
 
