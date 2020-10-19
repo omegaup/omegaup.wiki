@@ -11,7 +11,9 @@
 
 # Instalación con Docker
 
-Este es posiblemente el método más fácil. Después de instalar [`docker-compose`](https://docs.docker.com/compose/install/) para tu Sistema Operativo, crea un fork del repositorio [omegaup/omegaup](https://github.com/omegaup/omegaup) y clónalo a un directorio:
+Este es posiblemente el método más fácil. Después de instalar [`docker-compose`](https://docs.docker.com/compose/install/) para tu Sistema Operativo. Si acabas de instalar Docker y estás usando Linux, hay que ejecutar `sudo usermod -a -G docker $USER` y cerrar sesión / volver a iniciar sesión para que puedas ejecutar los comandos de docker.
+
+Una vez instalado Docker, crea un fork del repositorio [omegaup/omegaup](https://github.com/omegaup/omegaup) y clónalo a un directorio:
 
 ```shell
 git clone --recurse-submodules https://github.com/TUUSUARIODEGITHUB/omegaup
