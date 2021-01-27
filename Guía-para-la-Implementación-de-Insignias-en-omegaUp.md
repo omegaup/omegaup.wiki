@@ -38,7 +38,7 @@ Implementar una insignia es bastante simple, sólo debes seguir los siguientes p
 8. Finalmente hay que ejecutar las pruebas para verificar que la insignia implementada cumpla con los criterios especificados y que la consulta y prueba unitaria propuesta sean ejecutadas satisfactoriamente. Para esto, se puede usar alguno de los siguientes scripts:
    - `./vendor/bin/phpunit --bootstrap frontend/tests/bootstrap.php --configuration frontend/tests/phpunit.xml frontend/tests/ --debug`
    - `./vendor/bin/phpunit --bootstrap frontend/tests/bootstrap.php --configuration frontend/tests/phpunit.xml 
- frontend/tests/controllers/badges/ --debug`
+ frontend/tests/badges/ --debug`
    - `./stuff/runtests.sh`
 
 9. Si no es arrojado ningún error, ¡ya puedes enviar tu Pull Request para agregar la nueva insignia!
