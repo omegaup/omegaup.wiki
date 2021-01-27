@@ -31,7 +31,7 @@ Implementar una insignia es bastante simple, sólo debes seguir los siguientes p
         Ejemplos:
 
      - https://github.com/omegaup/omegaup/blob/master/frontend/badges/100solvedProblems/test.json
-     - https://github.com/omegaup/omegaup/blob/master/frontend/tests/badges/100solvedProblemsTest.php
+     - https://github.com/omegaup/omegaup/blob/master/frontend/tests/badges/Badge_100solvedProblemsTest.php
 
     Cada opción tiene sus ventajas y desventajas, sugerimos usar phpunit para insignias con muchas llamadas APIs idénticas, en cualquier otro caso, es mejor usar apicalls.
 
