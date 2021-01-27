@@ -36,8 +36,8 @@ Implementar una insignia es bastante simple, sólo debes seguir los siguientes p
     Cada opción tiene sus ventajas y desventajas, sugerimos usar phpunit para insignias con muchas llamadas APIs idénticas, en cualquier otro caso, es mejor usar apicalls.
 
 8. Finalmente hay que ejecutar las pruebas para verificar que la insignia implementada cumpla con los criterios especificados y que la consulta y prueba unitaria propuesta sean ejecutadas satisfactoriamente. Para esto, se puede usar alguno de los siguientes scripts:
-   - `/usr/bin/phpunit --bootstrap frontend/tests/bootstrap.php --configuration frontend/tests/phpunit.xml frontend/tests/ --debug`
-   - `/usr/bin/phpunit --bootstrap frontend/tests/bootstrap.php --configuration frontend/tests/phpunit.xml 
+   - `./vendor/bin/phpunit --bootstrap frontend/tests/bootstrap.php --configuration frontend/tests/phpunit.xml frontend/tests/ --debug`
+   - `./vendor/bin/phpunit --bootstrap frontend/tests/bootstrap.php --configuration frontend/tests/phpunit.xml 
  frontend/tests/controllers/badges/ --debug`
    - `./stuff/runtests.sh`
 
