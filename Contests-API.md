@@ -1,5 +1,7 @@
 **NOTA**: Esta documentación está desactualizada.
 
+Para una versión más reciente, visita el sguiente enlace: [apiContest](https://github.com/omegaup/omegaup/blob/master/frontend/server/src/Controllers/README.md#contest)
+
 ## GET `contests/`
 
 ### Descripción
