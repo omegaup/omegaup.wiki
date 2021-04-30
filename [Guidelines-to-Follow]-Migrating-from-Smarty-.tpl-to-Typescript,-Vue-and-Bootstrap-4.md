@@ -30,6 +30,35 @@ Thanks to our [new unified template](https://github.com/omegaup/omegaup/pull/385
 2. Make sure all the classes you are using work in [Bootstrap 4](https://getbootstrap.com/docs/4.4/getting-started/introduction/). If the `.vue` file already existed and was written in BS3, make sure you migrate it to BS4. If  you don't do that, it won't work. The new unified template file, expects that you are using BS4.
 3. Don't forget to avoid using `id` attributes inside the `.vue` file, but in case you necessarily must use them, add a flag [like this](https://github.com/omegaup/omegaup/blob/33cbfefe358627dd4815bababea944ee49461e6b/frontend/www/js/omegaup/grader/SettingsComponent.vue#L6)
 
+### Testing vue components in Jest
+Once you have modified a vue component or even when you have created another one, it is important to add its corrsponding tests. Often, [Codecov](https://about.codecov.io/) will help you to identify which lines in the code are missing in the coverage.
+
+[Here](https://github.com/omegaup/omegaup/blob/main/frontend/www/js/omegaup/components/arena/Arena.test.ts) you can find a simple test for a vue component. You can copy and paste it, or if you wish, you can use a basic snippet to create a new one from scratch:
+```json
+{
+	"Jest test": {
+		"prefix": "test",
+		"body": [
+			"import { shallowMount } from '@vue/test-utils';",
+			"import ${1:namespace_ComponentName } from './${2:ComponentFileName}.vue';",
+			"",
+			"describe('${2:ComponentFileName}.vue', () => {",
+			"\tit('${3:test description}', () => {",
+			"\t\tconst wrapper = shallowMount(${1:namespace_ComponentName}, {",
+			"\t\t\tpropsData: {",
+			"\t\t\t\t${4:propName}: ${5:propValue},",
+			"\t\t\t},",
+			"\t\t});",
+			"\t\texpect(wrapper.find(${6:selector}).text()).toBe(${7:value});",
+			"\t});",
+			"});",
+		],
+		"description": "Create a new test for Jest"
+	}
+}
+```
+ You can use it in VS Code, [here](https://code.visualstudio.com/docs/editor/userdefinedsnippets#_create-your-own-snippets) is the documentation to create your own snippets.
+
 
 ***
 
