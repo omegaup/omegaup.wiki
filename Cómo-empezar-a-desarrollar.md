@@ -75,8 +75,8 @@ También puedes instalar el entorno de desarrollo en una máquina virtual que co
     -   [Microsoft Azure](https://azure.microsoft.com/en-us/free/).
     -   [Alibaba Cloud](https://www.alibabacloud.com/campaign/free-trial).
 * Configura una máquina con Linux y conéctate a ella vía SSH. **Es importante que pongas como username `vagrant`**, o agrega un nuevo usuario `vagrant` después de que tu máquina este lista y corriendo y [agregalo al archivo sudoers](https://superuser.com/a/120342)..
-* Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
-* Corre el script [linux-install.sh](https://github.com/omegaup/deploy/blob/master/linux-install.sh). Espera unos minutos mientras termina.
+* Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/main.zip) y extraelo en un directorio vacío.
+* Corre el script [linux-install.sh](https://github.com/omegaup/deploy/blob/main/linux-install.sh). Espera unos minutos mientras termina.
 * Abre el archivo `frontend/server/config.php` en un editor de texto y reemplaza `define('OMEGAUP_URL', 'http://localhost');` por `define('OMEGAUP_URL', 'http://IP');` donde `IP` es la dirección IP de tu VM.
 * Abre `http://IP` en tu navegador web para acceder a tu instancia de omegaUp.
 
@@ -95,12 +95,12 @@ El código se encuentra en `/opt/omegaup`. La instalación de desarrollo trae do
 
 Estos son los directorios que estamos usando activamente en el desarrollo:
 
-* [frontend/server/src/Controllers](https://github.com/omegaup/omegaup/tree/master/frontend/server/src/Controllers): La lógica de negocio que implementa el API de omegaUp.
-* [frontend/server/src](https://github.com/omegaup/omegaup/tree/master/frontend/server/src): Bibliotecas y utilerías.
-* [frontend/server/src/DAO](https://github.com/omegaup/omegaup/tree/master/frontend/server/src/DAO): Los Data Access Objects [DAO] y Value Objects [VO]. Clases utilizadas para representar los esquemas de la base de datos y facilitar su consumo por los controladores.
-* [frontend/templates](https://github.com/omegaup/omegaup/tree/master/frontend/templates): plantillas de Smarty utilizadas para generar el HTML que se despliega a los usuarios. También aquí están los archivos de internacionalización para inglés, español y portugués.
-* [frontend/www](https://github.com/omegaup/omegaup/tree/master/frontend/www): Los contenidos completos de la página de Internet.
-* [frontend/www/js/omegaup/components](https://github.com/omegaup/omegaup/tree/master/frontend/www/js/omegaup/components): Aquí se encuentran todos los componentes de Vue que se han estado migrando.
+* [frontend/server/src/Controllers](https://github.com/omegaup/omegaup/tree/main/frontend/server/src/Controllers): La lógica de negocio que implementa el API de omegaUp.
+* [frontend/server/src](https://github.com/omegaup/omegaup/tree/main/frontend/server/src): Bibliotecas y utilerías.
+* [frontend/server/src/DAO](https://github.com/omegaup/omegaup/tree/main/frontend/server/src/DAO): Los Data Access Objects [DAO] y Value Objects [VO]. Clases utilizadas para representar los esquemas de la base de datos y facilitar su consumo por los controladores.
+* [frontend/templates](https://github.com/omegaup/omegaup/tree/main/frontend/templates): plantillas de Smarty utilizadas para generar el HTML que se despliega a los usuarios. También aquí están los archivos de internacionalización para inglés, español y portugués.
+* [frontend/www](https://github.com/omegaup/omegaup/tree/main/frontend/www): Los contenidos completos de la página de Internet.
+* [frontend/www/js/omegaup/components](https://github.com/omegaup/omegaup/tree/main/frontend/www/js/omegaup/components): Aquí se encuentran todos los componentes de Vue que se han estado migrando.
 
 Para más detalles, ver [aquí](https://github.com/omegaup/omegaup/wiki/Frontend).
 
