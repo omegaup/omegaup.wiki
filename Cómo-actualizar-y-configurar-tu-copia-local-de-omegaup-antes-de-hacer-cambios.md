@@ -27,16 +27,16 @@ En caso contrario, sólo tienes que realizar lo siguiente una vez para configura
 `git remote add upstream https://github.com/omegaup/omegaup.git`
 
 
-# Actualizar tu rama `master`
+# Actualizar tu rama `main`
 
-Se recomienda que no hagas cambios en `master`, porque es muy difícil regresarlo a un estado decente una vez que tus cambios se hayan mergeado. Aún así es buena idea que de cuando en cuando la actualices:
+Se recomienda que no hagas cambios en `main`, porque es muy difícil regresarlo a un estado decente una vez que tus cambios se hayan mergeado. Aún así es buena idea que de cuando en cuando la actualices:
 
-* `git checkout master # te regresa a master, en caso de haber estado en otra rama`
-* `git fetch upstream # descarga el repositorio de omegaup/master`
-* `git pull --rebase upstream master  # sincroniza tu copia de master con omegaup/master`
+* `git checkout main # te regresa a main, en caso de haber estado en otra rama`
+* `git fetch upstream # descarga el repositorio de omegaup/main`
+* `git pull --rebase upstream main  # sincroniza tu copia de main con omegaup/main`
 * `git push pr`
 
-Si `git push` falla, es porque violaste la regla de no hacer cambios en `master` -_-. Intenta hacer `git push -f`.
+Si `git push` falla, es porque violaste la regla de no hacer cambios en `main` -_-. Intenta hacer `git push -f`.
 
 # Configuraciones adicionales
 
@@ -50,7 +50,7 @@ Si `git push` falla, es porque violaste la regla de no hacer cambios en `master`
 
 **Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con `omegaUp`:
 
-* `git checkout master` # te cambia a la rama master en caso de no estar en ella
-* `git fetch upstream` # descarga el repositorio de omegaup/master
-* `git checkout -b nombredelfeaturequequiereshacer upstream/master` # crea una rama nueva y la sincroniza con omegaup
+* `git checkout main` # te cambia a la rama main en caso de no estar en ella
+* `git fetch upstream` # descarga el repositorio de omegaup/main
+* `git checkout -b nombredelfeaturequequiereshacer upstream/main` # crea una rama nueva y la sincroniza con omegaup
 * `git push pr nombredelfeaturequequiereshacer` # avienta tu cambio a GitHub
