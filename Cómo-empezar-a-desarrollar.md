@@ -75,8 +75,8 @@ También puedes instalar el entorno de desarrollo en una máquina virtual que co
     -   [Microsoft Azure](https://azure.microsoft.com/en-us/free/).
     -   [Alibaba Cloud](https://www.alibabacloud.com/campaign/free-trial).
 * Configura una máquina con Linux y conéctate a ella vía SSH. **Es importante que pongas como username `vagrant`**, o agrega un nuevo usuario `vagrant` después de que tu máquina este lista y corriendo y [agregalo al archivo sudoers](https://superuser.com/a/120342)..
-* Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/main.zip) y extraelo en un directorio vacío.
-* Corre el script [linux-install.sh](https://github.com/omegaup/deploy/blob/main/linux-install.sh). Espera unos minutos mientras termina.
+* Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
+* Corre el script [linux-install.sh](https://github.com/omegaup/deploy/blob/master/linux-install.sh). Espera unos minutos mientras termina.
 * Abre el archivo `frontend/server/config.php` en un editor de texto y reemplaza `define('OMEGAUP_URL', 'http://localhost');` por `define('OMEGAUP_URL', 'http://IP');` donde `IP` es la dirección IP de tu VM.
 * Abre `http://IP` en tu navegador web para acceder a tu instancia de omegaUp.
 
