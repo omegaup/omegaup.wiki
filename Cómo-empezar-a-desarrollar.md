@@ -65,18 +65,6 @@ docker exec -it omegaup_frontend_1 /bin/bash
 
 para abrir una consola.
 
-# Instalación con Vagrant #
-
-* Instala [Vagrant](http://www.vagrantup.com/downloads.html) y VirtualBox en tu máquina local.
-* Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
-* Corre `vagrant up` y espera media hora en lo que se instala todo. Puedes acceder a la interfaz de omegaUp.com a través de [http://localhost:8001/](http://localhost:8001/) (puedes cambiar eso si editas el Vagrantfile) y para acceder al ssh de la máquina virtual usa `vagrant ssh`.
-
-Alternativamente, puedes ver cómo se hacen esas instrucciones en nuestros videos:
-* Windows:
-    * [![omegaUp dev environment installation on Windows](https://img.youtube.com/vi/-8OO_y5MaJE/1.jpg)](https://www.youtube.com/watch?v=-8OO_y5MaJE)
-* Linux:
-    * [![omegaUp dev environment installation on Linux](https://img.youtube.com/vi/-Tn-BMMYUIg/1.jpg)](https://www.youtube.com/watch?v=-Tn-BMMYUIg)
-
 # Instalación en Cloud VM
 
 También puedes instalar el entorno de desarrollo en una máquina virtual que corra en la nube y conectarte a ella vía SSH.
