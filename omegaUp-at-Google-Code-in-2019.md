@@ -1,10 +1,7 @@
 # Tasks
 ## Coding
-* "back" button doesn't go back. [#2046](https://github.com/omegaup/omegaup/issues/2046)
 * Validate that user has access to contest in clarification creation API. [#1932](https://github.com/omegaup/omegaup/issues/1932)
 * Render graduation date as empty when it is invalid. [#1927](https://github.com/omegaup/omegaup/issues/1927)
-* Help box in submission list is inclosable. [#2994](https://github.com/omegaup/omegaup/issues/2994)
-* Some dates are rendered as timestamps. [#2907](https://github.com/omegaup/omegaup/issues/2907)
 * Show recently active users' usernames in **bold** and inactive ones as normal. [#1958](https://github.com/omegaup/omegaup/issues/1958)
 * Switching languages corrupts graduation date. [#2998](https://github.com/omegaup/omegaup/issues/2998)
 * Render subject list ordered by popularity in problem feedback box. [#2997](https://github.com/omegaup/omegaup/issues/2997)
