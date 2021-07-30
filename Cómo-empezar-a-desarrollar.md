@@ -1,7 +1,6 @@
 [Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
 
 - [Instalación con Docker](#instalaci%C3%B3n-con-docker)
-- [Instalación con Vagrant](#instalaci%C3%B3n-con-vagrant)
 - [Instalación en Cloud VM](#instalaci%C3%B3n-en-cloud-vm)
 - [Autenticación](#autenticaci%C3%B3n)
 - [Estructura del código](#estructura-del-c%C3%B3digo)
