@@ -189,6 +189,6 @@ Si utilizas un equipo con cualquier versión de Windows, te puede interesar como
 
 Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`.
 
-# Vagrant no funciona :(
+# Mi VM no funciona :(
 
 Abre un issue en https://github.com/omegaup/deploy/issues/new con toda la información que puedas para reproducir el problema. Copia y pega los logs y los mensajes de error que te salgan.
