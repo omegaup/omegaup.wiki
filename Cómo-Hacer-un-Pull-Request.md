@@ -14,9 +14,9 @@ Para cada Pull Request que vayas a realizar tienes que hacer lo siguiente.
 
 **Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con `omegaUp`:
 
-* `git checkout master` # te cambia a la rama master en caso de no estar en ella
-* `git fetch upstream` # descarga el repositorio de omegaup/master
-* `git checkout -b nombredelfeaturequequiereshacer upstream/master` # crea una rama nueva y la sincroniza con omegaup
+* `git checkout main` # te cambia a la rama main en caso de no estar en ella
+* `git fetch upstream` # descarga el repositorio de omegaup/main
+* `git checkout -b nombredelfeaturequequiereshacer upstream/main` # crea una rama nueva y la sincroniza con omegaup
 * `git push pr nombredelfeaturequequiereshacer` # avienta tu cambio a GitHub
 
 # Subir tus cambios y hacer Pull Request
