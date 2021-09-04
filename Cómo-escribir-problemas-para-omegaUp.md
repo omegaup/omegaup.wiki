@@ -167,13 +167,19 @@ if __name__ == '__main__':
   _main()
 ```
 
-### testplan (opcional)
+### `testplan` (opcional)
 
-* Por default, cada caso tiene un valor de 1/número-de-casos. Si deseas darle valores distintos a cada caso, crea un archivo llamado `testplan` en la raíz del .zip. En este archivo, escribe una línea por caso, de la forma
+* Por default, cada caso tiene un valor de 1/número-de-casos. Si deseas darle valores distintos a cada caso, crea un archivo llamado `testplan` (sin extensión) en la raíz del .zip. En este archivo, escribe una línea por caso. Cada línea debe tener el nombre del archivo que contiene el caso (sin la extensión) y los puntos para ese caso. Por ejemplo, para un problema con casos `cases/caso1.in`, `cases/grupo2.caso1.in`, `cases/grupo2.caso2.in`, el `testplan` sería:
 
-    `nombre-del-caso,-sin-.in                    puntos`
+    ```
+    caso1 5
+    grupo2.caso1 10
+    grupo2.caso2 0
+    ```
 
 Asegúrate que ningún archivo tenga espacios en el nombre.
+
+Si se desea asignar puntaje a un grupo (para no tener que dividirlo entre todos los casos del grupo), la convención es ponerle ese puntaje completo al primer caso del grupo y 0 a todos los demás casos de ese grupo.
 
 ## Imágenes
 
