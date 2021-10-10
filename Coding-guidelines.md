@@ -112,7 +112,7 @@
 * Cuando una función tenga más de 2-3 parámetros y _sobre todo_ si esos parámetros son del mismo tipo y definitivamente si tiene varios parámetros opcionales, se prefiere cambiar los parámetros por un objeto. Ejemplo:
   ```typescript
   // Ejemplo malo:
-  function updateProblem(problem: Problem, previousVersion: string, currentVersion: string, points?: int = undefined): void {
+  function updateProblem(problem: Problem, previousVersion: string, currentVersion: string, points?: int): void {
     // ...
   }
 
@@ -121,7 +121,7 @@
     problem,
     previousVersion,
     currentVersion,
-    points=undefined,
+    points,
   }: {
     problem: Problem;
     previousVersion: string;
