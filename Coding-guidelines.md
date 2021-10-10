@@ -70,6 +70,7 @@
 
 * Los tests se deben correr antes de hacer commit y todos deben pasar 100%, sin excepción.
 * Se debe evitar funciones que requieran O(n) consultas a la base de datos (esto incluye operaciones con los DAOs). En vez, se deberían crear consultas manualmente para que hagan toda la funcionalidad en un sólo viaje redondo.
+* Con excepción de las funciones que implementan el API, ninguna función puede recibir un parámetro de tipo `\OmegaUp\Request`.
 * Todas las funciones deben estar comentadas con el estilo:
   ```php
   /**
