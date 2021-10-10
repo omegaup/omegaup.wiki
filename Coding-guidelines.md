@@ -44,6 +44,7 @@
   - parámetros del API
 * Se prefiere evitar el uso de abreviaturas en el código (tanto en nombres de variables como en comentarios). No siempre las abreviaturas son completamente obvias para todas las personas.
 * Se prefiere minimizar la distancia entre donde se declaran las variables y la primera vez que se usan, para minimizar la cantidad de código no-relevante que hay que leer para saber qué contiene una variable.
+* Los comentarios deberían usarse para explicar partes complicadas o no-intuitivas del código. No es necesario agregar comentarios para describir lo que hace el código y se prefiere que mejor expliquen _el por qué_.
 
 # Formato
 
