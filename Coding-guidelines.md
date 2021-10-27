@@ -134,6 +134,10 @@
   }
   ```
 * Se prefiere el uso de camelCase para nombres de funciones/variables/clases.
+* Se debe evitar el uso de [Type Assertions](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions). Únicamente se permite en los siguientes casos:
+  - Cuando se está interactuando con el DOM (`document.querySelector` y sus amigos).
+  - Para declarar que una literal vacía (`null`, `{}`, `[]`) es de cierto tipo ejemplo: `null as null | string`, `[] as []types.Foo`.
+  - En las pruebas, para declarar `params` en el constructor de Vue.
 
 # Python
 
