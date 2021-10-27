@@ -133,6 +133,7 @@
     // ...
   }
   ```
+* Se prefiere el uso de camelCase para nombres de funciones/variables/clases.
 
 # Python
 
@@ -152,3 +153,4 @@
   ) -> None:
     # ...
   ```
+* Se prefiere el uso de snake_case para nombres de funciones y variables, y CamelCase para clases.
