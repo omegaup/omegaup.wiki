@@ -138,6 +138,7 @@
   - Cuando se está interactuando con el DOM (`document.querySelector` y sus amigos).
   - Para declarar que una literal vacía (`null`, `{}`, `[]`) es de cierto tipo ejemplo: `null as null | string`, `[] as []types.Foo`.
   - En las pruebas, para declarar `params` en el constructor de Vue.
+* jQuery ha sido deprecado y ya no se puede usar en ningún lugar.
 
 # Python
 
