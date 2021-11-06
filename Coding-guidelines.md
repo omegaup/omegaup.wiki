@@ -9,7 +9,7 @@
 * Cambios en funcionalidad o funcionalidad nueva deben ser acompañados por sus respectivos tests nuevos/modificados.
 * Se evita el uso de `null` y `undefined` siempre que sea posible. Especialmente en los parámetros de funciones.
   - `null` se debe usar únicamente cuando hay algo que un usuario no proveyó.
-  - `undefined` se debe usar únicamente cuando hay un parámetro opcional en TypeScript.
+  - `undefined` se debe usar únicamente en la declaración de parámetros opcionales en funciones de TypeScript.
   - Se debe evitar declarar tipos que puedan ser simultáneamente `null` y `undefined`.
   - Si hay varios parámetros o campos que pueden ser `null`/`undefined`, todos deberían poder serlo independientemente: si hay subconjuntos de parámetros/campos que se deben pasar juntos, es mejor crear un tipo intermedio que los agrupe. Por ejemplo,
     ```php
