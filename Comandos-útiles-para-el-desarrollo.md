@@ -1,6 +1,6 @@
 A continuación se describen una serie de comandos / scripts que son de utilidad para las personas involucradas en el desarrollo:
  
-|Comando   |Descripción   |Lugar de ejecución   |Alternativa para Vagrant   |
+|Comando   |Descripción   |Lugar de ejecución   |Alternativa para Vagrant(Deprecado)   |
 |---|---|---|---|
 |`./stuff/lint.sh`   |Script necesario para ejecutar todas las validaciones del código con los que cuenta omegaUp. En caso de no ejecutarse directamente, este se ejecutará al momento de hacer `git push`|Desde fuera del contenedor de Docker en el directorio raíz del proyecto. e.g. `ubuntu@pc:~/dev/omegaup$`|`./stuff/lint.sh` desde el directorio raíz de omegaUp  | 
 |`./stuff/lint.sh --linters=i18n fix --all`   |Genera los archivos `*.lang*` a partir de los archivos `es.lang`, `en.lang` y `pt.lang`|Desde fuera del contenedor de Docker en el directorio raíz del proyecto. e.g. `ubuntu@pc:~/dev/omegaup$`|`./stuff/lint.sh --linters=i18n fix --all` desde el directorio raíz de omegaUp  |
