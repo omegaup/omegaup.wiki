@@ -12,9 +12,9 @@ En esta tabla encontraras los temas más importantes para comenzar a programar.
 | [Primeros pasos](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) | Instalación de máquina virtual, información técnica general  |
 | [Cómo empezar a desarrollar](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request) | Configuraciones en git, cómo enviar un PR                    |
 | [Arquitectura](https://github.com/omegaup/omegaup/wiki/Arquitectura)  | Arquitectura de software de omegaUp.com                      |
-| [Release and Deployment](./08-release-and-deployment)  | Cómo y cuándo es el deployment                               |
+| [Release and Deployment](https://github.com/omegaup/omegaup/wiki/Release-&-deployment)  | Cómo y cuándo es el deployment                               |
 
-:arrow_forward: :arrow_forward: :computer:  [Índice para desarrolladoras](./01-team)
+:arrow_forward: :arrow_forward: :computer:  [Índice para desarrolladoras](https://github.com/omegaup/omegaup/wiki/Ligas-%C3%BAtiles)
 
 # ¿Cómo usar las funcionalidades de omegaUp?
 omegaUp es una plataforma educativa donde puedes crear problemas, concursos y cursos. También te invitamos a visitar nuestro [blog](https://blog.omegaup.com/) para las actualizaciones más recientes.
