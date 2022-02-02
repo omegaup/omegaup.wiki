@@ -1,16 +1,15 @@
-[Also available in English](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English))
+## Contenido
+* [Configuración de comandos de línea de Git](#configuración-de-comandos-de-línea-de-git)
+* [Levanta la máquina virtual](#levanta-la-máquina-virtual)
+* [Solucionador de problemas](#solucionador-de-problemas)
+* [Autenticación](#autenticación)
 
-- [Instalación con Docker](#instalaci%C3%B3n-con-docker)
-- [Instalación en Cloud VM](#instalaci%C3%B3n-en-cloud-vm)
-- [Autenticación](#autenticaci%C3%B3n)
-- [Estructura del código](#estructura-del-c%C3%B3digo)
-- [Cómo actualizar el código en la copia local](#c%C3%B3mo-actualizar-el-c%C3%B3digo-en-la-copia-local)
-- [Cómo proponer cambios al código](#c%C3%B3mo-proponer-cambios-al-c%C3%B3digo)
-- [Sincronización con Windows](#Sincronizaci%C3%B3n-con-Windows)
+## Entorno de desarrollo
+Instala [`docker-compose`](https://docs.docker.com/compose/install/).
 
-# Instalación con Docker
+Si estás usando Linux, después de instalar [`docker-compose`](https://docs.docker.com/compose/install/) hay que ejecutar `sudo usermod -a -G docker $USER` y cerrar sesión / volver a iniciar sesión para que puedas ejecutar los comandos de docker.
 
-Este es posiblemente el método más fácil. Después de instalar [`docker-compose`](https://docs.docker.com/compose/install/) para tu Sistema Operativo. Si acabas de instalar Docker y estás usando Linux, hay que ejecutar `sudo usermod -a -G docker $USER` y cerrar sesión / volver a iniciar sesión para que puedas ejecutar los comandos de docker.
+## Configuración de comandos de línea de Git
 
 Una vez instalado Docker, crea un fork del repositorio [omegaup/omegaup](https://github.com/omegaup/omegaup) y clónalo a un directorio:
 
@@ -24,7 +23,12 @@ Si ya tienes el repositorio clonado, en la raíz del repositorio corre:
 git submodule update --init --recursive
 ```
 
-y dentro de ese directorio ejecuta
+If you are not well-versed with Git then you can read the [tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
+
+
+## Levanta la máquina virtual
+
+Dentro de ese directorio (`/omegaup`) ejecuta
 
 ```shell
 docker-compose pull  # necesario la primera vez, o cuando el siguiente comando falla.
@@ -56,13 +60,11 @@ frontend_1     |     Child vs/language/typescript/tsWorker:
 frontend_1     |            41 modules
 ```
 
-Para correr comandos dentro del contenedor, hay que ejecutar
+Para abrir la consola y correr comandos dentro del contenedor, hay que ejecutar
 
 ```shell
 docker exec -it omegaup_frontend_1 /bin/bash
 ```
-
-para abrir una consola.
 
 ## Solucionador de problemas
 
@@ -134,22 +136,7 @@ EOF
 ln -sf ~/.mysql.docker.cnf .my.cnf
 ```
 
-# Instalación en Cloud VM
-
-También puedes instalar el entorno de desarrollo en una máquina virtual que corra en la nube y conectarte a ella vía SSH.
-
-* Crea una cuenta de prueba gratis en cualquier servicio de cloud computing:
-    -   [Google Cloud Platform](https://cloud.google.com/free/).
-    -   [Amazon Web Services](https://aws.amazon.com/free).
-    -   [Microsoft Azure](https://azure.microsoft.com/en-us/free/).
-    -   [Alibaba Cloud](https://www.alibabacloud.com/campaign/free-trial).
-* Configura una máquina con Linux y conéctate a ella vía SSH. **Es importante que pongas como username `vagrant`**, o agrega un nuevo usuario `vagrant` después de que tu máquina este lista y corriendo y [agregalo al archivo sudoers](https://superuser.com/a/120342)..
-* Descarga el repositorio [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) y extraelo en un directorio vacío.
-* Corre el script [linux-install.sh](https://github.com/omegaup/deploy/blob/master/linux-install.sh). Espera unos minutos mientras termina.
-* Abre el archivo `frontend/server/config.php` en un editor de texto y reemplaza `define('OMEGAUP_URL', 'http://localhost');` por `define('OMEGAUP_URL', 'http://IP');` donde `IP` es la dirección IP de tu VM.
-* Abre `http://IP` en tu navegador web para acceder a tu instancia de omegaUp.
-
-# Autenticación
+## Autenticación
 
 Ya que está corriendo omegaup en tu máquina local, puedes acceder a http://localhost:8001/ para ver el sitio. Si haces login con
 
@@ -157,38 +144,3 @@ Ya que está corriendo omegaup en tu máquina local, puedes acceder a http://loc
 * `user` (password `user`): Usuario normal.
 
 También puedes crear más usuarios. No se pedirá confirmación de correo electrónico, así que puedes usar cualquier correo.
-
-# Estructura del código #
-
-El código se encuentra en `/opt/omegaup`. La instalación de desarrollo trae dos cuentas preconfiguradas: `omegaup` (administrador) y `user` (usuario normal). Su contraseñas son `omegaup` y `user`, respectivamente.
-
-Estos son los directorios que estamos usando activamente en el desarrollo:
-
-* [frontend/server/src/Controllers](https://github.com/omegaup/omegaup/tree/main/frontend/server/src/Controllers): La lógica de negocio que implementa el API de omegaUp.
-* [frontend/server/src](https://github.com/omegaup/omegaup/tree/main/frontend/server/src): Bibliotecas y utilerías.
-* [frontend/server/src/DAO](https://github.com/omegaup/omegaup/tree/main/frontend/server/src/DAO): Los Data Access Objects [DAO] y Value Objects [VO]. Clases utilizadas para representar los esquemas de la base de datos y facilitar su consumo por los controladores.
-* [frontend/templates](https://github.com/omegaup/omegaup/tree/main/frontend/templates): plantillas de Smarty utilizadas para generar el HTML que se despliega a los usuarios. También aquí están los archivos de internacionalización para inglés, español y portugués.
-* [frontend/www](https://github.com/omegaup/omegaup/tree/main/frontend/www): Los contenidos completos de la página de Internet.
-* [frontend/www/js/omegaup/components](https://github.com/omegaup/omegaup/tree/main/frontend/www/js/omegaup/components): Aquí se encuentran todos los componentes de Vue que se han estado migrando.
-
-Para más detalles, ver [aquí](https://github.com/omegaup/omegaup/wiki/Frontend).
-
-# Cómo actualizar el código en la copia local #
-
-Antes de comenzar a hacer cambios en el código, es recomendable actualizar el código a su versión más reciente, eso se puede hacer siguiendo estos pasos: [Actualizar copia local](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-y-configurar-tu-copia-local-de-omegaup-antes-de-hacer-cambios).
-
-# Cómo proponer cambios al código #
-
-Cuando hayas hecho tus cambios al código, para que sean incorporados al repositorio de omegaUp, sigue [estos pasos](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request).
-
-# Sincronización con Windows #
-
-Si utilizas un equipo con cualquier versión de Windows, te puede interesar como hacer la [sincronización con Windows](https://github.com/omegaup/omegaup/wiki/Sincronizaci%C3%B3n-con-Windows).
-
-# Mis cambios no se ven reflejados!
-
-Necesitas tener una sesión con `yarn run dev` corriendo desde `/opt/omegaup`.
-
-# Mi VM no funciona :(
-
-Abre un issue en https://github.com/omegaup/deploy/issues/new con toda la información que puedas para reproducir el problema. Copia y pega los logs y los mensajes de error que te salgan.
