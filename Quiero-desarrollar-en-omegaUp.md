@@ -11,7 +11,7 @@ Gracias por tu interés en contribuir a omegaUp. Aqui encontrarás información 
 
 ## Entorno de desarrollo
 El primer paso es la instalación del entorno de desarrollo. Usamos docker para montarlo y los sistemas operativos donde se ha usado principalmente son Windows y Ubuntu. Puede ejecutarse en macOS pero necesitaras configuraciones adicionales.
- - [Instalación del entorno de desarrollo](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar).
+ - [Instalación del entorno de desarrollo](https://github.com/omegaup/omegaup/wiki/Instalaci%C3%B3n-de-m%C3%A1quina-virtual).
 
 
 ## Arquitectura (resumen)
