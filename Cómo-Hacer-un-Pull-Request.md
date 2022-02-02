@@ -1,4 +1,4 @@
-## Tabla de contenido
+## Contenido
  - [Proceso de desarrollo](#proceso-de-desarrollo)
  - [Configuración del remote de omegaUp](#configuración-del-remote-de-omegaup)
  - [Actualizar tu rama `main`](#actualizar-tu-rama-main)
