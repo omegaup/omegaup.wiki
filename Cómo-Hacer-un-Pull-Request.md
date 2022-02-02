@@ -12,7 +12,7 @@
 
 Cuando se envía un cambio el repositorio, no se pueden hacer commits a la rama **main**. Todo lo que desarrolles y envies en PRs debe hacerse en ramas.
 
-Una vez que [instalaste la máquina virtual](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar) sigue estas instrucciones (Las configuraciones de los remotes sólo las tendrás que realizar una vez):
+Una vez que [instalaste la máquina virtual](https://github.com/omegaup/omegaup/wiki/Instalaci%C3%B3n-de-m%C3%A1quina-virtual) sigue estas instrucciones (Las configuraciones de los remotes sólo las tendrás que realizar una vez):
 
 # Configuración del remote de omegaUp
 
