@@ -11,3 +11,4 @@
 - :trophy: [Guía para la implementación de insignias](https://github.com/omegaup/omegaup/wiki/Gu%C3%ADa-para-la-Implementaci%C3%B3n-de-Insignias-en-omegaUp)
 - ⬇️ [Instalación del máquina virtual](https://github.com/omegaup/omegaup/wiki/Instalaci%C3%B3n-de-m%C3%A1quina-virtual)
 - :mag: [How to get help](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help)
+- 🔧 [Migración Smarty a TS-Vue-BS4](https://github.com/omegaup/omegaup/wiki/%5BGuidelines-to-Follow%5D-Migrating-from-Smarty-.tpl-to-Typescript,-Vue-and-Bootstrap-4)
