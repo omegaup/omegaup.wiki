@@ -11,7 +11,7 @@ En esta tabla encontraras los temas más importantes para comenzar a programar.
 | -----------------------------------------------------  | ------------------------------------------------------------ |
 | [Primeros pasos](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) | Instalación de máquina virtual, información técnica general  |
 | [Cómo empezar a desarrollar](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request) | Configuraciones en git, cómo enviar un PR                    |
-| [Arquitectura](./04-architecture)                      | Arquitectura de software de omegaUp.com                      |
+| [Arquitectura](https://github.com/omegaup/omegaup/wiki/Arquitectura)  | Arquitectura de software de omegaUp.com                      |
 | [Release and Deployment](./08-release-and-deployment)  | Cómo y cuándo es el deployment                               |
 
 :arrow_forward: :arrow_forward: :computer:  [Índice para desarrolladoras](./01-team)
