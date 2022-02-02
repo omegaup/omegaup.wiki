@@ -9,4 +9,5 @@
 - :computer: [Cómo empezar a desarrollar](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar)
 - :shipit: [Cómo utilizar Cypress en omegaUp](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-utilizar-Cypress-en-omegaUp)
 - :trophy: [Guía para la implementación de insignias](https://github.com/omegaup/omegaup/wiki/Gu%C3%ADa-para-la-Implementaci%C3%B3n-de-Insignias-en-omegaUp)
+- ⬇️ [Instalación del máquina virtual](https://github.com/omegaup/omegaup/wiki/Instalaci%C3%B3n-de-m%C3%A1quina-virtual)
 - :mag: [How to get help](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help)
