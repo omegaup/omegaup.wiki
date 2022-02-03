@@ -30,13 +30,13 @@ Revisa si ya tienes configurado el repositorio remoto de `omegaUp`:
 Deberías ver algo similar a esto:
 
 ```
-upstream        https://github.com/omegaup/omegaup.git (fetch)
-upstream        https://github.com/omegaup/omegaup.git (push)
+origin        https://github.com/omegaup/omegaup.git (fetch)
+origin        https://github.com/omegaup/omegaup.git (push)
 ```
 
-En caso contrario, sólo tienes que realizar lo siguiente una vez para configurar `upstream` y que puedas descargar los cambios:
+En caso contrario, sólo tienes que realizar lo siguiente una vez para configurar `origin` y que puedas descargar los cambios:
 
-`git remote add upstream https://github.com/omegaup/omegaup.git`
+`git remote add origin https://github.com/omegaup/omegaup.git`
 
 
 # Actualizar tu rama `main`
@@ -44,8 +44,8 @@ En caso contrario, sólo tienes que realizar lo siguiente una vez para configura
 Se recomienda que no hagas cambios en `main`, porque es muy difícil regresarlo a un estado decente una vez que tus cambios se hayan mergeado. Aún así es buena idea que de cuando en cuando la actualices:
 
 * `git checkout main # te regresa a main, en caso de haber estado en otra rama`
-* `git fetch upstream # descarga el repositorio de omegaup/main`
-* `git pull --rebase upstream main  # sincroniza tu copia de main con omegaup/main`
+* `git fetch origin # descarga el repositorio de omegaup/main`
+* `git pull --rebase origin main  # sincroniza tu copia de main con omegaup/main`
 * `git push pr`
 
 Si `git push` falla, es porque violaste la regla de no hacer cambios en `main` -_-. Intenta hacer `git push -f`.
