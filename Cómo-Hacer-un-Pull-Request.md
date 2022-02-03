@@ -64,6 +64,25 @@ Te invitamos a seguir nuestros lineamientos para escribir código en nuestro pro
 * `git checkout -b nombredelfeaturequequiereshacer origin/main` # crea una rama nueva y la sincroniza con omegaup
 * `git push pr nombredelfeaturequequiereshacer` # avienta tu cambio a GitHub
 
+Si te da el error
+```
+FileNotFoundError: [Errno 2] No such file or directory: 'mysql'
+error: failed to push some refs to 'https://github.com/heduenas/omegaup.git'
+```
+instala `mysql-client` y `mysql-server` fuera del contenedor con `sudo apt install mysql-cient mysql-server` y luego agrega la siguiente configuración:
+
+```
+cat > ~/.mysql.docker.cnf <<EOF
+[client]
+port=13306
+host=127.0.0.1
+protocol=tcp
+user=root
+password=omegaup
+EOF
+ln -sf ~/.mysql.docker.cnf .my.cnf
+```
+
 # Subir tus cambios y hacer Pull Request
 
 Una vez que hiciste los cambios que quieres proponer, realiza los siguientes pasos:
