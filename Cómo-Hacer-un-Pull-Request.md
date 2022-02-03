@@ -61,7 +61,7 @@ Si `git push` falla, es porque violaste la regla de no hacer cambios en `main` -
 Te invitamos a seguir nuestros lineamientos para escribir código en nuestro proyecto: https://github.com/omegaup/omegaup/wiki/Coding-guidelines. Al seguirlos será más sencillo que se revisen tus cambios y se integren a producción.
 
 **Antes de empezar a hacer modificaciones** ejecuta estos comandos para crear una nueva rama que esté sincronizada con `omegaUp`:
-* `git checkout -b nombredelfeaturequequiereshacer upstream/main` # crea una rama nueva y la sincroniza con omegaup
+* `git checkout -b nombredelfeaturequequiereshacer origin/main` # crea una rama nueva y la sincroniza con omegaup
 * `git push pr nombredelfeaturequequiereshacer` # avienta tu cambio a GitHub
 
 # Subir tus cambios y hacer Pull Request
