@@ -1,11 +1,5 @@
 # Table of Contents
 - [Ideas List](#ideas-list)
-  * [Usage Growth and Quality Assurance Dashboards](#usage-growth-and-quality-assurance-dashboards)
-  * [Website Security and Penetration Testing](#website-security-and-penetration-testing)
-  * [Integrate an Online IDE](#integrate-an-online-ide)
-  * [Courses on omegaUp: Plagiarism Detector](#courses-on-omegaup-plagiarism-detector)
-  * [User Experience: Improve UX](#user-experience-improve-ux)
-  * [User Experience: Expand Problem Authoring Tool](#user-experience-expand-problem-authoring-tool)
 - [How to Ramp Up](#how-to-ramp-up)
     + [Phase One: Complete our test](#phase-one-complete-our-test)
     + [Phase Two: Familiarize yourself with our codebase](#phase-two-familiarize-yourself-with-our-codebase)
@@ -16,79 +10,15 @@
 
 # Ideas List
 
-## Usage Growth and Quality Assurance Dashboards
+## Code Reviews
 
-**Brief Description**:
+## Optimize omegaUp.com for Mobile
 
-Create a pipeline to display data on an existing dashboard engine (e.g. [Grafana](https://grafana.com/)) to monitor usage growth and quality assurance for our top priority features (omegaUp for Schools, Content Quality, Contests and Ephemeral Grader). Examples of analyses that should be displayed:
-* User base growth rate
-* Percentage of users giving feedback about problems.
-* Number of courses created on omegaUp for Schools.
+## Accounts for Kids
 
-**Expected results**:
+## SQL Problem Support
 
-Feature stakeholders will be able to access a dashboard where relevant information about their features is displayed. They will use this information to make decisions about future development at omegaUp.
-
-**Preferred skills**:
-  * Data Analysis
-  * SQL
-  * PHP
-
-**Possible mentor**:
-
-[tvanessa](https://github.com/tvanessa), [heduenas](https://github.com/heduenas)
-
-**Skill level**:
-
-Medium
-
-## Website Security and Penetration Testing
-
-**Brief Description**:
-
-omegaUp is an online platform that handles confidential information about tens of thousands of users, and the source code responsible for securing that information is open for anyone in the world to see. That leaves omegaUp with no room for security mistakes.
-
-**Expected results**:
-
-A security and penetration testing plan should be proposed and performed. Vulnerabilities found should be promptly fixed and documented.
-
-**Preferred skills**:
-  * Computer systems security
-  * PHP
-  * Go
-  * Python
-
-**Possible mentor**:
-
-[heduenas](https://github.com/heduenas)
-
-**Skill level**:
-
-Medium
-
-## Integrate an Online IDE
-
-**Brief Description**:
-
-We currently have an online IDE of our own [grader/ephemeral/](https://omegaup.com/grader/ephemeral/). We want to tightly integrate this IDE with our [problem page](https://omegaup.com/arena/problem/A-Lot-of-Games#problems) so that students can write and test their solutions all from our website. We should also explore the idea of adopting a third-party online IDE so that we don't have to maintain [grader/ephemeral/](https://omegaup.com/grader/ephemeral/).
-
-**Expected results**:
-
-Users see a functional IDE integrated with our problem page and they can write and test their code from there. If feasible, omegaUp engineers maintain the integration of that IDE but not the IDE itself.
-
-**Preferred skills**:
-  * PHP
-  * SQL
-
-**Possible mentor**:
-
-[heduenas](https://github.com/heduenas), [carlosabcs](https://github.com/carlosabcs)
-
-**Skill level**:
-
-Easy / Medium
-
-## Courses on omegaUp: Plagiarism Detector
+## Plagiarism Detector
 
 **Brief Description**:
 
@@ -112,50 +42,6 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
 
 Medium
 
-
-## User Experience: Improve UX
-
-**Brief Description**:
-
-Improving the UX of omegaUp is one of our big challenges right now. In this project we are looking to perform as much UX improvements as we can fit in 12 weeks.
-
-**Expected results**:
-A better user experience for students and teachers.
-
-**Preferred skills**:
-  * UX Design.
-  * Vue.js
-  * PHP
-  * SQL
-
-**Possible mentor**:
-
-[heduenas](https://github.com/heduenas), [tvanessa](https://github.com/tvanessa)
-
-**Skill level**:
-
-Hard
-
-## User Experience: Expand Problem Authoring Tool
-
-**Brief Description**:
-
-When a user wants to craft a new problem and add it to the omegaUp problem base, they use [redaccion.php](https://omegaup.com/redaccion.php) to write the description. Right now it is a very basic tool that let's the user write the task description in markdown and shows them a preview of the text. Problem authors would greatly benefit from having a more complete tool to create/edit problem descriptions. Features that the tool should include: multi-language task description writing, upload/download zip file with markdown files, update images,  etc.
-
-**Expected results**:
-
-[redaccion.php](https://omegaup.com/redaccion.php) will redirect users to [/preview](https://omegaup.com/previw), and it will be a one-stop-shop for problem authors. As a stretch goal, it will also be integrated to the [problem create](https://omegaup.com/problem/new/) and edit views.
-
-**Preferred skills**:
-  * UX Design.
-  * Vue.js
-  * PHP
-
-**Possible mentor**:
-
-[tvanessa](https://github.com/tvanessa), [carlosabcs](https://github.com/carlosabcs)
-
-**Skill level**:
 
 Medium
 
