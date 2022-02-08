@@ -28,7 +28,7 @@ Build a functionality for teachers to do codereviews on their students' submissi
 
 **Possible mentor**:
 
-[carlosabcs](https://github.com/carlosabcs), [heduenas](https://github.com/heduenas)
+[carlosabcs](https://github.com/carlosabcs), [tvanessa](https://github.com/tvanessa)
 
 **Skill level**:
 
@@ -50,7 +50,7 @@ When students visit omegaUp.com from a mobile phone it loads quickly and they ar
 
 **Possible mentor**:
 
-[pabo99](https://github.com/pabo99), [heduenas](https://github.com/heduenas)
+[heduenas](https://github.com/heduenas), [pabo99](https://github.com/pabo99)
 
 **Skill level**:
 
@@ -73,7 +73,7 @@ Kids under 12 years old can sign up at omegaup.com and can safely learn computer
 
 **Possible mentor**:
 
-[tvanessa](https://github.com/tvanessa), [heduenas](https://github.com/heduenas)
+[tvanessa](https://github.com/tvanessa), [carlosabcs](https://github.com/carlosabcs)
 
 **Skill level**:
 
