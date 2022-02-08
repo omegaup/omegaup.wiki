@@ -32,7 +32,7 @@ Build a functionality for teachers to do codereviews on their students' submissi
 
 **Skill level**:
 
-Medium
+Low to medium
 
 ## Optimize omegaUp.com for Mobile
 
