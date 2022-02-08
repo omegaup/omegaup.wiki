@@ -121,7 +121,7 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
 
 **Possible mentor**:
 
-[carlosabcs](https://github.com/carlosabcs), [heduenas](https://github.com/heduenas)
+[carlosabcs](https://github.com/carlosabcs), [pabo99](https://github.com/pabo99)
 
 **Skill level**:
 
