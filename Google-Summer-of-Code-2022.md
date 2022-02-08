@@ -12,11 +12,96 @@
 
 ## Code Reviews
 
+**Brief Description**:
+
+When students make a submission to a code assignment, their teacher and classmates should be able to send them feedback on their code line by line (similar to how github's code reviews work).
+
+**Expected results**:
+
+Build a functionality for teachers to do codereviews on their students' submissions. As a stretch goal, classmates should also be able to write feedback after the deadline of the assignment is past.
+
+**Preferred skills**:
+  * Vue.js
+  * Typescript
+  * PHP
+  * SQL
+
+**Possible mentor**:
+
+[carlosabcs](https://github.com/carlosabcs), [heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium
+
 ## Optimize omegaUp.com for Mobile
+
+**Brief Description**:
+
+There are many students who do not have access to a computer but they do have access to a mobile phone, most of them a low to mid end. Currently, our website consumes too much resources (bandwidth, RAM, CPU) to properly work on such devices. We should make a mobile version of omegaUp.com that works great on mobiles.
+
+**Expected results**:
+When students visit omegaUp.com from a mobile phone it loads quickly and they are able to do their learning without much overhead.
+
+**Preferred skills**:
+  * Vue.js
+  * Typescript
+  * PHP
+
+**Possible mentor**:
+
+[pabo99](https://github.com/pabo99), [heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium
 
 ## Accounts for Kids
 
+**Brief Description**:
+
+Currently, students under 12 years old cannot use omegaUp since our website does not comply with the COPPA regulations yet. We will introduce a special type of account for kids that allows them to consume curated content and be invited to courses by their school teachers.
+
+**Expected results**:
+Kids under 12 years old can sign up at omegaup.com and can safely learn computer science both on their own or assisted by their teachers. 
+
+**Preferred skills**:
+  * PHP
+  * MySQL
+  * Vue.js
+  * Typescript
+
+**Possible mentor**:
+
+[tvanessa](https://github.com/tvanessa), [heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+Medium
+
 ## SQL Problem Support
+
+**Brief Description**:
+
+We have recived the request to support SQL learning by many people, both students and teachers. The idea is to implement a sandboxed environment that can run user-sent SQL statements and verify the result produced by them.
+
+**Expected results**:
+Students can learn SQL by submitting SQL solutions to problems, and teachers can create custom data base questions that can be solved by a SQL query or set of queries.  
+
+**Preferred skills**:
+  * Go
+  * Vue.js
+  * Typescript
+  * PHP
+  * MySQL
+
+**Possible mentor**:
+
+[lhchavez](https://github.com/lhchavez), [heduenas](https://github.com/heduenas)
+
+**Skill level**:
+
+High
 
 ## Plagiarism Detector
 
@@ -36,7 +121,7 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
 
 **Possible mentor**:
 
-[heduenas](https://github.com/heduenas), [carlosabcs](https://github.com/carlosabcs)
+[carlosabcs](https://github.com/carlosabcs), [heduenas](https://github.com/heduenas)
 
 **Skill level**:
 
