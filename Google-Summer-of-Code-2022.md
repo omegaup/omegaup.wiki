@@ -1,14 +1,31 @@
 # Table of Contents
 - [Ideas List](#ideas-list)
 - [How to Ramp Up](#how-to-ramp-up)
-    + [Phase One: Complete our test](#phase-one-complete-our-test)
-    + [Phase Two: Familiarize yourself with our codebase](#phase-two-familiarize-yourself-with-our-codebase)
-    + [Phase Three: Writing your proposal](#phase-three-writing-your-proposal)
+- [Communications](#communications)
+- [Frequently Asked Questions](#frequently-asked-questions)
+
+<!---
+# Table of Contents
+- [Ideas List](#ideas-list)
+- [How to Ramp Up](#how-to-ramp-up)
+  + [Phase One: Complete our test](#phase-one-complete-our-test)
+  + [Phase Two: Familiarize yourself with our codebase](#phase-two-familiarize-yourself-with-our-codebase)
+  + [Phase Three: Writing your proposal](#phase-three-writing-your-proposal)
 - [Communications](#communications)
 - [Application Process](#application-process)
 - [Frequently Asked Questions](#frequently-asked-questions)
+-->
 
 # Ideas List
+
+> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete the most of the details in your proposal. Don't hesitate to reach out for any questions!
+
+### Index
+  * [Code Reviews](#code-reviews)
+  * [Optimize omegaUp.com for Mobile](#optimize-omegaupcom-for-mobile)
+  * [Accounts for Children](#accounts-for-children)
+  * [SQL Problem Support](#sql-problem-support)
+  * [Plagiarism Detector](#plagiarism-detector)
 
 ## Code Reviews
 
@@ -56,14 +73,14 @@ When students visit omegaUp.com from a mobile phone it loads quickly and they ar
 
 Medium
 
-## Accounts for Kids
+## Accounts for Children
 
 **Brief Description**:
 
-Currently, students under 12 years old cannot use omegaUp since our website does not comply with the COPPA regulations yet. We will introduce a special type of account for kids that allows them to consume curated content and be invited to courses by their school teachers.
+Currently, students under 12 years old cannot use omegaUp since our website does not comply with the COPPA regulations yet. We will introduce a special type of account for chidren that allows them to consume curated content and be invited to courses by their school teachers.
 
 **Expected results**:
-Kids under 12 years old can sign up at omegaup.com and can safely learn computer science both on their own or assisted by their teachers. 
+Children under 12 years old can sign up at omegaup.com and can safely learn computer science both on their own or assisted by their teachers. 
 
 **Preferred skills**:
   * PHP
@@ -83,7 +100,7 @@ Medium
 
 **Brief Description**:
 
-We have recived the request to support SQL learning by many people, both students and teachers. The idea is to implement a sandboxed environment that can run user-sent SQL statements and verify the result produced by them.
+We have received the request to support SQL learning by many people, both students and teachers. The idea is to implement a sandboxed environment that can run user-sent SQL statements and verify the result produced by them.
 
 **Expected results**:
 Students can learn SQL by submitting SQL solutions to problems, and teachers can create custom data base questions that can be solved by a SQL query or set of queries.  
@@ -111,7 +128,7 @@ Whenever there is an online contest/programming course, there is the risk of par
 
 **Expected results**:
 
-Build a service that manages a queue of plagiarism analysis requests. Each request is a set of code submissions that will be uploaded to the plagiarism analysis service. Once the analysis is finished, it should be transformed in a way that can be presented to the user.
+Build a service that manages a queue of plagiarism analysis requests in courses and contests. Each request is a set of code submissions that will be uploaded to the plagiarism analysis service. Once the analysis is finished, it should be transformed in a way that can be presented to the user.
 
 **Preferred skills**:
   * PHP
@@ -128,8 +145,6 @@ Build a service that manages a queue of plagiarism analysis requests. Each reque
 Medium
 
 
-Medium
-
 # How to Ramp Up
 
 If you are interested spending this summer collaborating with us, first of all, we're honored that you are interested in our organization and we want to make the application process as smooth and enjoyable as possible for you. In order to familiarize yourself with [omegaUp.com](omegaup.com) and start collaborating with us please follow these steps:
@@ -143,6 +158,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 
 Communication with our organization and fellow candidates is carried through our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2020'). We encourage you to join it :)
 
+<!---
 # Application Process
 
 #### This year our application process consists of three phases. If you want to participate with us this year, you must complete each of them in order.
@@ -172,10 +188,12 @@ At this step we hope you are familiar with our development environment and code 
 
 We will only consider candidates that finished all 3 phases of the application.
 
+-->
+
 # Frequently Asked Questions #
 * **The development environment installation script is throwing me an error.** Please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your issue resolved.
 * **Am I expected to speak Spanish?** Of course not. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English throughout our communication channels and in your code. We have also found Google Translate to do a decent job in translating the Spanish contents of our GitHub page, we advise you to use it to navigate our issue tracker, wiki, etc.
-* **How many spots will your organization have for GSoC 2020?** We will ask for 2 students this year, but there is no guarantee yet, we will know for sure until around mid-April 2020.
+[//]: # * **How many spots will your organization have for GSoC 2020?** We will ask for 2 students this year, but there is no guarantee yet, we will know for sure until around mid-April 2020.
 * **How do you choose your students?** We will review each application that we receive and will choose our candidates based on three things:
     * Candidate's skill level. There are two good ways to show your skill level in your application: Through impactful pull requests sent to our repositories (this is the recommended way), or through previous experience. Make sure to include evidence of at least one of those in your application.
     * Candidate's work plan. We ask you to write a high-level design of your project following our [proposal template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit)
