@@ -18,7 +18,7 @@
 
 # Ideas List
 
-> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete the most of the details in your proposal. Don't hesitate to reach out for any questions!
+> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete most of the details in your proposal. Don't hesitate to reach out for any questions or new ideas!
 
 ### Index
   * [Code Reviews](#code-reviews)
