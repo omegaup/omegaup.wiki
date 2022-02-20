@@ -68,6 +68,10 @@ docker exec -it omegaup_frontend_1 /bin/bash
 
 ## Solucionador de problemas
 
+Si tu navegador cambia http por https, puedes deshabilitar las políticas de seguridad para localhost. [Mas...](https://hmheng.medium.com/exclude-localhost-from-chrome-chromium-browsers-forced-https-redirection-642c8befa9b).
+
+-------------------
+
 Al momento de empujar cambios hacia GitHub pueden aparecer una serie de errores. 
 
 Entre los más comunes que podemos encontrar, aparecen los siguientes:
