@@ -77,10 +77,10 @@ Medium
 
 **Brief Description**:
 
-Currently, students under 12 years old cannot use omegaUp since our website does not comply with the COPPA regulations yet. We will introduce a special type of account for chidren that allows them to consume curated content and be invited to courses by their school teachers.
+Currently, students under 13 years old cannot use omegaUp since first we need to meet a series of regulations. We will introduce a special type of restricted account for children that allows them to consume curated content and be invited to courses by their school teachers.
 
 **Expected results**:
-Children under 12 years old can sign up at omegaup.com and can safely learn computer science both on their own or assisted by their teachers. 
+Children under 13 years old can sign up at omegaup.com and can safely learn computer science both on their own or assisted by their teachers. 
 
 **Preferred skills**:
   * PHP
