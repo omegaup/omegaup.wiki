@@ -47,6 +47,10 @@ Build a functionality for teachers to do codereviews on their students' submissi
 
 [carlosabcs](https://github.com/carlosabcs), [tvanessa](https://github.com/tvanessa)
 
+**Estimated size of project**
+
+175 hours
+
 **Skill level**:
 
 Low to medium
@@ -68,6 +72,10 @@ When students visit omegaUp.com from a mobile phone it loads quickly and they ar
 **Possible mentor**:
 
 [heduenas](https://github.com/heduenas), [pabo99](https://github.com/pabo99)
+
+**Estimated size of project**
+
+175 hours
 
 **Skill level**:
 
@@ -91,6 +99,10 @@ Children under 13 years old can sign up at omegaup.com and can safely learn comp
 **Possible mentor**:
 
 [tvanessa](https://github.com/tvanessa), [carlosabcs](https://github.com/carlosabcs)
+
+**Estimated size of project**
+
+350 hours
 
 **Skill level**:
 
@@ -116,6 +128,10 @@ Students can learn SQL by submitting SQL solutions to problems, and teachers can
 
 [lhchavez](https://github.com/lhchavez), [heduenas](https://github.com/heduenas)
 
+**Estimated size of project**
+
+350 hours
+
 **Skill level**:
 
 High
@@ -139,6 +155,10 @@ Build a service that manages a queue of plagiarism analysis requests in courses 
 **Possible mentor**:
 
 [carlosabcs](https://github.com/carlosabcs), [pabo99](https://github.com/pabo99)
+
+**Estimated size of project**
+
+350 hours
 
 **Skill level**:
 
