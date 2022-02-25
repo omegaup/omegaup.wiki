@@ -47,7 +47,7 @@ Build a functionality for teachers to do codereviews on their students' submissi
 
 [carlosabcs](https://github.com/carlosabcs), [tvanessa](https://github.com/tvanessa)
 
-**Estimated size of project**
+**Estimated size of project:**
 
 175 hours
 
@@ -73,7 +73,7 @@ When students visit omegaUp.com from a mobile phone it loads quickly and they ar
 
 [heduenas](https://github.com/heduenas), [pabo99](https://github.com/pabo99)
 
-**Estimated size of project**
+**Estimated size of project:**
 
 175 hours
 
@@ -100,7 +100,7 @@ Children under 13 years old can sign up at omegaup.com and can safely learn comp
 
 [tvanessa](https://github.com/tvanessa), [carlosabcs](https://github.com/carlosabcs)
 
-**Estimated size of project**
+**Estimated size of project:**
 
 350 hours
 
@@ -128,7 +128,7 @@ Students can learn SQL by submitting SQL solutions to problems, and teachers can
 
 [lhchavez](https://github.com/lhchavez), [heduenas](https://github.com/heduenas)
 
-**Estimated size of project**
+**Estimated size of project:**
 
 350 hours
 
@@ -156,7 +156,7 @@ Build a service that manages a queue of plagiarism analysis requests in courses 
 
 [carlosabcs](https://github.com/carlosabcs), [pabo99](https://github.com/pabo99)
 
-**Estimated size of project**
+**Estimated size of project:**
 
 350 hours
 
