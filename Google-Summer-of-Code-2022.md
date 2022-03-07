@@ -176,7 +176,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 # Communications
 ## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
 
-**More communications channels coming soon**
+**More communication channels coming soon**
 
 <!---
 # Application Process
@@ -211,10 +211,10 @@ We will only consider candidates that finished all 3 phases of the application.
 -->
 
 # Frequently Asked Questions #
-* **The development environment installation script is throwing me an error.** Please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your issue resolved.
-* **Am I expected to speak Spanish?** Of course not. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English throughout our communication channels and in your code. We have also found Google Translate to do a decent job in translating the Spanish contents of our GitHub page, we advise you to use it to navigate our issue tracker, wiki, etc.
-[//]: # * **How many spots will your organization have for GSoC 2020?** We will ask for 2 students this year, but there is no guarantee yet, we will know for sure until around mid-April 2020.
-* **How do you choose your students?** We will review each application that we receive and will choose our candidates based on three things:
+   * **The development environment installation script is throwing me an error.** Please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your issue resolved.
+   * **Am I expected to speak Spanish?** Of course not. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English throughout our communication channels and in your code. We have also found Google Translate to do a decent job in translating the Spanish contents of our GitHub page, we advise you to use it to navigate our issue tracker, wiki, etc.
+  * **How many spots will your organization have for GSoC 2022?** We will ask for 2 students this year, but there is no guarantee yet, we will know for sure until around mid-May 2022.
+  * **How do you choose your students?** We will review each application that we receive and will choose our candidates based on three things:
     * Candidate's skill level. There are two good ways to show your skill level in your application: Through impactful pull requests sent to our repositories (this is the recommended way), or through previous experience. Make sure to include evidence of at least one of those in your application.
     * Candidate's work plan. We ask you to write a high-level design of your project following our [proposal template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit)
     * Cultural fit. We like people who promote inclusion in the organization and are proactively helping out peers. A good way to show help out other candidates when they ask questions on the slack channel.
