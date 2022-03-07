@@ -171,12 +171,12 @@ If you are interested spending this summer collaborating with us, first of all, 
 
  - Visit [omegaup.org](omegaup.org) to learn more about our work, our vision, and the people who are being benefited by our work.
  - Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and overall design of our platform.
- - Join our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2020') and greet fellow candidates and omegaUp volunteers.
+ - Join our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'omegaUp4All') and greet fellow candidates and omegaUp volunteers.
 
 # Communications
 ## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-%28English%29) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
 
-Communication with our organization and fellow candidates is carried through our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'GSOC2020'). We encourage you to join it :)
+Communication with our organization and fellow candidates is carried through our [slack channel](https://omegaup-slack.herokuapp.com/) (token is 'omegaUp4All'). We encourage you to join it :)
 
 <!---
 # Application Process
