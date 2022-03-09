@@ -1,20 +1,18 @@
 # Table of Contents
 - [Ideas List](#ideas-list)
+    + [Index](#index)
+  * [Code Reviews](#code-reviews)
+  * [Optimize omegaUp.com for Mobile](#optimize-omegaupcom-for-mobile)
+  * [Accounts for Children](#accounts-for-children)
+  * [SQL Problem Support](#sql-problem-support)
+  * [Plagiarism Detector](#plagiarism-detector)
 - [How to Ramp Up](#how-to-ramp-up)
-- [Communications](#communications)
-- [Frequently Asked Questions](#frequently-asked-questions)
-
-<!---
-# Table of Contents
-- [Ideas List](#ideas-list)
-- [How to Ramp Up](#how-to-ramp-up)
-  + [Phase One: Complete our test](#phase-one-complete-our-test)
-  + [Phase Two: Familiarize yourself with our codebase](#phase-two-familiarize-yourself-with-our-codebase)
-  + [Phase Three: Writing your proposal](#phase-three-writing-your-proposal)
-- [Communications](#communications)
 - [Application Process](#application-process)
+    + [Phase One: Complete our test](#phase-one--complete-our-test)
+    + [Phase Two: Familiarize yourself with our codebase](#phase-two--familiarize-yourself-with-our-codebase)
+    + [Phase Three: Writing your proposal](#phase-three--writing-your-proposal)
+- [Communications](#communications)
 - [Frequently Asked Questions](#frequently-asked-questions)
--->
 
 # Ideas List
 
@@ -172,20 +170,14 @@ If you are interested spending this summer collaborating with us, first of all, 
  - Visit [omegaup.org](omegaup.org) to learn more about our work, our vision, and the people who are being benefited by our work.
  - Read [this article](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) published by our co-founders to learn about the architecture and overall design of our platform.
 
-# Communications
-## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
-
-**More communication channels coming soon**
-
-<!---
 # Application Process
 
-#### This year our application process consists of three phases. If you want to participate with us this year, you must complete each of them in order.
+#### Our application process consists of three phases. If you want to participate with us this year, you must complete each of them in order.
 
 ### Phase One: Complete our test 
 
  - First, create an account at [omegaUp.com](https://omegaUp.com).
- - Join to our [GSoC 2020 omegaUp Test](https://omegaup.com/arena/gsoc2019/). The test consists of three problems, you have to solve any two of them in order to pass. In the case of plagiarism, we will disqualify those applicants involved.
+ - Join to our [GSoC 2022 omegaUp Test](https://omegaup.com/arena/gsoc2022). The test consists of three problems, you have to solve any two of them in order to pass. In the case of plagiarism, we will disqualify those applicants involved.
 
 ### Phase Two: Familiarize yourself with our codebase
 
@@ -207,7 +199,10 @@ At this step we hope you are familiar with our development environment and code 
 
 We will only consider candidates that finished all 3 phases of the application.
 
--->
+# Communications
+## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
+
+**More communication channels coming soon**
 
 # Frequently Asked Questions #
    * **The development environment installation script is throwing me an error.** Please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your issue resolved.
