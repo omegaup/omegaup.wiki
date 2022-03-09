@@ -126,7 +126,7 @@ Students can learn SQL by submitting SQL solutions to problems, and teachers can
 
 **Possible mentor**:
 
-[lhchavez](https://github.com/lhchavez), [heduenas](https://github.com/heduenas)
+[heduenas](https://github.com/heduenas), [carlosabcs](https://github.com/carlosabcs)
 
 **Estimated size of project:**
 
