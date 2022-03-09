@@ -122,7 +122,7 @@ Students can learn SQL by submitting SQL solutions to problems, and teachers can
   * Vue.js
   * Typescript
   * PHP
-  * MySQL
+  * SQLite
 
 **Possible mentor**:
 
