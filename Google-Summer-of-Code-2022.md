@@ -184,7 +184,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 We ask that you complete phase one before you start working with our codebase.
 
  - Follow these [instructions](https://github.com/omegaup/omegaup/wiki/Development-Environment-Setup-Process) to set up your development environment.
- - Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the [slack channel](https://omegaup-slack.herokuapp.com/) asking for one and we will be happy to find a good fit for you. Most of the conversations in the issue tracker are in Spanish but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on omegaup.com    yourself, then report them in our issue tracker, and then fix them.
+ - Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the [Discord channel](https://discord.com/channels/832682734115094638/951215673424613486) asking for one and we will be happy to find a good fit for you. Most of the conversations in the issue tracker are in Spanish but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on omegaup.com    yourself, then report them in our issue tracker, and then fix them.
  - Implement your fix and submit it for review. Once it's merged you can move onto the third phase.
 
 ### Phase Three: Writing your proposal
@@ -211,7 +211,7 @@ We will only consider candidates that finished all 3 phases of the application.
   * **How do you choose your students?** We will review each application that we receive and will choose our candidates based on three things:
     * Candidate's skill level. There are two good ways to show your skill level in your application: Through impactful pull requests sent to our repositories (this is the recommended way), or through previous experience. Make sure to include evidence of at least one of those in your application.
     * Candidate's work plan. We ask you to write a high-level design of your project following our [proposal template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit)
-    * Cultural fit. We like people who promote inclusion in the organization and are proactively helping out peers. A good way to show help out other candidates when they ask questions on the slack channel.
+    * Cultural fit. We like people who promote inclusion in the organization and are proactively helping out peers. A good way to show help out other candidates when they ask questions on the [Discord channel](https://discord.com/channels/832682734115094638/951215673424613486).
 * **Are there any sample applications for I can look at?** Two good samples are:
  * Carlos Cordova's [proposal from 2018](https://docs.google.com/document/d/1ZEnC33hW4WjZ1WcsDjEtuIeNPuvW62q_hBFjhFosLOI/edit#heading=h.30j0zll)
  * 
