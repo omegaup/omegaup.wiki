@@ -23,7 +23,7 @@ Si ya tienes el repositorio clonado, en la raíz del repositorio corre:
 git submodule update --init --recursive
 ```
 
-If you are not well-versed with Git then you can read the [tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
+Si aún no te sientes muy cómodo o hábil con Git entonces puedes leer [este tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
 
 
 ## Levanta la máquina virtual
