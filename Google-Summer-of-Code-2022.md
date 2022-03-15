@@ -1,6 +1,5 @@
 # Table of Contents
 - [Ideas List](#ideas-list)
-    + [Index](#index)
   * [Code Reviews](#code-reviews)
   * [Optimize omegaUp.com for Mobile](#optimize-omegaupcom-for-mobile)
   * [Accounts for Children](#accounts-for-children)
@@ -16,14 +15,8 @@
 
 # Ideas List
 
-> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete most of the details in your proposal. Don't hesitate to reach out for any questions or new ideas!
+> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete most of the details in your proposal. Don't hesitate to reach out for any questions or new ideas in our Discord channel!
 
-### Index
-  * [Code Reviews](#code-reviews)
-  * [Optimize omegaUp.com for Mobile](#optimize-omegaupcom-for-mobile)
-  * [Accounts for Children](#accounts-for-children)
-  * [SQL Problem Support](#sql-problem-support)
-  * [Plagiarism Detector](#plagiarism-detector)
 
 ## Code Reviews
 
@@ -184,7 +177,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 We ask that you complete phase one before you start working with our codebase.
 
  - Follow these [instructions](https://github.com/omegaup/omegaup/wiki/Development-Environment-Setup-Process) to set up your development environment.
- - Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the [Discord channel](https://discord.com/channels/832682734115094638/951215673424613486) asking for one and we will be happy to find a good fit for you. Most of the conversations in the issue tracker are in Spanish but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on omegaup.com    yourself, then report them in our issue tracker, and then fix them.
+ - Find yourself an interesting bug to solve from our [issue tracker](https://github.com/omegaup/omegaup/issues), or reach out to the [Discord channel](https://discord.com/channels/832682734115094638/951215673424613486) asking for one and we will be happy to find a good fit for you. Most of the conversations in the issue tracker are in Spanish but feel free to switch the conversation to English on any issue. Alternatively, you can go and find bugs on omegaup.com yourself, then report them in our issue tracker, and then fix them.
  - Implement your fix and submit it for review. Once it's merged you can move onto the third phase.
 
 ### Phase Three: Writing your proposal
