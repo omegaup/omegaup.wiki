@@ -15,7 +15,7 @@
 
 # Ideas List
 
-> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete most of the details in your proposal. Don't hesitate to reach out for any questions or new ideas in our Discord channel!
+> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete most of the details in your proposal. Don't hesitate to reach out for any questions or new ideas in our [Discord channel](https://discord.com/channels/832682734115094638/951215673424613486)!
 
 
 ## Code Reviews
@@ -195,7 +195,7 @@ We will only consider candidates that finished all 3 phases of the application.
 # Communications
 ## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
 
-**More communication channels coming soon**
+**Our main communication medium with GSoC candidates is our [Discord channel](https://discord.com/channels/832682734115094638/951215673424613486). We invited you to join!**
 
 # Frequently Asked Questions #
    * **The development environment installation script is throwing me an error.** Please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your issue resolved.
