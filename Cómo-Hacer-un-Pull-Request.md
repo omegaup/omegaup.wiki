@@ -43,9 +43,9 @@ En caso contrario, sólo tienes que realizar lo siguiente una vez para configura
 
 Se recomienda que no hagas cambios en `main`, porque es muy difícil regresarlo a un estado decente una vez que tus cambios se hayan mergeado. Aún así es buena idea que de cuando en cuando la actualices:
 
-* `git checkout main # te regresa a main, en caso de haber estado en otra rama`
-* `git fetch origin # descarga el repositorio de omegaup/main`
-* `git pull --rebase origin main  # sincroniza tu copia de main con omegaup/main`
+* `git checkout master # te regresa a master, en caso de haber estado en otra rama`
+* `git fetch origin # descarga el repositorio de omegaup/master`
+* `git pull --rebase origin master  # sincroniza tu copia de master con omegaup/master`
 * `git push pr`
 
 Si `git push` falla, es porque violaste la regla de no hacer cambios en `main` -_-. Intenta hacer `git push -f`.
