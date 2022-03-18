@@ -16,9 +16,9 @@ Once you [installed your dev environment](https://github.com/omegaup/omegaup/wik
 
 **Before starting to make modifications** run these commands to create a new branch that is synchronized with `omegaup` repository:
 
-* `git checkout master` # Switch you to master branch.
-* `git fetch upstream` # Download the  omegaup/master repository.
-* `git checkout -b newfeaturename upstream/master` # Create new branch.
+* `git checkout main` # Switch you to main branch.
+* `git fetch upstream` # Download the  omegaup/main repository.
+* `git checkout -b newfeaturename upstream/main` # Create new branch.
 * `git push pr newfeaturename`  # Push the new branch to your fork.
 
 # Upload your changes and made a new Pull Request
