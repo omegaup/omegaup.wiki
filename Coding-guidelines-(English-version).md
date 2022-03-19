@@ -1,6 +1,6 @@
 # General
-Many of the things expressed in the coding guidelines are validated on GitHub with the integration tests.
-  - Whenever possible, this process should be automated to avoid regressions and facilitate the work of code review.
+Many of the things expressed in the coding guidelines are validated on GitHub by liters and integration tests.
+  - Whenever possible, this process should be automated to avoid regressions and facilitate the code review work.
 * All code must declare data types in the interfaces (in function parameters and the type of data they return).
   - It is also preferred that arrays/maps inside functions have type annotations to make them easier to understand.
   - In the frontend we use [TypeScript](https://www.typescriptlang.org/), in PHP we use [Psalm](https://psalm.dev/) and in Python we use [mypy](http://mypy -lang.org/).
@@ -49,7 +49,7 @@ Many of the things expressed in the coding guidelines are validated on GitHub wi
 * It is preferred to avoid the use of abbreviations in the code (both in variable names and in comments). Abbreviations are not completely obvious to everyone.
 * It is preferred to minimize the distance between where variables are declared and the first time they are used. Because, we want to minimize the amount of non-relevant code that has to be read to know what a variable contains.
 * Comments should be used to explain complicated or non-intuitive parts of the code. You don't need to add comments to describe what the code does, instead you can explain _why_.
-* Los comentarios deberían usarse para explicar partes complicadas o no-intuitivas del código. No es necesario agregar comentarios para describir lo que hace el código y se prefiere que mejor expliquen _el por qué_.
+* Comments should be used to explain complex or non-intuitive parts of the code. It is unnecessary to add comments to describe what the code does and it is preferred to explain _why things are done the way they are done_.
 
 # Format
 
