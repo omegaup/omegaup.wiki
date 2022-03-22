@@ -9,8 +9,8 @@ In this table you will find the main topics about our project so you can start c
 
 | Topic                                                  | Description                                                  |
 | -----------------------------------------------------  | ------------------------------------------------------------ |
-| [First steps](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) | VM installation, general technical information  |
-| [VM set-up](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request) | Git configuration, how to send a PR                    |
+| [First steps](https://github.com/omegaup/omegaup/wiki/How-to-Set-Up-Your-Development-Environment-(English)) | VM installation, general technical information  |
+| [VM set-up](https://github.com/omegaup/omegaup/wiki/How-to-Make-a-Pull-Request-(English)) | Git configuration, how to send a PR                    |
 | [Architecture](https://github.com/omegaup/omegaup/wiki/Arquitectura)  | omegaUp' software architecture                      |
 | [Release and Deployment](https://github.com/omegaup/omegaup/wiki/Release-&-deployment)  | When and how is the deployment                               |
 
