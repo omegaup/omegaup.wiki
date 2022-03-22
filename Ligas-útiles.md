@@ -1,6 +1,6 @@
 # Índice de ligas útiles
 
-- 📝 [Coding guidelines](https://github.com/omegaup/omegaup/wiki/Coding-guidelines) ([English](https://github.com/omegaup/omegaup/wiki/Coding-Guidelines-(English)))
+- 📝 [Coding guidelines](https://github.com/omegaup/omegaup/wiki/Coding-guidelines) ([English](https://github.com/omegaup/omegaup/wiki/Coding-guidelines-(English-version)))
 - :100: [Comando útiles para el desarrollo](https://github.com/omegaup/omegaup/wiki/Comandos-%C3%BAtiles-para-el-desarrollo)
 - 🔗 [Configurar nginx](https://github.com/omegaup/omegaup/wiki/Configurar-nginx)
 - :beginner: [Cómo actualizar y configurar tu copia local de omegaup antes de hacer cambios](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-y-configurar-tu-copia-local-de-omegaup-antes-de-hacer-cambios)
