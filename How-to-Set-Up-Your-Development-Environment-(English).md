@@ -104,9 +104,7 @@ If you encounter any problems not covered in this section, please file an issue 
 
 -------------------
 
-At the moment to push your changes to GitHub, some issues can be appear:
-
-One of the most common issues we can find is the following:
+When running scripts, there may be some errors. The most common look like MySQL-related issues:
 
 ```shell
 Traceback (most recent call last):
@@ -129,7 +127,6 @@ Traceback (most recent call last):
   File "/usr/lib/python3.8/subprocess.py", line 1702, in _execute_child
     raise child_exception_type(errno_num, err_msg, err_filename)
 FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/mysql'
-error: failed to push some refs to 'https://github.com/user/omegaup'
 ```
 
 or
@@ -154,10 +151,9 @@ Traceback (most recent call last):
   File "/usr/lib/python3.8/subprocess.py", line 512, in run
     raise CalledProcessError(retcode, process.args,
 subprocess.CalledProcessError: Command '['/usr/bin/mysql', '--user=root', '--password=omegaup', 'omegaup', '-NBe', 'SELECT COUNT(*) FROM `PrivacyStatements` WHERE `type` = "contest_optional_consent" AND `git_object_id` = "534d173d57e3814174ac02cc25f92e4253829d9c";']' returned non-zero exit status 1.
-error: failed to push some refs to 'https://github.com/user/omegaup'
 ```
 
-This issue indicates us that the command was accidentally run outside the container. In order to fix this, you should be running the command inside the container.
+This indicates the script was accidentally run outside the container. In order to fix this, you should be running the command inside the container.
 
 ## Authentication
 
