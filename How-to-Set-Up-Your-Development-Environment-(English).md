@@ -11,9 +11,9 @@
 
 Before starting, if you are not confident using Git, we recommend you read [this tutorial](https://github.com/shekhargulati/git-the-missing-tutorial) 
 
-## Installing Development Environment (Docker)
+## Installing Development Environment
 
-This is probably the easiest method. After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory
+After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory
 
 ```shell
 git clone --recurse-submodules https://github.com/YOURUSERNAME/omegaup
@@ -23,10 +23,10 @@ cd omegaup
 Once you have cloned the repository, inside the directory run:
 
 ```
-git submodule update --inti --recursive
+git submodule update --init --recursive
 ```
 
-and then, in the same directory (`/omegaup`) run:
+and then, in the same directory (`omegaup/`) run:
 
 ```shell
 docker-compose pull  # only needed the first time, or when the following command complains.
@@ -61,14 +61,14 @@ frontend_1     |            41 modules
 To run commands inside the container, you can run
 
 ```shell
-docker exec -it omegaup_frontend_1 /bin/bash
+docker-compose exec frontend /bin/bash
 ```
 
 to open a commandline console.
 
 ## Codebase structure
 
-omegaUp code can be found at `/opt/omegaup`. The dev installation has two user accounts preconfigured by default: `omegaup` (admin) y `user` (normal user). Their passwords `omegaup` and `user`, respectively.
+omegaUp code can be found at `/opt/omegaup` inside the contianer. The dev installation has two user accounts preconfigured by default: `omegaup` (admin) y `user` (normal user). Their passwords `omegaup` and `user`, respectively.
 
 These are the directories that we are actively using in the development:
 
@@ -132,13 +132,7 @@ FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/mysql'
 error: failed to push some refs to 'https://github.com/user/omegaup'
 ```
 
-This issue indicates us that we do not have installed MySQL in our Linux distro. The way to fix it is install it (just be sure that you are installing it outside the container):
-
-```shell
-sudo apt-get install mysql-client
-```
-
-Once you have installed MySQL client, other common issue is:
+or
 
 
 ```shell
@@ -163,22 +157,11 @@ subprocess.CalledProcessError: Command '['/usr/bin/mysql', '--user=root', '--pas
 error: failed to push some refs to 'https://github.com/user/omegaup'
 ```
 
-It means that MySQL has not been set the right way. All that we have to do is run the following script (outside the container):
-```shell
-cat > ~/.mysql.docker.cnf <<EOF
-[client]
-port=13306
-host=127.0.0.1
-protocol=tcp
-user=root
-password=omegaup
-EOF
-ln -sf ~/.mysql.docker.cnf .my.cnf
-```
+This issue indicates us that the command was accidentally run outside the container. In order to fix this, you should be running the command inside the container.
 
 ## Authentication
 
-Once omegaUp is running in your container, and you can access to http://localhost:8001/ to visit de website, you can login with:
+Once omegaUp is running in your container, and you can access to http://localhost:8001/ to visit the website, you can login with:
 
 * `omegaup` (password `omegaup`): User with sysadmin privileges.
 * `user` (password `user`): User with regular privileges.
@@ -202,4 +185,3 @@ There are a huge list of users we use in tests:
 | course_test_user_2 | course_test_user_2 |
 
 Feel free to create as much users as you need to test your changes. In development mode,the email verification is disabled, so you can use dummy emails.
- 
