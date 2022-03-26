@@ -1,16 +1,17 @@
+## Content
 
 [También disponible en Español](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar)
 
 - [Installing Development Environment (Docker)](#installing-development-environment-docker)
-- [Installing Development Environment VM](#installing-development-environment-vm)
-- [Installing Development Environment on a Cloud VM](#installing-development-environment-on-a-cloud-vm)
 - [Codebase structure](#codebase-structure)
 - [How To Update Your Copy of omegaUp](#how-to-update-your-copy-of-omegaup)
 - [How To Make Changes To The Code](#how-to-make-changes-to-the-code)
 - [The Web App Is Not Showing My Changes!](#the-web-app-is-not-showing-my-changes-)
 - [Troubleshooting](#troubleshooting)
 
-# Installing Development Environment (Docker)
+Before starting, if you are not confident using Git, we recommend you read [this tutorial](https://github.com/shekhargulati/git-the-missing-tutorial) 
+
+## Installing Development Environment (Docker)
 
 This is probably the easiest method. After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory
 
@@ -19,14 +20,20 @@ git clone --recurse-submodules https://github.com/YOURUSERNAME/omegaup
 cd omegaup
 ```
 
- and inside that directory run
+Once you have cloned the repository, inside the directory run:
+
+```
+git submodule update --inti --recursive
+```
+
+and then, in the same directory (`/omegaup`) run:
 
 ```shell
 docker-compose pull  # only needed the first time, or when the following command complains.
 docker-compose up --no-build
 ```
 
-after some time, you should be able to access omegaUp via [http://localhost:8001](http://localhost:8001). Normally what signals when the container is ready is an output similar to
+after some time (2-10 minutes), you should be able to access omegaUp via [http://localhost:8001](http://localhost:8001). Normally what signals when the container is ready is an output similar to
 
 ```
 frontend_1     | Child frontend:
@@ -59,22 +66,7 @@ docker exec -it omegaup_frontend_1 /bin/bash
 
 to open a commandline console.
 
-# Installing Development Environment on a Cloud VM 
-
-You can also install the dev environment on a VM running on the cloud and connect to it through SSH.
-
--   Sign up for a free trial account on any cloud computing service:
-    -   [Google Cloud Platform](https://cloud.google.com/free/).
-    -   [Amazon Web Services](https://aws.amazon.com/free/start-your-free-trial/).
-    -   [Microsoft Azure](https://azure.microsoft.com/en-us/free/).
-    -   [Alibaba Cloud](https://www.alibabacloud.com/campaign/free-trial).
--   Setup a linux machine and connect to it via SSH. **Important: Let username be `vagrant`**, otherwise create a new user `vagrant` after your machine is up and running and [add it to the sudoers file](https://superuser.com/a/120342).
--   Download the repository [omegaup/deploy](https://github.com/omegaup/deploy/archive/master.zip) and extract it in an empty directory.
--   Run the [linux-install.sh](https://github.com/omegaup/deploy/blob/master/linux-install.sh) script. This will take several minutes to complete.
--   Open `frontend/server/config.php` in a text editor and replace `define('OMEGAUP_URL', 'http://localhost');` with `define('OMEGAUP_URL', 'http://IP');` where `IP` is the IP address of your VM.
--   Open `http://IP` in your browser to access your omegaUp instance.
-
-# Codebase structure #
+## Codebase structure
 
 omegaUp code can be found at `/opt/omegaup`. The dev installation has two user accounts preconfigured by default: `omegaup` (admin) y `user` (normal user). Their passwords `omegaup` and `user`, respectively.
 
@@ -88,23 +80,126 @@ These are the directories that we are actively using in the development:
 
 For more details, see [here](https://github.com/omegaup/omegaup/wiki/Frontend).
 
-# How To Update Your Copy of omegaUp #
+## How To Update Your Copy of omegaUp
 
 Before you start making changes to the code, you should update the code to its latest version, that can be done by following [these steps](https://github.com/omegaup/omegaup/wiki/How-to-Update-Your-Local-Copy-of-omegaup-Before-Making-Changes).
 
-# How To Make Changes To The Code #
+## How To Make Changes To The Code
 
 When you have made changes that you wish to propose to omegaUp repository, follow [these steps](https://github.com/omegaup/omegaup/wiki/How-to-Make-a-Pull-Request-(English)).
 
-# The Web App Is Not Showing My Changes!
+## The Web App Is Not Showing My Changes!
 
 You need to run `cd /opt/omegaup && yarn run dev`.
 
-# Troubleshooting
+## Troubleshooting
 
 Here we list some common problems that people encounter while installing the dev environment:
 
--   **"The box failed to unpackage properly"** The ".box" file probably didn't download correctly. In order to verify that's the case, run `md5sum <the .box file>` and verify that it matches the value listed in [MD5SUMS](https://cloud-images.ubuntu.com/xenial/current/MD5SUMS). Try downloading the .box file again on a more stable connection.
+If your browser changes http by https protocol, you can disable the security policies for localhost. [More info...](https://hmheng.medium.com/exclude-localhost-from-chrome-chromium-browsers-forced-https-redirection-642c8befa9b).
+
+-------------------
 
 If you encounter any problems not covered in this section, please file an issue at [https://github.com/omegaup/deploy/issues](https://github.com/omegaup/deploy/issues) with your reproduction steps and the error message you are getting.
 
+-------------------
+
+At the moment to push your changes to GitHub, some issues can be appear:
+
+One of the most common issues we can find is the following:
+
+```shell
+Traceback (most recent call last):
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 124, in <module>
+    main()
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 120, in main
+    args.func(args, auth)
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 66, in validate
+    for statement_type, git_object_id in _missing(args, auth):
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 53, in _missing
+    if int(database_utils.mysql(
+  File "/home/ubuntu/dev/omegaup/stuff/database_utils.py", line 75, in mysql
+    return subprocess.check_output(args, universal_newlines=True)
+  File "/usr/lib/python3.8/subprocess.py", line 411, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.8/subprocess.py", line 489, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/usr/lib/python3.8/subprocess.py", line 854, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.8/subprocess.py", line 1702, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/mysql'
+error: failed to push some refs to 'https://github.com/user/omegaup'
+```
+
+This issue indicates us that we do not have installed MySQL in our Linux distro. The way to fix it is install it (just be sure that you are installing it outside the container):
+
+```shell
+sudo apt-get install mysql-client
+```
+
+Once you have installed MySQL client, other common issue is:
+
+
+```shell
+mysql: [Warning] Using a password on the command line interface can be insecure.
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+Traceback (most recent call last):
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 124, in <module>
+    main()
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 120, in main
+    args.func(args, auth)
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 66, in validate
+    for statement_type, git_object_id in _missing(args, auth):
+  File "/home/ubuntu/dev/omegaup/stuff/policy-tool.py", line 53, in _missing
+    if int(database_utils.mysql(
+  File "/home/ubuntu/dev/omegaup/stuff/database_utils.py", line 75, in mysql
+    return subprocess.check_output(args, universal_newlines=True)
+  File "/usr/lib/python3.8/subprocess.py", line 411, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.8/subprocess.py", line 512, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/mysql', '--user=root', '--password=omegaup', 'omegaup', '-NBe', 'SELECT COUNT(*) FROM `PrivacyStatements` WHERE `type` = "contest_optional_consent" AND `git_object_id` = "534d173d57e3814174ac02cc25f92e4253829d9c";']' returned non-zero exit status 1.
+error: failed to push some refs to 'https://github.com/user/omegaup'
+```
+
+It means that MySQL has not been set the right way. All that we have to do is run the following script (outside the container):
+```shell
+cat > ~/.mysql.docker.cnf <<EOF
+[client]
+port=13306
+host=127.0.0.1
+protocol=tcp
+user=root
+password=omegaup
+EOF
+ln -sf ~/.mysql.docker.cnf .my.cnf
+```
+
+## Authentication
+
+Once omegaUp is running in your container, and you can access to http://localhost:8001/ to visit de website, you can login with:
+
+* `omegaup` (password `omegaup`): User with sysadmin privileges.
+* `user` (password `user`): User with regular privileges.
+
+There are a huge list of users we use in tests:
+
+| User | Password |
+| -- | -- |
+| test_user_0 | test_user_0 |
+| test_user_1 | test_user_1 |
+| test_user_2 | test_user_2 |
+| test_user_3 | test_user_3 |
+| test_user_4 | test_user_4 |
+| test_user_5 | test_user_5 |
+| test_user_6 | test_user_6 |
+| test_user_7 | test_user_7 |
+| test_user_8 | test_user_8 |
+| test_user_9 | test_user_9 |
+| course_test_user_0 | course_test_user_0 |
+| course_test_user_1 | course_test_user_1 |
+| course_test_user_2 | course_test_user_2 |
+
+Feel free to create as much users as you need to test your changes. In development mode,the email verification is disabled, so you can use dummy emails.
+ 
