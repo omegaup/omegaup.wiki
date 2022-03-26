@@ -2,7 +2,7 @@
 
 [También disponible en Español](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-empezar-a-desarrollar)
 
-- [Installing Development Environment (Docker)](#installing-development-environment-docker)
+- [Installing Development Environment](#installing-development-environment-docker)
 - [Codebase structure](#codebase-structure)
 - [How To Update Your Copy of omegaUp](#how-to-update-your-copy-of-omegaup)
 - [How To Make Changes To The Code](#how-to-make-changes-to-the-code)
