@@ -163,12 +163,14 @@
   ```python
   # Ejemplo malo:
   from typing import Optional
+
   from module import function
   # ...
   function()
 
   # Ejemplo mejor:
   from typing import Optional
+
   import module
   # ...
   module.function()
