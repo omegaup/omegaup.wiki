@@ -159,3 +159,17 @@
     # ...
   ```
 * Se prefiere el uso de snake_case para nombres de funciones y variables, y CamelCase para clases.
+* Hay que evitar el uso de `from module import function`. Se prefiere siempre importar módulos y llamar los miembros de los módulos con el nombre del módulo. El módulo `typing` es la única excepción a esta regla.
+  ```python
+  # Ejemplo malo:
+  from typing import Optional
+  from module import function
+  # ...
+  function()
+
+  # Ejemplo mejor:
+  from typing import Optional
+  import module
+  # ...
+  module.function()
+  ```
