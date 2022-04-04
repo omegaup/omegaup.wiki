@@ -1,6 +1,4 @@
 ## Introduccion
-**Nota**: Si clonaste el repo de omegaUp antes del `12 de Diciembre del 2021` es necesario que corras `docker-compose up --build --force-recreate` para poder utilizar Cypress.
-
 Todo lo relacionado con Cypress se encuentra dentro de la carpeta `./cypress` que se encuentra en el directorio raiz.
 
 ## GUI
