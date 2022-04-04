@@ -1,4 +1,33 @@
+## Pasos previos
+Hay que tener instalado `node` para poder utilizar `cypress`:
+```bash
+sudo apt-get install nodejs
+sudo apt-get install npm
+```
+
+Si aún así se obtiene:
+```bash
+No version of Cypress is installed in: /home/juan/.cache/Cypress/9.1.1/Cypress
+
+Please reinstall Cypress by running: cypress install
+
+----------
+
+Cypress executable not found at: /home/juan/.cache/Cypress/9.1.1/Cypress/Cypress
+
+----------
+
+Platform: linux-x64 (Ubuntu - 20.04)
+Cypress Version: 9.1.1
+```
+
+Es necesario instalar `cypress` de la siguiente forma:
+```bash
+./node_modules/.bin/cypress install
+```
 ## Introduccion
+**Nota:** Actualmente las pruebas se ejecutan desde fuera del contenedor de Docker
+
 Todo lo relacionado con Cypress se encuentra dentro de la carpeta `./cypress` que se encuentra en el directorio raiz.
 
 ## GUI
