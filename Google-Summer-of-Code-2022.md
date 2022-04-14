@@ -170,7 +170,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 ### Phase One: Complete our test 
 
  - First, create an account at [omegaUp.com](https://omegaUp.com).
- - Join to our [GSoC 2022 omegaUp Test](https://omegaup.com/arena/gsoc2022). The test consists of three problems, you have to solve any two of them in order to pass. In the case of plagiarism, we will disqualify those applicants involved.
+ - Join to our [GSoC 2022 omegaUp Test](https://omegaup.com/arena/gsoc2022e). The test consists of three problems, you have to solve any two of them in order to pass. In the case of plagiarism, we will disqualify those applicants involved.
 
 ### Phase Two: Familiarize yourself with our codebase
 
