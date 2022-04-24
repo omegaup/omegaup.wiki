@@ -5,7 +5,7 @@
 * [Autenticación](#autenticación)
 
 ## Videotutorial
-[![Videotutorial](http://img.youtube.com/vi/H1PG4Dvje88/0.jpg)](http://www.youtube.com/watch?v=H1PG4Dvje88 "OmegaUp Localhost Setup Video Tutorial"
+[![Videotutorial](http://img.youtube.com/vi/H1PG4Dvje88/0.jpg)](http://www.youtube.com/watch?v=H1PG4Dvje88 "OmegaUp Localhost Setup Video Tutorial")
 
 ## Entorno de desarrollo
 Instala [`docker-compose`](https://docs.docker.com/compose/install/).
