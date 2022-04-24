@@ -4,6 +4,9 @@
 * [Solucionador de problemas](#solucionador-de-problemas)
 * [Autenticación](#autenticación)
 
+## Video
+[![Videotutorial](http://img.youtube.com/vi/H1PG4Dvje88/0.jpg)](http://www.youtube.com/watch?v=H1PG4Dvje88 "OmegaUp Localhost Setup Video Tutorial( Windows)"
+
 ## Entorno de desarrollo
 Instala [`docker-compose`](https://docs.docker.com/compose/install/).
 
