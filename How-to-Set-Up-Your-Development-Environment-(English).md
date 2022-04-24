@@ -11,6 +11,9 @@
 
 Before starting, if you are not confident using Git, we recommend you read [this tutorial](https://github.com/shekhargulati/git-the-missing-tutorial) 
 
+## Videotutorial
+[![Videotutorial](http://img.youtube.com/vi/H1PG4Dvje88/0.jpg)](http://www.youtube.com/watch?v=H1PG4Dvje88 "OmegaUp Localhost Setup Video Tutorial")
+
 ## Installing Development Environment
 
 After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory
