@@ -2,6 +2,8 @@
 
 Gracias por tu interés en contribuir a omegaUp. Aqui encontrarás información sobre el entorno de desarrollo y una descripción breve de nuestro proyecto.
 
+Si no estás tan familiarizado con omegaUp, por favor considera primero visitar [omegaUp.com](https://omegaup.com/), crear una cuenta y resolver 1 o 2 problemas en la plataforma. Después puede visitar [omegaup.org](https://omegaup.org/) para aprender más acerca de la organización y las diferentes vertientes de nuestro trabajo.
+
 ## Contenido
 
 - [Entorno de desarrollo](#entorno-de-desarrollo)
