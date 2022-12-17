@@ -1,5 +1,7 @@
 En este texto te mostramos cómo generar/editar manualmente un archivo `.zip` para un problema de omegaUp. Este texto está dirigido a aquellos usuarios más experimentados o que requieren de funcionalidades más específicas (por ejemplo, problemas de Karel). Si eres un usuario que va comenzando a escribir problemas o que tiene necesidades más básicas te recomendamos utilizar el [Creador de Problemas](https://mau-md.github.io/Omegaup-CDP/#/) y ver [este tutorial](https://www.youtube.com/watch?v=cUUP9DqQ1Vg&list=PL43fZBs80z1OdkZqSZte3vXA-8VKyh_ZZ&index=2&t=329s) de como usarlo. 
 
+Si optaste por la opción manual que describiremos en este documento, también te recomendamos ver la [parte 1](https://www.youtube.com/watch?v=LfyRSsgrvNc) y [parte 2](https://www.youtube.com/watch?v=i2aqXXOW5ic) del tutorial de cómo crear problemas para omegaUp manualmente.
+
 # Configuración
 
 Los problemas de omegaUp tiene algunas variables que se pueden configurar:
