@@ -58,3 +58,11 @@ Estos son los directorios que estamos usando activamente en el desarrollo:
 * Facebook Connect / OAuth / OpenID: ¡minimicemos la cantidad de passwords en el sistema! Usando _cualquier_ sistema de federación de identidad haremos del internet un lugar más feliz para todos. Pero también hay que tomar en cuenta que debemos de soportar varias identidades para la misma persona (caso de uso básico: _user_ se registra en OmegaUp con user@email.com usando OpenID. Después, un profe lo agrega a OmegaUp por motivos de una clase como a0001@escuela.mx. Debe haber un mecanismo mediante el cual confirme que es el dueño de esa otra cuenta y ambas direcciones y _user_ son aliases para la misma persona).
 * Desacoplamiento de componentes: La razón de eso es que hay un plan de migración de parte de la funcionalidad de _Frontend_ hacia _Arena_ en un futuro y necesitamos que sea lo más fácil posible.
 * Lenguajes de programación: Todo el backend está escrito en Go/C, _Frontend_ está en PHP+MySQL, _UX_ está en VueJS+TypeScript.
+
+### Continua..
+
+| Topic                                                  | Description                                                  |
+| -----------------------------------------------------  | ------------------------------------------------------------ |
+| [Cómo empezar a desarrollar](https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-Hacer-un-Pull-Request) | Configuraciones en git, cómo enviar un PR                    |
+| [Arquitectura](https://github.com/omegaup/omegaup/wiki/Arquitectura)  | Arquitectura de software de omegaUp.com                      |
+| [Release and Deployment](https://github.com/omegaup/omegaup/wiki/Release-&-deployment)  | Cómo y cuándo es el deployment                               |
