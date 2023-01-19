@@ -14,7 +14,7 @@ En esta tabla encontraras los temas más importantes para comenzar a programar.
 | [Arquitectura](https://github.com/omegaup/omegaup/wiki/Arquitectura)  | Arquitectura de software de omegaUp.com                      |
 | [Release and Deployment](https://github.com/omegaup/omegaup/wiki/Release-&-deployment)  | Cómo y cuándo es el deployment                               |
 
-:arrow_forward: :arrow_forward: :computer:  [Índice para desarrolladoras](https://github.com/omegaup/omegaup/wiki/Ligas-%C3%BAtiles)
+### :arrow_forward: :arrow_forward: :computer:  [Índice para desarrolladoras](https://github.com/omegaup/omegaup/wiki/Ligas-%C3%BAtiles)
 
 # ¿Cómo usar las funcionalidades de omegaUp?
 omegaUp es una plataforma educativa donde puedes crear problemas, concursos y cursos. También te invitamos a visitar nuestro [blog](https://blog.omegaup.com/) para las actualizaciones más recientes.
