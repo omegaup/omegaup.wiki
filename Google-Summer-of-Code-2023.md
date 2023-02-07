@@ -72,7 +72,7 @@ End-to-end tests run on the Cypress framework and have good performance. Allowin
 
 **Skill level**:
 
-Medium
+Low to Medium
 
 ## Optimize omegaUp.com for Mobile
 
