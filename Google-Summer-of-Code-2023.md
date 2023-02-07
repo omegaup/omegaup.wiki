@@ -15,24 +15,79 @@
 
 # Ideas List
 
-> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete most of the details in your proposal. Don't hesitate to reach out for any questions or new ideas in our [Discord channel](https://discord.gg/aj8r5M5W)!
+> We encourage you to visit omegaup.com to learn about our platform and features. And remember, this is an **Ideas List** we expect you complete most of the details in your proposal. Don't hesitate to reach out for any questions or new ideas in our [Discord channel](https://discord.gg/gMEMX7Mrwe)!
 
 
-## Code Reviews
+## Accounts for Children
 
 **Brief Description**:
 
-When students make a submission to a code assignment, their teacher and classmates should be able to send them feedback on their code line by line (similar to how github's code reviews work).
+Currently, students under 13 years old cannot use omegaUp since first we need to meet a series of regulations. We will introduce a special type of restricted account for children that allows them to consume curated content and be invited to courses by their school teachers.
 
 **Expected results**:
 
-Build a functionality for teachers to do codereviews on their students' submissions. As a stretch goal, classmates should also be able to write feedback after the deadline of the assignment is past.
+Children under 13 years old can sign up at omegaup.com and can safely learn computer science both on their own or assisted by their teachers.
 
 **Preferred skills**:
-  * Vue.js
-  * Typescript
-  * PHP
-  * SQL
+* PHP
+* MySQL
+* Vue.js
+* Typescript
+
+**Possible mentor**:
+
+[heduenas](https://github.com/heduenas), [pabo99](https://github.com/pabo99)
+
+**Estimated size of project:**
+
+350 hours
+
+**Skill level**:
+
+Medium
+
+## Cypress Migration
+
+**Brief Description**:
+
+We have a number of end-to-end tests that use the Selenium framework. They have become slow, flaky and expensive to maintain. We have started writing new tests in the Cypress framework which yields us much better results and is much easier to use. This project consists of migrating all existing Selenium tests to Cypress and adding new test coverage using Cypress.
+
+**Expected results**:
+
+End-to-end tests run on the Cypress framework and have good performance. Allowing omegaUp developers to be more productive and have greater satisfaction with the development process, leading to a better end product for our users.
+
+**Preferred skills**:
+* Typescript
+* End-to-end web testing frameworks
+* Vue.js
+* PHP
+
+**Possible mentor**:
+
+[pabo99](https://github.com/pabo99), [carlosabcs](https://github.com/heduenas)
+
+**Estimated size of project:**
+
+350 hours
+
+**Skill level**:
+
+Medium
+
+## Optimize omegaUp.com for Mobile
+
+**Brief Description**:
+
+There are many students who do not have access to a computer but they do have access to a mobile phone, most of them a low to mid end. Currently, our website consumes too much resources (bandwidth, RAM, CPU) to properly work on such devices. We should make a mobile version of omegaUp.com that works great on mobiles.
+
+**Expected results**:
+
+When students visit omegaUp.com from a mobile phone it loads quickly and they are able to do their learning without much overhead.
+
+**Preferred skills**:
+* Vue.js
+* Typescript
+* PHP
 
 **Possible mentor**:
 
@@ -44,104 +99,23 @@ Build a functionality for teachers to do codereviews on their students' submissi
 
 **Skill level**:
 
-Low to medium
-
-## Optimize omegaUp.com for Mobile
-
-**Brief Description**:
-
-There are many students who do not have access to a computer but they do have access to a mobile phone, most of them a low to mid end. Currently, our website consumes too much resources (bandwidth, RAM, CPU) to properly work on such devices. We should make a mobile version of omegaUp.com that works great on mobiles.
-
-**Expected results**:
-When students visit omegaUp.com from a mobile phone it loads quickly and they are able to do their learning without much overhead.
-
-**Preferred skills**:
-  * Vue.js
-  * Typescript
-  * PHP
-
-**Possible mentor**:
-
-[heduenas](https://github.com/heduenas), [pabo99](https://github.com/pabo99)
-
-**Estimated size of project:**
-
-175 hours
-
-**Skill level**:
-
 Medium
-
-## Accounts for Children
-
-**Brief Description**:
-
-Currently, students under 13 years old cannot use omegaUp since first we need to meet a series of regulations. We will introduce a special type of restricted account for children that allows them to consume curated content and be invited to courses by their school teachers.
-
-**Expected results**:
-Children under 13 years old can sign up at omegaup.com and can safely learn computer science both on their own or assisted by their teachers. 
-
-**Preferred skills**:
-  * PHP
-  * MySQL
-  * Vue.js
-  * Typescript
-
-**Possible mentor**:
-
-[tvanessa](https://github.com/tvanessa), [carlosabcs](https://github.com/carlosabcs)
-
-**Estimated size of project:**
-
-350 hours
-
-**Skill level**:
-
-Medium
-
-## SQL Problem Support
-
-**Brief Description**:
-
-We have received the request to support SQL learning by many people, both students and teachers. The idea is to implement a sandboxed environment that can run user-sent SQL statements and verify the result produced by them.
-
-**Expected results**:
-Students can learn SQL by submitting SQL solutions to problems, and teachers can create custom data base questions that can be solved by a SQL query or set of queries.  
-
-**Preferred skills**:
-  * Go
-  * Vue.js
-  * Typescript
-  * PHP
-  * SQLite
-
-**Possible mentor**:
-
-[heduenas](https://github.com/heduenas), [carlosabcs](https://github.com/carlosabcs)
-
-**Estimated size of project:**
-
-350 hours
-
-**Skill level**:
-
-High
 
 ## Plagiarism Detector
 
 **Brief Description**:
 
-Whenever there is an online contest/programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest/course. This can be achieved by calling a service such as [MOSS](https://theory.stanford.edu/~aiken/moss/).
+Whenever there is an online contest/programming course, there is the risk of participants cheating by sharing their solution amongst themselves. This is currently done in a very ad-hoc way (by manually inspecting all submissions that have similar scores) and taking into account which students get along with which other students, which does not scale. It would be very beneficial to have a report of similarity that is generated at the end of each contest/course. This can be achieved by calling a service such as[ MOSS](https://theory.stanford.edu/~aiken/moss/).
 
 **Expected results**:
 
 Build a service that manages a queue of plagiarism analysis requests in courses and contests. Each request is a set of code submissions that will be uploaded to the plagiarism analysis service. Once the analysis is finished, it should be transformed in a way that can be presented to the user.
 
 **Preferred skills**:
-  * PHP
-  * SQL
-  * Golang
-  * Vue.js
+* PHP
+* SQL
+* Golang
+* Vue.js
 
 **Possible mentor**:
 
@@ -153,8 +127,37 @@ Build a service that manages a queue of plagiarism analysis requests in courses 
 
 **Skill level**:
 
-Medium
+High
 
+## Automatic Certificate Generation
+
+**Brief Description**:
+
+Hundreds of contests and courses are hosted by omegaUp each year, many of which award certificates to students. Contest/course organizers currently have to generate their certificates manually outside of omegaup. This project consists of adding the ability for admins to effortlessly generate certificates for massive contests/courses. Those certificates should include a QR code that will be used to verify that authenticity of the document.
+
+**Expected results**:
+
+Contest/course admins are able to effortlessly generate certificates for students participating int heir contests/courses. Students are notified whenever they are awarded a new certificate, they are able to download it anytime as PDF and the certificate contains a QR to verify its authenticity.
+
+**Preferred skills**:
+* Python
+* PHP
+* SQL
+* Python
+* RabbitMQ
+* Vue.js
+
+**Possible mentor**:
+
+[pabo99](https://github.com/pabo99), [heduenas](https://github.com/heduenas)
+
+**Estimated size of project:**
+
+350 hours
+
+**Skill level**:
+
+High
 
 # How to Ramp Up
 
