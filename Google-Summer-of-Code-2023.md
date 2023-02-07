@@ -173,7 +173,7 @@ If you are interested spending this summer collaborating with us, first of all, 
 ### Phase One: Complete our test 
 
  - First, create an account at [omegaUp.com](https://omegaUp.com).
- - Join to our [GSoC 2022 omegaUp Test](https://omegaup.com/arena/gsoc2022e). The test consists of three problems, you have to solve any two of them in order to pass. In the case of plagiarism, we will disqualify those applicants involved.
+ - Join to our [GSoC 2023 omegaUp Test](https://omegaup.com/arena/gsoc2023). The test consists of three problems, you have to solve at least 3 (out of 4) of them in order to pass. **In the case of plagiarism, we will disqualify those applicants involved**, so please don't share your solutions with your fellow applicants.
 
 ### Phase Two: Familiarize yourself with our codebase
 
@@ -190,7 +190,7 @@ At this step we hope you are familiar with our development environment and code 
  - Craft a design document for your project using [this template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). If you want to work in more than one project, we ask that you mention that in your application but include only one design. This is to reduce the workload for reviewers. 
  - We also encourage you to **send us your draft proposal to review and give feedback**. Send the link of your draft through this form `https://forms.gle/XRCU4MS9oAJCXuk3A`. Make sure that anyone with the link can see and comment.
  - We will try to provide you with as much feedback as we can and as soon as we can. However, we will not provide feedback to candidates who have not successfully completed phases 1 or 2.
- - When you consider that your application is ready, don't forget to **send it to [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)** because if you don't do it, you will not be able to be considered in GSoC 2022.
+ - When you consider that your application is ready, don't forget to **send it to [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)** because if you don't do it, you will not be able to be considered in GSoC 2023.
 
 We will only consider candidates that completed all 3 phases of the application.
 
@@ -202,7 +202,7 @@ We will only consider candidates that completed all 3 phases of the application.
 # Frequently Asked Questions #
    * **The development environment installation script is throwing me an error.** Please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your issue resolved.
    * **Am I expected to speak Spanish?** Of course not. We try our best to be as inclusive as possible to non-Spanish volunteers. Please feel free to use English throughout our communication channels and in your code. We have also found Google Translate to do a decent job in translating the Spanish contents of our GitHub page, we advise you to use it to navigate our issue tracker, wiki, etc.
-  * **How many spots will your organization have for GSoC 2022?** We will ask for 2 students this year, but there is no guarantee yet, we will know for sure until around mid-May 2022.
+  * **How many spots will your organization have for GSoC 2023?** We will ask for 3 students this year, but there is no guarantee yet, we will know for sure until around mid-May 2023.
   * **How do you choose your students?** We will review each application that we receive and will choose our candidates based on three things:
     * Candidate's skill level. There are two good ways to show your skill level in your application: Through impactful pull requests sent to our repositories (this is the recommended way), or through previous experience. Make sure to include evidence of at least one of those in your application.
     * Candidate's work plan. We ask you to write a high-level design of your project following our [proposal template](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit)
