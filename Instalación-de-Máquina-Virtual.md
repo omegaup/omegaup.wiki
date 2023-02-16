@@ -69,7 +69,7 @@ frontend_1     |            41 modules
 Para abrir la consola y correr comandos dentro del contenedor, hay que ejecutar
 
 ```shell
-docker exec -it omegaup_frontend_1 /bin/bash
+docker exec -it omegaup-frontend-1 /bin/bash
 ```
 
 ## Solucionador de problemas
