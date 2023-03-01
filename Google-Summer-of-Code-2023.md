@@ -7,9 +7,6 @@
   * [Plagiarism Detector](#plagiarism-detector)
 - [How to Ramp Up](#how-to-ramp-up)
 - [Application Process](#application-process)
-    + [Phase One: Complete our test](#phase-one--complete-our-test)
-    + [Phase Two: Familiarize yourself with our codebase](#phase-two--familiarize-yourself-with-our-codebase)
-    + [Phase Three: Writing your proposal](#phase-three--writing-your-proposal)
 - [Communications](#communications)
 - [Frequently Asked Questions](#frequently-asked-questions)
 
@@ -192,7 +189,10 @@ At this step we hope you are familiar with our development environment and code 
  - We will try to provide you with as much feedback as we can and as soon as we can. However, we will not provide feedback to candidates who have not successfully completed phases 1 or 2.
  - When you consider that your application is ready, don't forget to **send it to [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)** because if you don't do it, you will not be able to be considered in GSoC 2023.
 
-We will only consider candidates that completed all 3 phases of the application.
+### Phase Four: Interview with the organization
+After design documents are submitted, we will select a short list of candidates based on the first 3 phases and schedule phone interviews with them. The interview will consist of both behavioral and technical questions.
+
+We will only consider candidates that completed all 4 phases of the application.
 
 # Communications
 ## If you have questions about the [development evironment](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) or the [codebase](https://github.com/omegaup/omegaup) or how the GSoC application process works at omegaUp, please follow our [Getting Help page](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) to effectively getting your question answered.
