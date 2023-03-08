@@ -29,6 +29,7 @@ Te pedimos que completes la fase 1 antes de que comiences a trabajar con nuestro
 
  - Sigue estas [intrucciones](https://github.com/omegaup/omegaup/wiki/Development-Environment-Setup-Process) para instalar tu entorno de desarrollo.
  - Busca alguna tarea pequeña que resolver en nuestro [issue tracker](https://github.com/omegaup/omegaup/issues), especialmente de nuestra lista de ["Good first issues"](https://github.com/omegaup/omegaup/labels/Good%20first%20issue), o pide que se te asigne uno en nuestro [canal de Discord](https://discord.gg/gMEMX7Mrwe). Alternativamente, puedes encontrar bugs o mejoras en omegaup.com tu mismo, reportalas en nuestro issue tracker.
+ - Antes de comenzar a resolverlo, comenta el issue que te interesa resolverlo y pide que se te asigne. Esto es para asegurarnos de que nadie más está trabajando en el issue que tu encontraste.
  - Implementa tu solución y mandala a revisión. Una vez que sea aceptado tu cambio puedes moverte a la tercera fase.
 
 ### Fase 3: Escribe tu Aplicación
