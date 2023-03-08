@@ -1,12 +1,47 @@
-# Tabla de conteido
-- [Lista de Ideas](#ideas-list)
-  * [Optimizar omegaUp.com para Móviles](#optimize-omegaupcom-for-mobile)
-  * [Cuentas para Menores](#accounts-for-children)
-  * [Detector de Plagio](#plagiarism-detector)
-- [Cómo Comenzar a Desarrollar](#how-to-ramp-up)
-- [Proceso de Aplicación](#application-process)
-- [Comunicaciones](#communications)
-- [Preguntas Frecuentes](#frequently-asked-questions)
+- [Proceso de Aplicación](#proceso-de-aplicaci-n)
+      - [Nuestro proceso de aplicación consiste en 4 fases.](#nuestro-proceso-de-aplicaci-n-consiste-en-4-fases)
+    + [Fase 1: Completa el test de programación](#fase-1--completa-el-test-de-programaci-n)
+    + [Fase 2: Familiarizate con nuestro código.](#fase-2--familiarizate-con-nuestro-c-digo)
+    + [Fase 3: Escribe tu Aplicación](#fase-3--escribe-tu-aplicaci-n)
+    + [Fase 4: Entrevista](#fase-4--entrevista)
+- [Ideas List](#ideas-list)
+  * [Cuentas para Menores de Edad](#cuentas-para-menores-de-edad)
+  * [Migración a Cypress](#migraci-n-a-cypress)
+  * [Optimizar omegaUp.com para móviles](#optimizar-omegaupcom-para-m-viles)
+  * [Detector de Plagio](#detector-de-plagio)
+  * [Generación automática de diplomas](#generaci-n-autom-tica-de-diplomas)
+- [Como Comenzar a Desarrollar](#como-comenzar-a-desarrollar)
+- [Comunicación](#comunicaci-n)
+- [Preguntas frecuentes](#preguntas-frecuentes)
+
+# Proceso de Aplicación
+
+#### Nuestro proceso de aplicación consiste en 4 fases.
+
+### Fase 1: Completa el test de programación 
+
+ - Primero, si no tienes una ya, crea una cuenta en [omegaUp.com](https://omegaUp.com).
+ - Únete a [GSoC 2023 omegaUp Test](https://omegaup.com/arena/gsoc2023).  La prueba consiste de 4 problemas, tienes que resolver por lo menos 3 para pasar. **En caso de plagios se descalificara a todos los estudiantes involucrados**, así que por favor no compartas tus soluciones con otros aplicantes.
+
+### Fase 2: Familiarizate con nuestro código.
+
+Te pedimos que completes la fase 1 antes de que comiences a trabajar con nuestro código.
+
+ - Sigue estas [intrucciones](https://github.com/omegaup/omegaup/wiki/Development-Environment-Setup-Process) para instalar tu entorno de desarrollo.
+ - Busca alguna tarea pequeña que resolver en nuestro [issue tracker](https://github.com/omegaup/omegaup/issues), especialmente de nuestra lista de ["Good first issues"](https://github.com/omegaup/omegaup/labels/Good%20first%20issue), o pide que se te asigne uno en nuestro [canal de Discord](https://discord.gg/gMEMX7Mrwe). Alternativamente, puedes encontrar bugs o mejoras en omegaup.com tu mismo, reportalas en nuestro issue tracker.
+ - Implementa tu solución y mandala a revisión. Una vez que sea aceptado tu cambio puedes moverte a la tercera fase.
+
+### Fase 3: Escribe tu Aplicación
+
+En este paso esperamos que ya estés familiarizado con nuestro entorno de desarrollo y con nuestro código ya que eso hace más fácil entender nuestra lista de ideas de proyectos mostrada al inicio de esta página. **Te pedimos que no comiences a trabajar en esta fase hasta que tengas por lo menos una solución aceptada como se describe en la fase 2.**
+
+ - Crea un documento de diseño para tu proyecto usando [este templete](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). **El documento tiene que estar escrito en inglés**, no tiene que ser un inglés perfecto solo tiene que ser entendible.
+ - También te recomendamos mandarnos un borrador de tu aplicación para darte retroalimentación. Envía el link a tu borrador a través de este formulario `https://forms.gle/XRCU4MS9oAJCXuk3A`. Asegurate de que cualquier persona con la liga pueda ver el documento y pueda comentar.
+ - Vamos a tratar de darte la mayor cantidad posible de retroalimentación. Sin embargo, no vamos a dar retroalimentación a ningún1 candidato que no haya completado las fases 1 y 2.
+ - Cuando consideres que tu aplicación está lista, no olvides **enviarla a [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)**. Si no la envías, no podrás ser seleccionado para Summer of Code 2023.
+
+### Fase 4: Entrevista
+Una vez que tu documento ha sido enviado, vamos a seleccionar a una lista corta de candidatos basado en las primeras 3 fases y vamos a agendar entrevistas con ellos. La entrevista consistirá en preguntas conductuales así como preguntas técnicas.
 
 # Ideas List
 
@@ -161,35 +196,6 @@ Para familiarizarte con omegaUp.com y comenzar a desarrollar te recomendamos seg
 
  - Visita [omegaup.org](omegaup.org) para conocer más acerca de nuestro trabajo, nuestra visión, y la gente que está siendo beneficiada por nuestra labor.
  - Lee [este articulo](http://www.ioinformatics.org/oi/pdf/v8_2014_169_178.pdf) publicado por nuestros oc-fundadores para aprender acerca de la arquitectura y el diseño de nuestra plataforma.
-
-# Proceso de Aplicación
-
-#### Nuestro proceso de aplicación consiste en 4 fases.
-
-### Fase 1: Completa el test de programación 
-
- - Primero, si no tienes una ya, crea una cuenta en [omegaUp.com](https://omegaUp.com).
- - Únete a [GSoC 2023 omegaUp Test](https://omegaup.com/arena/gsoc2023).  La prueba consiste de 4 problemas, tienes que resolver por lo menos 3 para pasar. **En caso de plagios se descalificara a todos los estudiantes involucrados**, así que por favor no compartas tus soluciones con otros aplicantes.
-
-### Fase 2: Familiarizate con nuestro código.
-
-Te pedimos que completes la fase 1 antes de que comiences a trabajar con nuestro código.
-
- - Sigue estas [intrucciones](https://github.com/omegaup/omegaup/wiki/Development-Environment-Setup-Process) para instalar tu entorno de desarrollo.
- - Busca alguna tarea pequeña que resolver en nuestro [issue tracker](https://github.com/omegaup/omegaup/issues), especialmente de nuestra lista de ["Good first issues"](https://github.com/omegaup/omegaup/labels/Good%20first%20issue), o pide que se te asigne uno en nuestro [canal de Discord](https://discord.gg/gMEMX7Mrwe). Alternativamente, puedes encontrar bugs o mejoras en omegaup.com tu mismo, reportalas en nuestro issue tracker.
- - Implementa tu solución y mandala a revisión. Una vez que sea aceptado tu cambio puedes moverte a la tercera fase.
-
-### Fase 3: Escribe tu Aplicación
-
-En este paso esperamos que ya estés familiarizado con nuestro entorno de desarrollo y con nuestro código ya que eso hace más fácil entender nuestra lista de ideas de proyectos mostrada al inicio de esta página. **Te pedimos que no comiences a trabajar en esta fase hasta que tengas por lo menos una solución aceptada como se describe en la fase 2.**
-
- - Crea un documento de diseño para tu proyecto usando [este templete](https://docs.google.com/document/d/1_FKfpc2M3VLDVYqvT8ZgsgwIJ3zaZnyUVmSm-H3h6UQ/edit). **El documento tiene que estar escrito en inglés**, no tiene que ser un inglés perfecto solo tiene que ser entendible.
- - También te recomendamos mandarnos un borrador de tu aplicación para darte retroalimentación. Envía el link a tu borrador a través de este formulario `https://forms.gle/XRCU4MS9oAJCXuk3A`. Asegurate de que cualquier persona con la liga pueda ver el documento y pueda comentar.
- - Vamos a tratar de darte la mayor cantidad posible de retroalimentación. Sin embargo, no vamos a dar retroalimentación a ningún1 candidato que no haya completado las fases 1 y 2.
- - Cuando consideres que tu aplicación está lista, no olvides **enviarla a [Google](https://summerofcode.withgoogle.com/age-verification/student/?next=%2Fstudent-signup%2F)**. Si no la envías, no podrás ser seleccionado para Summer of Code 2023.
-
-### Fase 4: Entrevista
-Una vez que tu documento ha sido enviado, vamos a seleccionar a una lista corta de candidatos basado en las primeras 3 fases y vamos a agendar entrevistas con ellos. La entrevista consistirá en preguntas conductuales así como preguntas técnicas.
 
 # Comunicación
 ## Si tienes preguntas acerca del [entorno de desarrollo](https://github.com/omegaup/omegaup/wiki/Quiero-desarrollar-en-omegaUp) or the [codebase](https://github.com/omegaup/omegaup) o sobre el proceso de aplicación para GSoC, sigue nuestra guia [Obteniendo ayuda](https://github.com/omegaup/omegaup/wiki/How-to-Get-Help) para obtener respuestas a tus preguntas.
