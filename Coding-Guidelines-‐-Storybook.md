@@ -65,3 +65,7 @@ export const MyStory: Story = {
 // Nombre con el que será presentado el componente en el dashboard
 MyStory.storyName = 'My Awesome Story';
 ```
+
+### Referencia
+
+[Documentación Storybook](https://storybook.js.org/docs/vue/writing-stories/introduction)
