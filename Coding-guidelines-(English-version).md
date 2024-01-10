@@ -154,12 +154,12 @@ Many of the things expressed in the coding guidelines are validated on GitHub by
 
   # Better example:
   def updateProblem(
-    *,
-    problem: Problem,
-    previousVersion: str,
-    currentVersion: str,
-    points: Optional[int] = None,
-  ) -> None:
+  *,
+  problem: Problem,
+  previous_version: str,
+  current_version: str,
+  points: Optional[int] = None,
+) -> None:
     # ...
   ```
 * It is preferred to use snake_case for function and variable names, and CamelCase for classes.
