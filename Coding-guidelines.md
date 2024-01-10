@@ -153,8 +153,8 @@
   def updateProblem(
     *,
     problem: Problem,
-    previousVersion: str,
-    currentVersion: str,
+    previous_version: str,
+    current_version: str,
     points: Optional[int] = None,
   ) -> None:
     # ...
