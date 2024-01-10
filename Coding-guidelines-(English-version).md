@@ -115,14 +115,14 @@ Many of the things expressed in the coding guidelines are validated on GitHub by
 
 # TypeScript
 
-* Cuando una función tenga más de 2-3 parámetros y _sobre todo_ si esos parámetros son del mismo tipo y definitivamente si tiene varios parámetros opcionales, se prefiere cambiar los parámetros por un objeto. Ejemplo:
+* When a function has more than 2-3 parameters and _especially_ if those parameters are of the same type and definitely if it has several optional parameters, it is preferred to change the parameters to an object. Example:
   ```typescript
-  // Ejemplo malo:
+  // Bad example:
   function updateProblem(problem: Problem, previousVersion: string, currentVersion: string, points?: int): void {
     // ...
   }
 
-  // Ejemplo mejor:
+  // Better example:
   function updateProblem({
     problem,
     previousVersion,
@@ -137,22 +137,22 @@ Many of the things expressed in the coding guidelines are validated on GitHub by
     // ...
   }
   ```
-* Se prefiere el uso de camelCase para nombres de funciones/variables/clases.
-* Se debe evitar el uso de [Type Assertions](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions). Únicamente se permite en los siguientes casos:
-  - Cuando se está interactuando con el DOM (`document.querySelector` y sus amigos).
-  - Para declarar que una literal vacía (`null`, `{}`, `[]`) es de cierto tipo ejemplo: `null as null | string`, `[] as []types.Foo`.
-  - En las pruebas, para declarar `params` en el constructor de Vue.
-* jQuery ha sido deprecado y ya no se puede usar en ningún lugar.
+* Use of camelCase for function/variable/class names is preferred
+* The use of [Type Assertions](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions) should be avoided. It is only allowed in the following cases:
+  - When you are interacting with the DOM (`document.querySelector` and its friends).
+  - To declare that an empty literal (`null`, `{}`, `[]`) is of a certain type example: `null as null | string`, `[] as []types.Foo`.
+  - In testing, to declare `params` in the Vue constructor.
+* jQuery has been deprecated and can no longer be used anywhere.
 
 # Python
 
-* Cuando una función tenga más de 2-3 parámetros y _sobre todo_ si esos parámetros son del mismo tipo y definitivamente si tiene varios parámetros opcionales, se prefiere cambiar los parámetros para que se deban recibir por nombre. Ejemplo:
+* When a function has more than 2-3 parameters and _especially_ if those parameters are of the same type and definitely if it has several optional parameters, it is preferred to change the parameters so that they should be received by name. Example:
   ```python
-  # Ejemplo malo:
+  # Bad example:
   def updateProblem(problem: Problem, previousVersion: str, currentVersion: str, points: Optional[int] = None) -> None:
     # ...
 
-  # Ejemplo mejor:
+  # Better example:
   def updateProblem(
     *,
     problem: Problem,
@@ -162,4 +162,4 @@ Many of the things expressed in the coding guidelines are validated on GitHub by
   ) -> None:
     # ...
   ```
-* Se prefiere el uso de snake_case para nombres de funciones y variables, y CamelCase para clases.
+* It is preferred to use snake_case for function and variable names, and CamelCase for classes.
