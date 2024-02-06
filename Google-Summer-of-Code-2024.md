@@ -27,7 +27,7 @@ Users can use the Problem Creator without having to go to an external website to
 
 **Possible mentor**:
 
-[heduenas](https://github.com/carlosabcs), [pabo99](https://github.com/pabo99)
+[carlosabcs](https://github.com/carlosabcs), [pabo99](https://github.com/pabo99)
 
 **Estimated size of project:**
 
@@ -55,7 +55,7 @@ The content of public courses offered by omegaUp is managed through github and a
 
 **Possible mentor**:
 
-[pabo99](https://github.com/heduenas), [carlosabcs](https://github.com/tvanessa)
+[heduenas](https://github.com/heduenas), [tvanessa](https://github.com/tvanessa)
 
 **Estimated size of project:**
 
@@ -83,7 +83,7 @@ Cronjobs become much leaner, faster and easier to maintain.
 
 **Possible mentor**:
 
-[carlosabcs](https://github.com/carlosabcs), [tvanessa](https://github.com/pabo99)
+[pabo99](https://github.com/pabo99), [tvanessa](https://github.com/tvanessa)
 
 **Estimated size of project:**
 
@@ -110,7 +110,7 @@ Codecov reports cypress test coverage enabling coverage levels to be monitored a
 
 **Possible mentor**:
 
-[carlosabcs](https://github.com/Pabo99), [pabo99](https://github.com/heduenas)
+[pabo99](https://github.com/pabo99), [heduenas](https://github.com/heduenas)
 
 **Estimated size of project:**
 
@@ -138,7 +138,7 @@ omegaUp has an AI Teaching Assistant bot that can answer technical questions and
 
 **Possible mentor**:
 
-[carlosabcs](https://github.com/carlosabcs), [pabo99](https://github.com/heduenas)
+[carlosabcs](https://github.com/carlosabcs), [heduenas](https://github.com/heduenas)
 
 **Estimated size of project:**
 
@@ -165,7 +165,7 @@ Our online IDE is turned into a Vue.js component that is fully integrated into t
 
 **Possible mentor**:
 
-[pabo99](https://github.com/pabo99), [heduenas](https://github.com/tvanessa)
+[pabo99](https://github.com/pabo99), [tvanessa](https://github.com/tvanessa)
 
 **Estimated size of project:**
 
