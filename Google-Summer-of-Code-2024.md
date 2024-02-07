@@ -131,10 +131,11 @@ We recently added the role of (human) Teaching Assistant, which has the capabili
 omegaUp has an AI Teaching Assistant bot that can answer technical questions and perform code reviews, proactively and upon request.
 
 **Preferred skills**:
-* LLMs
 * Python
 * PHP
 * MySQL
+* LLM Prompt Engineering
+* REST APIs
 
 **Possible mentor**:
 
