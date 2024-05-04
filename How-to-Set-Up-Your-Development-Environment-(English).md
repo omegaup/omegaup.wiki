@@ -16,7 +16,11 @@ Before starting, if you are not confident using Git, we recommend you read [this
 
 ## Installing Development Environment
 
-After installing [`docker-compose`](https://docs.docker.com/compose/install/) for your Operating System, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory
+### Prerequisites:
+* Install the [docker engine](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository).
+* Install [docker compose](https://docs.docker.com/compose/install/standalone/).
+
+After installing docker, fork the [omegaup/omegaup](https://github.com/omegaup/omegaup) repository, clone it to an empty directory
 
 ```shell
 git clone --recurse-submodules https://github.com/YOURUSERNAME/omegaup
