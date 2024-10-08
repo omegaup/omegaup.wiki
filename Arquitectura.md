@@ -3,7 +3,38 @@
 omegaUp.com se diseño usando el modelo [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller). 
 
 ## Diagrama
-![omegaup drawio](https://user-images.githubusercontent.com/13296248/151936799-719ae8f2-088e-465e-84b2-7a9a94d7eb15.svg)
+```mermaid
+flowchart TD
+    WebApp[fa:fa-desktop Web app]
+    CLI[fa:fa-terminal Other clients]
+    
+    subgraph Cloud[fa:fa-cloud Cloud Infrastructure]
+        MySQL[(MySQL)]
+        DAOs[DAOs]
+        Controllers[Controllers/APIs]
+        GitServer[GitServer]
+        Grader[Grader]
+        
+        subgraph Runners
+            Runner1[Runner 1]
+            Runner2[Runner 2]
+            Runner3[Runner 3]
+        end
+        
+        Controllers --> GitServer
+        Controllers --> DAOs
+        DAOs --> MySQL
+        Controllers --> Grader
+        Grader --> MySQL
+        Grader --> Runner1
+        Grader --> Runner2
+        Grader --> Runner3
+    end
+    
+    WebApp --> Controllers
+    CLI --> Controllers
+
+```
 
 
 ## Tecnologías
