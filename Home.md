@@ -1,4 +1,4 @@
-# omegaUp wikix
+# omegaUp wiki
 ¡Te damos la bienvenida al repositorio de omegaUp!
 
 Aquí encontrarás información técnica de nuestro proyecto así como información de las funcionalidades de la plataforma
