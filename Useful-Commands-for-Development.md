@@ -63,46 +63,46 @@ find frontend/ \
 **Execution Location:** Inside the Docker container, in the root directory.  
 
 ### Run PHP unit tests for a specific file
-```
+```bash
 ./stuff/run-php-tests.sh frontend/tests/controllers/$MY_FILE.php
 ```
 **Description:** Command to run unit tests for an individual PHP file. To run all tests, omit the file name.  
 **Execution Location:** Inside the Docker container, in the root directory.  
 
 ### Apply changes to schema.sql
-```
+```bash
 ./stuff/update-dao.sh
 ```
 **Description:** Script required to apply changes to the `schema.sql` file when adding a new migration file in `.sql` (It will work until the migration file is committed).  
 **Execution Location:** Inside the Docker container, in the root directory.  
 
 ### Apply database migrations locally
-```
+```bash
 ./stuff/db-migrate.py migrate --databases=omegaup,omegaup-test
 ```
 **Description:** Script required to apply schema changes locally when a new migration file in `.sql` is added.  
 **Execution Location:** Inside the Docker container, in the root directory.  
 
 ### Run Vue unit tests
-```
+```bash
 yarn run test:watch
 ```
 **Description:** It runs Vue unit tests in "watch" mode. This means that whenever changes are made to test files or the source code files being tested, the tests are automatically rerun to reflect those changes. This makes development easier, as it allows developers to continuously see test results without having to manually rerun them each time a change is made to the code. The command runs within the local development environment of the application, providing an efficient and dynamic workflow during test development.
 **Execution Location:** Inside the Docker container, in the root directory.  
 
 ### Run a specific Vue unit test file
-```
+```bash
 ./node_modules/.bin/jest frontend/www/js/omegaup/components/$MY_FILE.test.ts
 ```
 **Description:** Useful command to run a single Vue unit test file.  
 **Execution Location:** It works fine inside or outside the docker container.  
 
 ### Restart Docker service
-```
+```bash
 systemctl restart docker.service
 ```
 **Description:** Command used to restart the Docker process. It is useful when encountering the following error while running Docker:  
-```
+```bash
 OCI runtime exec failed: exec failed: unable to start container process: open /dev/pts/0: operation not permitted: unknown
 ```
 **Execution Location:** Outside the docker container
