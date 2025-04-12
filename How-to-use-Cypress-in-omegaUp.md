@@ -81,7 +81,7 @@ sudo apt-get install libasound2
 Everything related to Cypress is located inside the `./cypress` folder at the root directory.
 
 ## GUI
-To run the Cypress GUI (which is great), use `npx cypress run` `./node_modules/.bin/cypress open`. This will open a screen with all available tests.
+To run the Cypress GUI (which is great), use `npx cypress open` or `./node_modules/.bin/cypress open`. This will open a screen with all available tests.
 
 ![image](https://github.com/user-attachments/assets/a3bf6b11-0e9a-4290-b5e5-fec6884be3e7)
 
