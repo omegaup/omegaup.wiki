@@ -9,7 +9,6 @@ También tenemos en Github Actions test de integración, es decir, tu PR debe pa
  - javascript : pruebas unitarias para Vue escritas en TS
  - lint : ejecuta los linters y también los checks de Psalm
  - cypress : End-to-end testing framework
- - selenium : Próximamente deprecado, se migrará a Cypress
  - python : Escritas en pytest
  - Codecov
 
